@@ -7,3 +7,7 @@ Executed original source chromatic_jigsaw.mjs in V8 with only console output wra
 ## Increment 02 — 2026-12-04
 
 See [incremental remembrance and feasibility](REMEMBRANCE_INCREMENT_02.md). Native RECA 117/117 checks and 11 historical event replay verified; direct PRISM LOCK transcript inspected. New exact antipodal block codec and native matvec passed 768 reconstruction and 768 arithmetic checks; actual serialized 38/44/73 bytes versus 72 untagged raw bytes. Synthetic controls only. Full Article 0, local baseline, real tensors and GPU gates remain open; status PARTIAL / NOT CERTIFIED. No production engineering activation.
+
+## Increment 03 — 2026-12-04
+
+[Native jigsaw, temporal execution and resource sensitivity](REMEMBRANCE_INCREMENT_03.md): 769 native gluing/negative checks; 3 exact streamed matvec controls. Model acquisition failed; target GPU and real baseline unmeasured. The full corpus fixpoint, actual weight eligibility and local baseline remain explicit prerequisites. The subsequent engineering contract remains unactivated.

@@ -149,5 +149,38 @@
     "real tensors",
     "GPU"
   ],
-  "no_protected_write": true
+  "no_protected_write": true,
+  "increment_02_03": {
+    "previous_commit": "3b5862571dae1b5ac550615eaa8b84d1abb337a7",
+    "source_prism_lock": {
+      "file": "ChatGPT_Restoring Thread Continuity_20261204-0609.md",
+      "library_id": "file_0000000049cc81fb9f27b0406f4bac39",
+      "lines": [
+        4597,
+        4759
+      ],
+      "status": "direct text inspected; numerical grammar and full corpus fixpoint remain open"
+    },
+    "reca": {
+      "self_tests": 117,
+      "replay_events": 11,
+      "replay_verified": true,
+      "receipt": "experiments/reca-v03-replay-increment-02.json"
+    },
+    "jigsaw": {
+      "repo": "johnstobey/Machine",
+      "ref": "9c23db4b684c795891dc2a756c827bf910967be0",
+      "path": "dual-ring-research/algorithms/jigsaw_recovery.py",
+      "blob": "e70cdcfa262546e7ba5f5ad04298d4234cb2ad5d",
+      "local_git_hash_object": "e70cdcfa262546e7ba5f5ad04298d4234cb2ad5d"
+    },
+    "jigsaw_checks": {
+      "unique": 256,
+      "inconsistent": 256,
+      "underdetermined": 256,
+      "cycle_counterexample": 1
+    },
+    "temporal_receipt": "experiments/increment-03-results.json",
+    "status": "partial; no EDP lock, pretrained scan or hardware baseline"
+  }
 }

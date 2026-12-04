@@ -1,0 +1,49 @@
+{
+  "environment": "Linux x86_64 container, Python/NumPy, not target Apple Silicon",
+  "jigsaw_source": {
+    "repo": "johnstobey/Machine",
+    "ref": "9c23db4b684c795891dc2a756c827bf910967be0",
+    "path": "dual-ring-research/algorithms/jigsaw_recovery.py",
+    "blob": "e70cdcfa262546e7ba5f5ad04298d4234cb2ad5d",
+    "local_git_hash_object": "e70cdcfa262546e7ba5f5ad04298d4234cb2ad5d"
+  },
+  "jigsaw": {
+    "unique": 256,
+    "inconsistent": 256,
+    "underdetermined": 256,
+    "cycle_counterexample": 1
+  },
+  "temporal": [
+    {
+      "n": 192,
+      "weights_bytes": 36864,
+      "bytes_read": 36864,
+      "explicit_active_bytes": 4464,
+      "exact": true,
+      "seconds": 0.0007677440000009028
+    },
+    {
+      "n": 768,
+      "weights_bytes": 589824,
+      "bytes_read": 589824,
+      "explicit_active_bytes": 13680,
+      "exact": true,
+      "seconds": 0.011807789000016555
+    },
+    {
+      "n": 1536,
+      "weights_bytes": 2359296,
+      "bytes_read": 2359296,
+      "explicit_active_bytes": 25968,
+      "exact": true,
+      "seconds": 0.04759013800000389
+    }
+  ],
+  "limitations": [
+    "explicit active buffer arithmetic excludes dense reference retained by test harness, OS page cache, allocator, transient Python and NumPy copies, file cache; not measured RSS",
+    "synthetic int8 weights; no pretrained model",
+    "CPU test, not storage throughput benchmark; warm file cache likely",
+    "attempted model acquisition failed: DNS resolution failed and separate download failed"
+  ],
+  "attempted_model": "https://huggingface.co/karpathy/tinyllamas/resolve/58e1696980dcbdf80b2dfe876819104a174f5e78/stories15M.bin"
+}
