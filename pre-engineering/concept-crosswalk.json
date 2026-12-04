@@ -1,0 +1,145 @@
+{
+  "scope": "20 owner-listed concepts; architectural correspondence, not proof of external research claims",
+  "rows": [
+    {
+      "id": 1,
+      "concept": "Geodesic steering",
+      "foundation": "RMS/clearing alignment",
+      "obligation": "typed transport and metric; test hidden-state operation correspondence",
+      "disposition": "research"
+    },
+    {
+      "id": 2,
+      "concept": "Drift detection",
+      "foundation": "Witness/Shadow/Echo; independent audit",
+      "obligation": "measure deviation against calibrated task evidence, not curvature alone",
+      "disposition": "research"
+    },
+    {
+      "id": 3,
+      "concept": "Hyperbolic low-rank adapters",
+      "foundation": "recursive refinement; typed domain",
+      "obligation": "hyperbolic adapter is complement, not identity with ring",
+      "disposition": "research"
+    },
+    {
+      "id": 4,
+      "concept": "Constrained training",
+      "foundation": "state invariants and closure",
+      "obligation": "restrict parameter updates to a proven invariant class; test quality",
+      "disposition": "research"
+    },
+    {
+      "id": 5,
+      "concept": "Latent feature mapping",
+      "foundation": "Recognition/Jigsaw/Omni",
+      "obligation": "recover charts from data, then fit and validate transformations",
+      "disposition": "priority"
+    },
+    {
+      "id": 6,
+      "concept": "Privacy projection",
+      "foundation": "membrane and typed admissibility",
+      "obligation": "formal boundary on specific representation, not universal privacy",
+      "disposition": "research"
+    },
+    {
+      "id": 7,
+      "concept": "Product embeddings",
+      "foundation": "OMNI solid and typed product addresses",
+      "obligation": "reuse canonical object; retain domain-specific metric and roles",
+      "disposition": "priority"
+    },
+    {
+      "id": 8,
+      "concept": "Weight compression",
+      "foundation": "state compression and Omega",
+      "obligation": "actual byte accounting and residuals; prior fixed codec failed on trained control",
+      "disposition": "priority"
+    },
+    {
+      "id": 9,
+      "concept": "Topological guardrails",
+      "foundation": "RMS/RECA and membrane",
+      "obligation": "enforce encoded invariants only; no semantic truth guarantee",
+      "disposition": "research"
+    },
+    {
+      "id": 10,
+      "concept": "Modular cartridges",
+      "foundation": "typed regions and independent composition",
+      "obligation": "test interference, no zero-interference assertion",
+      "disposition": "research"
+    },
+    {
+      "id": 11,
+      "concept": "Reasoning shortcuts",
+      "foundation": "native harmonic action and synthesis",
+      "obligation": "evaluate exact direct relation where derivation applies; no arbitrary shortcut",
+      "disposition": "priority"
+    },
+    {
+      "id": 12,
+      "concept": "Native model",
+      "foundation": "RUK/RMS and structured operators",
+      "obligation": "train or adapt with explicit geometry; compare quality and resources",
+      "disposition": "priority"
+    },
+    {
+      "id": 13,
+      "concept": "Topological memory",
+      "foundation": "Omega and occurrence-aware memory",
+      "obligation": "bounded working set and persistent history; no infinite exact storage",
+      "disposition": "priority"
+    },
+    {
+      "id": 14,
+      "concept": "Cross-model alignment",
+      "foundation": "Acausal transport and canonical frame",
+      "obligation": "find common invariants with independently fit held-out tests",
+      "disposition": "priority"
+    },
+    {
+      "id": 15,
+      "concept": "Audit/proof",
+      "foundation": "Omega, RECA, EDP",
+      "obligation": "trace operation with exact scope; distinguish inference trace from proof of truth",
+      "disposition": "native foundation"
+    },
+    {
+      "id": 16,
+      "concept": "Dynamic curvature",
+      "foundation": "refinement and temporal materialization",
+      "obligation": "metric and allocation policy require calibration; compare cost",
+      "disposition": "research"
+    },
+    {
+      "id": 17,
+      "concept": "Attractor restoration",
+      "foundation": "clearing, alignment, anchor",
+      "obligation": "separate convergence from valid conclusion; test perturbation and basin",
+      "disposition": "priority"
+    },
+    {
+      "id": 18,
+      "concept": "Self-restructuring",
+      "foundation": "Reform dynamics and recursive revisions",
+      "obligation": "versioned lawful transformations with rollback, no speculative topology guarantee",
+      "disposition": "research"
+    },
+    {
+      "id": 19,
+      "concept": "Multi-model fusion",
+      "foundation": "typed shared kernel and WSE",
+      "obligation": "interoperable witnesses and scoped mappings; no direct thought fusion claim",
+      "disposition": "research"
+    },
+    {
+      "id": 20,
+      "concept": "Spacetime counterfactuals",
+      "foundation": "temporal lift and Jigsaw constraints",
+      "obligation": "global constraints over event variables; no physical retrocausation claim",
+      "disposition": "priority"
+    }
+  ]
+}

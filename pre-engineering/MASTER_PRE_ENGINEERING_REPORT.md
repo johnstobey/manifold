@@ -21,3 +21,7 @@ See [incremental remembrance and feasibility](REMEMBRANCE_INCREMENT_02.md). Nati
 ## Increment 05 — entropy control
 
 [Exact residual entropy comparison](REMEMBRANCE_INCREMENT_05.md): raw 259328, ordinary Huffman 253373, antipodal residual Huffman 266286, split residual Huffman 274111 bytes; all 24 bitstream checks passed. No new hardware or model quality certification.
+
+## Increment 06 — recursive correspondence
+
+[Scoped Jigsaw culmination](REMEMBRANCE_INCREMENT_06.md): existing phase/occurrence, contraction and source witnesses reconciled; actual original Jigsaw kernel recovered all 39 authored coordinates, rejected conflict and preserved phase versus state distinction. On trained TinyStories control, legal shared SwiGLU hidden permutation preserves exact real operator; numerical test 64/64 top-1 agreement, maximum absolute logit difference 0. Data-informed pair matching evaluated on held-out coordinates, not a full cyclic or activation map. All 20 listed concepts mapped. No new production readiness; full source, large-model and GPU gates remain open.

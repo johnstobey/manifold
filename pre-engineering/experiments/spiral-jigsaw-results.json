@@ -1,0 +1,29 @@
+{
+  "stages": [
+    {
+      "status": "underdetermined",
+      "missing": 26,
+      "comparisons": 0
+    },
+    {
+      "status": "underdetermined",
+      "missing": 13,
+      "comparisons": 0
+    },
+    {
+      "status": "unique",
+      "missing": 0,
+      "comparisons": 0
+    },
+    {
+      "status": "unique",
+      "missing": 0,
+      "comparisons": 5
+    }
+  ],
+  "negative": "inconsistent",
+  "inverse_steps": 12,
+  "phase_returns_not_state_returns": 10,
+  "semijoin_nonempty_not_global": true,
+  "scope": "authored exact control; not measured neural spiral"
+}

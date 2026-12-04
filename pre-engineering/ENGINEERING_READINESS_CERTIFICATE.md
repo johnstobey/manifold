@@ -11,3 +11,7 @@ See [incremental remembrance and feasibility](REMEMBRANCE_INCREMENT_02.md). Nati
 ## Increment 04 — trained-weight control
 
 [Actual trained tensor experiment](REMEMBRANCE_INCREMENT_04.md): 1610 full blocks scanned across all matrix families in third-party row-int8 TinyStories-260K. Q8 0, diagnostic Q4 0 beneficial blocks; total payload delta 1610/1610 bytes respectively. Exact reconstructed CPU logits 64/64; nearest antipodal projected logits top-1 agreement 0/64. Fixed contiguous antipodal codec is not beneficial on this control. Do not extrapolate to large models. No target hardware or quality certification; full source and production gates remain open.
+
+## Increment 06 — recursive correspondence
+
+[Scoped Jigsaw culmination](REMEMBRANCE_INCREMENT_06.md): existing phase/occurrence, contraction and source witnesses reconciled; actual original Jigsaw kernel recovered all 39 authored coordinates, rejected conflict and preserved phase versus state distinction. On trained TinyStories control, legal shared SwiGLU hidden permutation preserves exact real operator; numerical test 64/64 top-1 agreement, maximum absolute logit difference 0. Data-informed pair matching evaluated on held-out coordinates, not a full cyclic or activation map. All 20 listed concepts mapped. No new production readiness; full source, large-model and GPU gates remain open.
