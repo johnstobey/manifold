@@ -11,3 +11,7 @@ See [incremental remembrance and feasibility](REMEMBRANCE_INCREMENT_02.md). Nati
 ## Increment 03 — 2026-12-04
 
 [Native jigsaw, temporal execution and resource sensitivity](REMEMBRANCE_INCREMENT_03.md): 769 native gluing/negative checks; 3 exact streamed matvec controls. Model acquisition failed; target GPU and real baseline unmeasured. The full corpus fixpoint, actual weight eligibility and local baseline remain explicit prerequisites. The subsequent engineering contract remains unactivated.
+
+## Increment 04 — trained-weight control
+
+[Actual trained tensor experiment](REMEMBRANCE_INCREMENT_04.md): 1610 full blocks scanned across all matrix families in third-party row-int8 TinyStories-260K. Q8 0, diagnostic Q4 0 beneficial blocks; total payload delta 1610/1610 bytes respectively. Exact reconstructed CPU logits 64/64; nearest antipodal projected logits top-1 agreement 0/64. Fixed contiguous antipodal codec is not beneficial on this control. Do not extrapolate to large models. No target hardware or quality certification; full source and production gates remain open.

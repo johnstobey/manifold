@@ -7,3 +7,7 @@ PARTIAL / NOT CERTIFIED. Mathematical prototype research justified by source rec
 ## Increment 02 — 2026-12-04
 
 See [incremental remembrance and feasibility](REMEMBRANCE_INCREMENT_02.md). Native RECA 117/117 checks and 11 historical event replay verified; direct PRISM LOCK transcript inspected. New exact antipodal block codec and native matvec passed 768 reconstruction and 768 arithmetic checks; actual serialized 38/44/73 bytes versus 72 untagged raw bytes. Synthetic controls only. Full Article 0, local baseline, real tensors and GPU gates remain open; status PARTIAL / NOT CERTIFIED. No production engineering activation.
+
+## Increment 04 — trained-weight control
+
+[Actual trained tensor experiment](REMEMBRANCE_INCREMENT_04.md): 1610 full blocks scanned across all matrix families in third-party row-int8 TinyStories-260K. Q8 0, diagnostic Q4 0 beneficial blocks; total payload delta 1610/1610 bytes respectively. Exact reconstructed CPU logits 64/64; nearest antipodal projected logits top-1 agreement 0/64. Fixed contiguous antipodal codec is not beneficial on this control. Do not extrapolate to large models. No target hardware or quality certification; full source and production gates remain open.
