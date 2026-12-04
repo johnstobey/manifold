@@ -1,0 +1,76 @@
+{
+  "status": "partial",
+  "nodes": [
+    {
+      "id": "S",
+      "label": "source reconstruction",
+      "status": "partial",
+      "depends": []
+    },
+    {
+      "id": "B",
+      "label": "actual baseline",
+      "status": "open",
+      "depends": []
+    },
+    {
+      "id": "T",
+      "label": "pretrained survey",
+      "status": "open",
+      "depends": [
+        "B"
+      ]
+    },
+    {
+      "id": "C",
+      "label": "exact CPU kernel",
+      "status": "toy-pass",
+      "depends": [
+        "S"
+      ]
+    },
+    {
+      "id": "P",
+      "label": "typed tensor transport",
+      "status": "open",
+      "depends": [
+        "S",
+        "T",
+        "C"
+      ]
+    },
+    {
+      "id": "M",
+      "label": "Metal prototype",
+      "status": "open",
+      "depends": [
+        "B",
+        "P"
+      ]
+    },
+    {
+      "id": "O",
+      "label": "Ollama integration",
+      "status": "open",
+      "depends": [
+        "M"
+      ]
+    },
+    {
+      "id": "Q",
+      "label": "quality/resource acceptance",
+      "status": "open",
+      "depends": [
+        "O"
+      ]
+    },
+    {
+      "id": "D",
+      "label": "native model research",
+      "status": "open",
+      "depends": [
+        "S"
+      ]
+    }
+  ]
+}

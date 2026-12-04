@@ -1,0 +1,5 @@
+# GM-01-PRE-EXEC-01 — Apple Silicon feasibility
+
+2026-12-04 | Partial research increment; not production acceptance, constitutional amendment or independent verification.
+
+Apple unified memory is shared by CPU and GPU. GPU dispatch is not separate RAM. Source: https://developer.apple.com/videos/play/wwdc2025/315/ ; [hardware specification](https://github.com/johnstobey/Ravenproofs/blob/252e22975f0b539d1f07bdefebb4267a0cdce355/research/GEOMETRIC_INTELLIGENCE_BLUEPRINT/HARDWARE_RUNTIME.md). Actual Mac chip, OS, bandwidth, SSD, pressure and thermals unknown. Run locally: system_profiler SPHardwareDataType SPDisplaysDataType SPStorageDataType; sw_vers; sysctl hw.memsize; vm_stat; memory_pressure; df -h; ollama --version; ollama ps. Redact serial numbers before publishing. Benchmark one model at a time, fixed prompt/context and temperature, capture process physical footprint, GPU allocation, system pressure, swap delta, time-to-first-token and decode throughput. Avoid double counting unified allocations. Metal kernel must consume packed generators and residual directly, with raw fallback. Build isolated, not production. No GPU measurements in this increment.

@@ -1,0 +1,5 @@
+# GM-01-PRE-EXEC-01 — Compression and reconstruction
+
+2026-12-04 | Partial research increment; not production acceptance, constitutional amendment or independent verification.
+
+4-bit raw payloads (decimal GB): 3B=1.5, 8B=4, 14B=7, 32B=16, 70B=35. Actual files include quantization overhead and unquantized tensors. With hypothetical 4GB weight budget, required ratios vs raw are 0.375,1,1.75,4,8.75 respectively. Pigeonhole: 2^576 possible 144-nibble blocks; cannot losslessly encode all with fewer than 576 fixed bits. A variable-length codec must permit noncompressed/expanded blocks. Geometry produces compression only when actual structure reduces description length. Exact residual fallback is mandatory. On SSD, dense full-weight streaming lower bound per token approximately bytes read / measured sustained bandwidth; storage mapping does not remove data movement. No full model class certified.

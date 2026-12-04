@@ -1,0 +1,5 @@
+# GM-01-PRE-EXEC-01 — Geometric blueprint
+
+2026-12-04 | Partial research increment; not production acceptance, constitutional amendment or independent verification.
+
+Source geometry: [historical vortex](https://github.com/johnstobey/z12z-Memory-Module/blob/f69cf8e50eb67b6d2fce0218ed17a64307e0499b/docs/manifold-vortex-spec.md), [adopted solid](https://github.com/johnstobey/Ravenproofs/blob/252e22975f0b539d1f07bdefebb4267a0cdce355/research/GI-CPRX-TECH-01/RRE-RVC-01/specs/OMNI_COLOR_SOLID_CONSTITUTION.md). Render θ=2πh/12, radius r=s(11−|2l−11|)/11, height l; four triangles and three squares intersect at CRT vertices. Complement maps h→h+6,l→11−l. Historical 120-degree phases W/S/E on T³ must remain distinct from solid and tensor axes until transport. Candidate neural block occupies two independent ordered angular coordinates (i,j) on R×R; diagonal orbit j−i constant gives one generator. Residual points remain individual coordinates. Time is ordered operation occurrence, not another angular position. See geometry.svg for actual ring/product-lattice construction (candidate tensor view, not original seal). No claim of full geometric integration.

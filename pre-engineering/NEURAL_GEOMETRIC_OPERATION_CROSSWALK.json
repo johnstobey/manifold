@@ -1,0 +1,78 @@
+{
+  "status": "mathematical crosswalk, no pretrained equivalence certified",
+  "notation": "d model width,f FFN width,V vocabulary,T context,L layers,Hkv KV heads,dh head width,b bytes per scalar",
+  "rows": [
+    {
+      "operation": "embedding",
+      "definition": "lookup E[token]",
+      "cost": "O(d) per token; weights Vd",
+      "disposition": "exact indexed address, no proven compression"
+    },
+    {
+      "operation": "QKV",
+      "definition": "xWq,xWk,xWv",
+      "cost": "O(d(d+2d_kv)); weights same",
+      "disposition": "ring-block candidate; residual mandatory"
+    },
+    {
+      "operation": "RoPE",
+      "definition": "pair rotations at position",
+      "cost": "O(d); frequencies and position",
+      "disposition": "angular analogy only; preserve real frequencies"
+    },
+    {
+      "operation": "attention scores",
+      "definition": "QK^T/sqrt(d_head)",
+      "cost": "O(Td) decode; KV cache",
+      "disposition": "typed block streaming; exact softmax not replaced"
+    },
+    {
+      "operation": "softmax",
+      "definition": "exp(z-max)/sum(exp)",
+      "cost": "O(T) per head",
+      "disposition": "stable online reduction; not modular substitution"
+    },
+    {
+      "operation": "attention output",
+      "definition": "weighted sum of V and Wo",
+      "cost": "O(Td+d²)",
+      "disposition": "streamed reduction; ring candidate Wo"
+    },
+    {
+      "operation": "FFN",
+      "definition": "Wdown(SiLU(Wgate x)⊙Wup x)",
+      "cost": "O(3df)",
+      "disposition": "ring candidate matrices; SiLU unchanged"
+    },
+    {
+      "operation": "RMSNorm",
+      "definition": "x/sqrt(mean(x²)+eps)*scale",
+      "cost": "O(d)",
+      "disposition": "ordinary reduction; no demonstrated native substitute"
+    },
+    {
+      "operation": "residual",
+      "definition": "x+f(x)",
+      "cost": "O(d)",
+      "disposition": "preserve exact typed operands"
+    },
+    {
+      "operation": "KV cache",
+      "definition": "store per layer K,V",
+      "cost": "2LT Hkv dh b bytes",
+      "disposition": "time-indexed paging/recompute; no proven compression"
+    },
+    {
+      "operation": "logits",
+      "definition": "Wout x",
+      "cost": "O(Vd)",
+      "disposition": "ring candidate, check vocab order"
+    },
+    {
+      "operation": "sampling",
+      "definition": "argmax or distribution",
+      "cost": "O(V) plus filtering",
+      "disposition": "pin seed and policy; numerical ties matter"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+# GM-01-PRE-EXEC-01 — Native inference
+
+2026-12-04 | Partial research increment; not production acceptance, constitutional amendment or independent verification.
+
+For C[i,j]=g[(j−i) mod12], (Cx)[i]=Σ_d g[d]x[(i+d) mod12]. This follows by bijective reindexing of the dot product; E correction adds Σ_j E[i,j]x[j]. The candidate direct evaluator requires no dense C materialization. A direct 12-shift sum still has 144 multiply-adds per block; speed improvement is not established. FFT or CRT factorization is optional and must beat optimized kernels. RMSNorm, SiLU, softmax and actual RoPE remain ordinary operations until commuting transport is demonstrated. Float results can vary by accumulation order; compare tolerances and logits. Native RUK/RMS typed geometry remains controlling, candidate neural tensor transport unresolved.

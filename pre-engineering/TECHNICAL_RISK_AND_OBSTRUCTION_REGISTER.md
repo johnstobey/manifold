@@ -1,0 +1,5 @@
+# GM-01-PRE-EXEC-01 — Risk and obstruction
+
+2026-12-04 | Partial research increment; not production acceptance, constitutional amendment or independent verification.
+
+R1 actual weights unavailable in current execution; no extrapolation. R2 original vortex T³ plotting and canonical CRT element assignment differ; require explicit transport. R3 original performance claims lack independent run. R4 raw fallback expands one byte per block in proposed model; include scales/metadata. R5 8GB unified memory includes GPU, risk swap/pressure. R6 Ollama/llama.cpp pins independently inspected, exact compatibility unknown. R7 no actual EDP CLI bootstrap or atomic ledger receipt; no baseline promotion; protected repos unchanged. R8 incomplete branch/visual/archive coverage and no PRISM LOCK primary original read, historical source remains open. R9 no distinct verifier. R10 no actual installation/benchmark or quality results. R11 candidate tensor transport to adopted solid is not proved. R12 retrieval of original conversation archive not completed. Record open lanes rather than fabricating closure.

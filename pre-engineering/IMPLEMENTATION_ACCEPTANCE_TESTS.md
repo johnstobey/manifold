@@ -1,0 +1,5 @@
+# GM-01-PRE-EXEC-01 — Acceptance tests
+
+2026-12-04 | Partial research increment; not production acceptance, constitutional amendment or independent verification.
+
+Proposed thresholds pending baseline and owner acceptance: exact source/codec roundtrip byte-for-byte including quantization metadata; integer toy parity; actual float matvec tolerance specified per dtype before test (report max and RMS error); reject nonconforming tensor rather than silently approximate; all pinned exact model logits compared to same reference with predetermined tolerance and deterministic greedy token agreement on fixed suite; measure perplexity and engineering task pass rate for approximate candidate, no unapproved quality regression. Measure full system peak physical memory, swap change and sustained decode, require actual 8GB host with no uncontrolled swapping or OOM. Compare time-to-first-token and decode throughput with conventional baseline; require practical performance agreed from measured baseline. Check restart, source custody, fixed version, fallback and API compatibility. Distinct verifier and owner acceptance remain mandatory.

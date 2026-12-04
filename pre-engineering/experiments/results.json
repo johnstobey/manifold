@@ -1,0 +1,40 @@
+{
+  "schema": "GM-01/toy/1",
+  "scope": "synthetic signed 4-bit integer blocks; modeled wire byte count, not serialized file or hardware timing",
+  "groups": {
+    "circulant": {
+      "trials": 128,
+      "ring": 128,
+      "mean_bytes": 7,
+      "min": 7,
+      "max": 7,
+      "raw_payload_bytes": 72
+    },
+    "three_residuals": {
+      "trials": 128,
+      "ring": 128,
+      "mean_bytes": 13,
+      "min": 13,
+      "max": 13,
+      "raw_payload_bytes": 72
+    },
+    "random": {
+      "trials": 128,
+      "ring": 0,
+      "mean_bytes": 73,
+      "min": 73,
+      "max": 73,
+      "raw_payload_bytes": 72
+    }
+  },
+  "exact_reconstruction_checks": 384,
+  "exact_matvec_checks": 384,
+  "crt": 12,
+  "opposition": 12,
+  "limitations": [
+    "not pretrained tensors",
+    "not GPU",
+    "not measured memory or throughput",
+    "no neural quality claim"
+  ]
+}

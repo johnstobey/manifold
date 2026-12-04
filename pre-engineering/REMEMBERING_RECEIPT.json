@@ -1,0 +1,153 @@
+{
+  "status": "partial",
+  "method": "recursive parent-first traversal of actual RRE receipt; fresh source identity checks; native chromatic jigsaw replay with output wrapper replaced; selected archival ZIP decompression; branch discovery",
+  "source_receipt": {
+    "repo": "johnstobey/Ravenproofs",
+    "ref": "252e22975f0b539d1f07bdefebb4267a0cdce355",
+    "path": "research/GI-CPRX-TECH-01/RRE-CRITICAL-PATH-01/REMEMBERING_RECEIPT.json",
+    "blob": "2e8ab8cea4875798df1a3d4ebeb49af1f705ad41"
+  },
+  "verified_nodes": [
+    {
+      "id": "R1",
+      "expected": "cd1146a2a01344463621bf35511c37c5788397aa",
+      "actual": "cd1146a2a01344463621bf35511c37c5788397aa",
+      "parents": []
+    },
+    {
+      "id": "K",
+      "expected": "9ae549e225c05b6a69d2acbf36edef677e18c441",
+      "actual": "9ae549e225c05b6a69d2acbf36edef677e18c441",
+      "parents": []
+    },
+    {
+      "id": "H",
+      "expected": "df9241ef463fcbf120bb1eddb9df3e2003ca7e70",
+      "actual": "df9241ef463fcbf120bb1eddb9df3e2003ca7e70",
+      "parents": []
+    },
+    {
+      "id": "M",
+      "expected": "0523333463801a79450a4ca5abeb167b2f24d7ed",
+      "actual": "0523333463801a79450a4ca5abeb167b2f24d7ed",
+      "parents": []
+    },
+    {
+      "id": "S",
+      "expected": "de59d4be12ecd8a44c02f2037026d081b128cad8",
+      "actual": "de59d4be12ecd8a44c02f2037026d081b128cad8",
+      "parents": []
+    },
+    {
+      "id": "O",
+      "expected": "931c3648a1425588e38ea157d3cf74fd71cf2f90",
+      "actual": "931c3648a1425588e38ea157d3cf74fd71cf2f90",
+      "parents": []
+    },
+    {
+      "id": "L20",
+      "expected": "e47039acd444a7983c97f83b1fcba4c2a7fe64ab",
+      "actual": "e47039acd444a7983c97f83b1fcba4c2a7fe64ab",
+      "parents": [
+        "H",
+        "M",
+        "S",
+        "O"
+      ]
+    },
+    {
+      "id": "L21",
+      "expected": "a6b24aec17d663887a456262bfaa832597c2f319",
+      "actual": "a6b24aec17d663887a456262bfaa832597c2f319",
+      "parents": [
+        "L20"
+      ]
+    },
+    {
+      "id": "L22",
+      "expected": "b0d7e3cb983b594a4ce4b09352600833cad4d071",
+      "actual": "b0d7e3cb983b594a4ce4b09352600833cad4d071",
+      "parents": [
+        "L20",
+        "L21"
+      ]
+    },
+    {
+      "id": "L23",
+      "expected": "671d9ed198fa489344b2894e986c13896196cb0d",
+      "actual": "671d9ed198fa489344b2894e986c13896196cb0d",
+      "parents": [
+        "L22",
+        "O"
+      ]
+    },
+    {
+      "id": "R0",
+      "expected": "af0f6dcbb5d0cbf2ac6fe76ac8dfd8e465ad9050",
+      "actual": "af0f6dcbb5d0cbf2ac6fe76ac8dfd8e465ad9050",
+      "parents": [
+        "R1",
+        "K",
+        "L20",
+        "L21",
+        "L22",
+        "L23"
+      ]
+    },
+    {
+      "id": "N",
+      "expected": "2f215355c3912528a3f18e082b72277a23dd442d",
+      "actual": "2f215355c3912528a3f18e082b72277a23dd442d",
+      "parents": []
+    }
+  ],
+  "chromatic": {
+    "checks": 7634,
+    "source": {
+      "repo": "johnstobey/Ravenproofs",
+      "ref": "252e22975f0b539d1f07bdefebb4267a0cdce355",
+      "path": "research/RIE-01/E0001/chromatic_jigsaw.mjs",
+      "blob": "3e56f82629bf09051e2788065bb2faaa7f990115"
+    },
+    "nominal_colors": 1728,
+    "distinct_rgb": 1332
+  },
+  "recovered_vortex": {
+    "repo": "johnstobey/z12z-Memory-Module",
+    "ref": "f69cf8e50eb67b6d2fce0218ed17a64307e0499b",
+    "path": "docs/manifold-vortex-spec.md",
+    "blob": "c73b76381945f8ae624094bf4851d3e28033c4fb"
+  },
+  "archive_chunks": [
+    {
+      "repo": "johnstobey/Ravenproofs",
+      "ref": "252e22975f0b539d1f07bdefebb4267a0cdce355",
+      "path": "evidence/2026-11-13/raw-chunked/RECURSIVERSE_MANIFOLD_COMPLETE_HANDOFF_2026-11-05.zip/part-00000",
+      "blob": "29e7cafd3cf4b33ab2a7202174d34b7500963904"
+    },
+    {
+      "repo": "johnstobey/Ravenproofs",
+      "ref": "252e22975f0b539d1f07bdefebb4267a0cdce355",
+      "path": "evidence/2026-11-13/raw-chunked/RECURSIVERSE_MANIFOLD_COMPLETE_HANDOFF_2026-11-05.zip/part-00001",
+      "blob": "902447c12570b1ca685cc4357583cbc06e2723d6"
+    }
+  ],
+  "archive_selected": [
+    "CANONICAL_SPECIFICATION.md",
+    "PHASES_AND_ACCEPTANCE.md",
+    "RECOGNITION_AND_HISTORY.md",
+    "DECODER_SPECIFICATION.md",
+    "test_kernel.py",
+    "Raven_Architecture_Recovery_Report.md",
+    "ARCHIVE_README.md"
+  ],
+  "open": [
+    "full corpus fixpoint",
+    "original RRE runtime activation beyond graph traversal and recovered jigsaw",
+    "full archive integrity and semantic inspection",
+    "EDP CLI",
+    "real tensors",
+    "GPU"
+  ],
+  "no_protected_write": true
+}

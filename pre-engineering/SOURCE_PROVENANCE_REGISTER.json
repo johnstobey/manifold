@@ -1,0 +1,271 @@
+{
+  "status": "partial",
+  "sources": [
+    {
+      "repo": "johnstobey/Ravenproofs",
+      "ref": "252e22975f0b539d1f07bdefebb4267a0cdce355",
+      "path": "research/GI-CPRX-TECH-01/RRE-CRITICAL-PATH-01/REMEMBERING_RECEIPT.json",
+      "blob": "2e8ab8cea4875798df1a3d4ebeb49af1f705ad41"
+    },
+    {
+      "repo": "johnstobey/Ravenproofs",
+      "ref": "252e22975f0b539d1f07bdefebb4267a0cdce355",
+      "path": "research/GI-CPRX-TECH-01/RRE-CRITICAL-PATH-01/DESIGN_AND_CRITICAL_PATH.md",
+      "blob": "39d2c4be39603da2dc4d24e56c5d2ff412c3943f"
+    },
+    {
+      "repo": "johnstobey/Ravenproofs",
+      "ref": "252e22975f0b539d1f07bdefebb4267a0cdce355",
+      "path": "research/GI-CPRX-TECH-01/RRE-CRITICAL-PATH-01/RECURSIVERSE_RAVEN_NATIVE_ARCHITECTURE_AND_LANGUAGE_DESIGN.md",
+      "blob": "e3b360e9d40046807d174cd67f6abc308a078539"
+    },
+    {
+      "repo": "johnstobey/Ravenproofs",
+      "ref": "252e22975f0b539d1f07bdefebb4267a0cdce355",
+      "path": "research/RIE-01/E0001/chromatic_jigsaw.mjs",
+      "blob": "3e56f82629bf09051e2788065bb2faaa7f990115"
+    },
+    {
+      "repo": "johnstobey/Ravenproofs",
+      "ref": "252e22975f0b539d1f07bdefebb4267a0cdce355",
+      "path": "research/GI-CPRX-TECH-01/RRE-RVC-01/specs/OMNI_COLOR_SOLID_CONSTITUTION.md",
+      "blob": "f95a8ad3a80cb4770685bc65ab7e3dc8f33a9687"
+    },
+    {
+      "repo": "johnstobey/Ravenproofs",
+      "ref": "252e22975f0b539d1f07bdefebb4267a0cdce355",
+      "path": "research/2026-11-13_GEOMETRIC_ARTIFACTS_OMEGA_RECURSIVERSE_CORVUS_DELTA.md",
+      "blob": "a0b19f0fcea4b8e5bd33b46eedd0c347dbb3ab82"
+    },
+    {
+      "repo": "johnstobey/Ravenproofs",
+      "ref": "252e22975f0b539d1f07bdefebb4267a0cdce355",
+      "path": "research/GEOMETRIC_INTELLIGENCE_BLUEPRINT/MATHEMATICAL_ARCHITECTURE.md",
+      "blob": "fba04b564818ff40426cbd387e691b57afb7c9b0"
+    },
+    {
+      "repo": "johnstobey/Ravenproofs",
+      "ref": "252e22975f0b539d1f07bdefebb4267a0cdce355",
+      "path": "research/GEOMETRIC_INTELLIGENCE_BLUEPRINT/OPERATIONAL_ARCHITECTURE.md",
+      "blob": "2993029cced57861be9ce76dfc438c17a41f8033"
+    },
+    {
+      "repo": "johnstobey/z12z-Memory-Module",
+      "ref": "f69cf8e50eb67b6d2fce0218ed17a64307e0499b",
+      "path": "docs/manifold-vortex-spec.md",
+      "blob": "c73b76381945f8ae624094bf4851d3e28033c4fb"
+    },
+    {
+      "repo": "johnstobey/Ravenproofs",
+      "ref": "252e22975f0b539d1f07bdefebb4267a0cdce355",
+      "path": "evidence/2026-11-13/raw-chunked/RECURSIVERSE_MANIFOLD_COMPLETE_HANDOFF_2026-11-05.zip/part-00000",
+      "blob": "29e7cafd3cf4b33ab2a7202174d34b7500963904"
+    },
+    {
+      "repo": "johnstobey/Ravenproofs",
+      "ref": "252e22975f0b539d1f07bdefebb4267a0cdce355",
+      "path": "evidence/2026-11-13/raw-chunked/RECURSIVERSE_MANIFOLD_COMPLETE_HANDOFF_2026-11-05.zip/part-00001",
+      "blob": "902447c12570b1ca685cc4357583cbc06e2723d6"
+    }
+  ],
+  "upstream": [
+    {
+      "repo": "ollama/ollama",
+      "ref": "6565c9fc813a994934bc003be9a312d3e4b25e0f",
+      "path": "llm/llama_server.go",
+      "blob": "d4a6dd610df5267f44df276abbb85b9b57bf7220"
+    },
+    {
+      "repo": "ollama/ollama",
+      "ref": "6565c9fc813a994934bc003be9a312d3e4b25e0f",
+      "path": "llm/llama_binary.go",
+      "blob": "2108752337d486bfb0f7562959278d15d23d7093"
+    },
+    {
+      "repo": "ollama/ollama",
+      "ref": "6565c9fc813a994934bc003be9a312d3e4b25e0f",
+      "path": "docs/development.md",
+      "blob": "8c1b5b0b173cc4e43537c214df2c4372324253a1"
+    },
+    {
+      "repo": "ggml-org/llama.cpp",
+      "ref": "fb8774a79f7138415cb6d48d5fc85c632bfcdc0f",
+      "path": "src/models/llama.cpp",
+      "blob": "8e1dbed9026cf97f838dd144459492ae865c7196"
+    },
+    {
+      "repo": "ggml-org/llama.cpp",
+      "ref": "fb8774a79f7138415cb6d48d5fc85c632bfcdc0f",
+      "path": "ggml/src/ggml-metal/kernels/mul_mv.metal",
+      "blob": "08873502e4db52f05b21d48f9714750eafaa5612"
+    },
+    {
+      "repo": "ml-explore/mlx",
+      "ref": "f581aec46495d8a3a95d2c01f46e0b8b9faf842d",
+      "path": "mlx/backend/metal/kernels/quantized.metal",
+      "blob": "d33f3dd29a3bf73d767a921f73bceb263629a031"
+    }
+  ],
+  "remembered_nodes": [
+    {
+      "id": "R1",
+      "repo": "johnstobey/Ravenproofs",
+      "ref": "95bfa622a7d8fa3378f7059693d693e7c7636edb",
+      "path": "research/GI-CPRX-TECH-01/RECA-NG-01/CONTEXT_REPLAY_RECEIPT.json",
+      "expected": "cd1146a2a01344463621bf35511c37c5788397aa",
+      "parents": [],
+      "blob": "cd1146a2a01344463621bf35511c37c5788397aa",
+      "fresh_readback_match": true
+    },
+    {
+      "id": "K",
+      "repo": "johnstobey/Ravenproofs",
+      "ref": "25056ec03065a31074a170659519f9f2b0604d03",
+      "path": "research/GI-CPRX-TECH-01/RECA-NG-01/reca-v0.3.mjs",
+      "expected": "9ae549e225c05b6a69d2acbf36edef677e18c441",
+      "parents": [],
+      "blob": "9ae549e225c05b6a69d2acbf36edef677e18c441",
+      "fresh_readback_match": true
+    },
+    {
+      "id": "H",
+      "repo": "johnstobey/The-Recursive-Mirror",
+      "ref": "a9617b4a08c69e6a78131c2e5018828e62d760c1",
+      "path": "docs/architecture/tobey-architectural-synthesis.md",
+      "expected": "df9241ef463fcbf120bb1eddb9df3e2003ca7e70",
+      "parents": [],
+      "blob": "df9241ef463fcbf120bb1eddb9df3e2003ca7e70",
+      "fresh_readback_match": true
+    },
+    {
+      "id": "M",
+      "repo": "johnstobey/Machine",
+      "ref": "24fba8ce",
+      "path": "README.md",
+      "expected": "0523333463801a79450a4ca5abeb167b2f24d7ed",
+      "parents": [],
+      "blob": "0523333463801a79450a4ca5abeb167b2f24d7ed",
+      "fresh_readback_match": true
+    },
+    {
+      "id": "S",
+      "repo": "johnstobey/Recursiverse-Suite",
+      "ref": "b251be9538f512777da3ca063cbaddbc30bdaa19",
+      "path": "execution/RGA-01/RMS/RMS_COMPLETION_VERIFICATION_RECEIPT.md",
+      "expected": "de59d4be12ecd8a44c02f2037026d081b128cad8",
+      "parents": [],
+      "blob": "de59d4be12ecd8a44c02f2037026d081b128cad8",
+      "fresh_readback_match": true
+    },
+    {
+      "id": "O",
+      "repo": "johnstobey/Ravenproofs",
+      "ref": "main",
+      "path": "research/omega/R12/README.md",
+      "expected": "931c3648a1425588e38ea157d3cf74fd71cf2f90",
+      "parents": [],
+      "blob": "931c3648a1425588e38ea157d3cf74fd71cf2f90",
+      "fresh_readback_match": true
+    },
+    {
+      "id": "L20",
+      "repo": "johnstobey/Ravenproofs",
+      "ref": "2b17d1c004aebc98f2515e535032af9692eddc06",
+      "path": "research/GI-CPRX-TECH-01/20_COMPONENT_PROOF_OF_CONCEPT_AND_INTRINSIC_ARCHITECTURE_LOCKED_LEDGER_2026-12-03.md",
+      "expected": "e47039acd444a7983c97f83b1fcba4c2a7fe64ab",
+      "parents": [
+        "H",
+        "M",
+        "S",
+        "O"
+      ],
+      "blob": "e47039acd444a7983c97f83b1fcba4c2a7fe64ab",
+      "fresh_readback_match": true
+    },
+    {
+      "id": "L21",
+      "repo": "johnstobey/Ravenproofs",
+      "ref": "c57b94ee378d8e84723296fbfae413eb165ecb4e",
+      "path": "research/GI-CPRX-TECH-01/21_COMPONENT_LEDGER_DOMAIN_CLOSURE_AND_SEQUENTIAL_DISPOSITION_2026-12-03.md",
+      "expected": "a6b24aec17d663887a456262bfaa832597c2f319",
+      "parents": [
+        "L20"
+      ],
+      "blob": "a6b24aec17d663887a456262bfaa832597c2f319",
+      "fresh_readback_match": true
+    },
+    {
+      "id": "L22",
+      "repo": "johnstobey/Ravenproofs",
+      "ref": "2215d7f8cbec183a4747d3d5b799201c58e6a982",
+      "path": "research/GI-CPRX-TECH-01/22_TOBEY_GEOMETRIC_INTELLIGENCE_INTRINSIC_TECHNOLOGICAL_MERITS_REVIEW_2026-12-03.md",
+      "expected": "b0d7e3cb983b594a4ce4b09352600833cad4d071",
+      "parents": [
+        "L20",
+        "L21"
+      ],
+      "blob": "b0d7e3cb983b594a4ce4b09352600833cad4d071",
+      "fresh_readback_match": true
+    },
+    {
+      "id": "L23",
+      "repo": "johnstobey/Ravenproofs",
+      "ref": "7694617debf70800291b01f432b92518bb926d21",
+      "path": "research/GI-CPRX-TECH-01/23_INTRINSIC_MERITS_SEQUENTIAL_EBD_REVIEW_AND_CORRECTIVE_DISPOSITIONS_2026-12-03.md",
+      "expected": "671d9ed198fa489344b2894e986c13896196cb0d",
+      "parents": [
+        "L22",
+        "O"
+      ],
+      "blob": "671d9ed198fa489344b2894e986c13896196cb0d",
+      "fresh_readback_match": true
+    },
+    {
+      "id": "R0",
+      "repo": "johnstobey/Ravenproofs",
+      "ref": "6a213b991ef6db79c6e324a47a4b094da9733314",
+      "path": "research/GI-CPRX-TECH-01/RECA-NG-01/CONTEXT_REPLAY_RECEIPT_v0.3.json",
+      "expected": "af0f6dcbb5d0cbf2ac6fe76ac8dfd8e465ad9050",
+      "parents": [
+        "R1",
+        "K",
+        "L20",
+        "L21",
+        "L22",
+        "L23"
+      ],
+      "blob": "af0f6dcbb5d0cbf2ac6fe76ac8dfd8e465ad9050",
+      "fresh_readback_match": true
+    },
+    {
+      "id": "N",
+      "repo": "johnstobey/z12z-Memory-Module",
+      "ref": "0330e0ba5a023bd9a18e6aba1da5c50dd04192ef",
+      "path": "examples/tmw_roundtrip/roundtrip.sh",
+      "expected": "2f215355c3912528a3f18e082b72277a23dd442d",
+      "parents": [],
+      "blob": "2f215355c3912528a3f18e082b72277a23dd442d",
+      "fresh_readback_match": true
+    }
+  ],
+  "branch_inventory": {
+    "Ravenproofs": 36,
+    "Machine": 8,
+    "Recursiverse-Suite": 36,
+    "The-Recursive-Mirror": 2,
+    "z12z-Memory-Module": 12,
+    "Alien-math-decoded-2": 9
+  },
+  "archive": {
+    "entry_count": 28,
+    "selected_decompressed": 7,
+    "crc_not_checked": true,
+    "complete_semantic_review": false
+  },
+  "limitations": [
+    "source identities re-read via connector; not full history",
+    "no exact original PRISM LOCK read",
+    "EDP CLI not run",
+    "no actual hardware"
+  ]
+}
