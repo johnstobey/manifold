@@ -1,0 +1,38 @@
+{
+  "seed": "0x4d010002",
+  "raw_int4_payload_bytes": 72,
+  "raw_tagged_bytes": 73,
+  "stats": {
+    "equivariant": {
+      "trials": 256,
+      "encoded_bytes": 9728,
+      "structured": 256,
+      "reconstruction": 256,
+      "matvec": 256,
+      "mean_bytes": 38
+    },
+    "three_defects": {
+      "trials": 256,
+      "encoded_bytes": 11264,
+      "structured": 256,
+      "reconstruction": 256,
+      "matvec": 256,
+      "mean_bytes": 44
+    },
+    "random": {
+      "trials": 256,
+      "encoded_bytes": 18688,
+      "structured": 0,
+      "reconstruction": 256,
+      "matvec": 256,
+      "mean_bytes": 73
+    }
+  },
+  "limitations": [
+    "synthetic int4 payloads",
+    "no per-block quantization scales",
+    "no pretrained model",
+    "no GPU timing",
+    "no measured peak working memory"
+  ]
+}
