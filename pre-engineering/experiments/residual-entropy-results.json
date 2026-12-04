@@ -1,0 +1,98 @@
+{
+  "source": {
+    "repo": "maddiedreese/cc-storytime",
+    "ref": "9f8d44f978f3d57b0fcc6ed52c53babfddc4e88f",
+    "blob": "17376eba78653ee2cc3fa1ebbf5ec5deb9c0e51a",
+    "path": "hooks/weights.ts"
+  },
+  "totals": {
+    "raw": 259328,
+    "huff": 253373,
+    "delta": 266286,
+    "split": 274111,
+    "adaptive": 252155,
+    "verified": 24
+  },
+  "per": [
+    {
+      "name": "emb",
+      "raw": 32768,
+      "huff": 31224,
+      "delta": 33033,
+      "split": 33626,
+      "adaptive": 31225,
+      "verified": 3
+    },
+    {
+      "name": "q",
+      "raw": 20480,
+      "huff": 20632,
+      "delta": 21458,
+      "split": 22977,
+      "adaptive": 20481,
+      "verified": 3
+    },
+    {
+      "name": "k",
+      "raw": 10240,
+      "huff": 10922,
+      "delta": 11190,
+      "split": 13018,
+      "adaptive": 10241,
+      "verified": 3
+    },
+    {
+      "name": "v",
+      "raw": 10240,
+      "huff": 10632,
+      "delta": 11132,
+      "split": 12794,
+      "adaptive": 10241,
+      "verified": 3
+    },
+    {
+      "name": "o",
+      "raw": 20480,
+      "huff": 20329,
+      "delta": 21441,
+      "split": 22771,
+      "adaptive": 20330,
+      "verified": 3
+    },
+    {
+      "name": "gate",
+      "raw": 55040,
+      "huff": 53597,
+      "delta": 56021,
+      "split": 56630,
+      "adaptive": 53598,
+      "verified": 3
+    },
+    {
+      "name": "down",
+      "raw": 55040,
+      "huff": 52419,
+      "delta": 56000,
+      "split": 55640,
+      "adaptive": 52420,
+      "verified": 3
+    },
+    {
+      "name": "up",
+      "raw": 55040,
+      "huff": 53618,
+      "delta": 56011,
+      "split": 56655,
+      "adaptive": 53619,
+      "verified": 3
+    }
+  ],
+  "source_metadata_bytes": 16892,
+  "limitations": [
+    "existing int8 codes, not original FP weights",
+    "Huffman is reference entropy baseline, not modern compressed GGUF",
+    "per-tensor shape and scales unchanged",
+    "no GPU or latency inference",
+    "split framing sizes counted; no complete model container emitted"
+  ]
+}

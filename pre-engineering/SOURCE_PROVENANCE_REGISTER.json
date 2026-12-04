@@ -300,5 +300,14 @@
     },
     "temporal_receipt": "experiments/increment-03-results.json",
     "status": "partial; no EDP lock, pretrained scan or hardware baseline"
+  },
+  "trained_weight_control": {
+    "repo": "maddiedreese/cc-storytime",
+    "ref": "9f8d44f978f3d57b0fcc6ed52c53babfddc4e88f",
+    "path": "hooks/weights.ts",
+    "blob": "17376eba78653ee2cc3fa1ebbf5ec5deb9c0e51a",
+    "pack_path": "tools/pack.py",
+    "pack_blob": "516501a4d5c7109ba17b6ea215d3ba8af740c7d1",
+    "scope": "third-party row-int8 checkpoint; original FP weights not independently authenticated"
   }
 }
