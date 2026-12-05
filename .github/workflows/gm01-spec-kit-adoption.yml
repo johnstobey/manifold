@@ -1,5 +1,8 @@
 name: GM-01 official Spec Kit adoption probe
 on:
+  push:
+    paths:
+      - '.github/workflows/gm01-spec-kit-adoption.yml'
   workflow_dispatch:
 permissions:
   contents: read
@@ -33,6 +36,8 @@ jobs:
           git diff --stat
           git diff --exit-code
           find .specify .claude .codex -type f -print 2>/dev/null || true
+          git status --porcelain=v1 --untracked-files=all > "$RUNNER_TEMP/gm01-generated-paths.txt"
+          git diff --binary > "$RUNNER_TEMP/gm01-generated-diff.patch"
           node specs/001-geometric-inference-manifold/verify-conservation.mjs
           node specs/001-geometric-inference-manifold/infrastructure/verify.mjs
       - name: After conservation on original checkout
