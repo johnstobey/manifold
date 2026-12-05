@@ -1,0 +1,2 @@
+# Direct geometric execution (GM-R02)
+Packed file kernel evaluates antipodal sum/difference generators and residuals without reconstructing a dense tensor or lower-half tile. Bounded integer inputs (absolute value <=32767), row-int8 and per-row scales; no general FP/GPU parity claim. Expected digest is external input, not signature. Count coefficient multiplications, not runtime speed. Explicit buffers exclude runtime, allocator, OS cache and transient overhead. Wire includes full descriptor, scale bytes and hash. Raw fallback retained. Test threshold unchanged.
