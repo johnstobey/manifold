@@ -1,0 +1,20 @@
+{
+  "sources": [
+    {
+      "repository": "johnstobey/Recursiverse-Suite",
+      "ref": "4d7768f8506e38f421a43f34b3c53fbf4143967f",
+      "path": "integrations/rvc_master_20261029/native/rk3/src/omega_adapter_v1.mjs",
+      "blob": "3da1ca59a3d7086a46b901da39f9a6c10f9176ec",
+      "local": "prototype/vendor/omega_adapter_v1.mjs"
+    },
+    {
+      "repository": "johnstobey/Recursiverse-Suite",
+      "ref": "4d7768f8506e38f421a43f34b3c53fbf4143967f",
+      "path": "integrations/rvc_master_20261029/native/rk3/src/kernel_contract_v1.mjs",
+      "blob": "1d497cb51752635333b59b9c05a8f072337dc80b",
+      "local": "prototype/vendor/kernel_contract_v1.mjs"
+    }
+  ],
+  "authority": "5a5e3fed707501bfa02505a5a2daa0bbd370e046",
+  "scope": "Exact RUK typed pair and ring operation reuse; not full RMS/HM48 dispatch or RRE runtime."
+}

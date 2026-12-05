@@ -1,0 +1,10 @@
+{
+  "contract": "GM-01-PROTOTYPE-EXEC-01",
+  "authority": "John S. Tobey",
+  "activation": "AUTHORIZE AND EXECUTE",
+  "anchor": "5a5e3fed707501bfa02505a5a2daa0bbd370e046",
+  "prototypeActivated": true,
+  "productionActivated": false,
+  "scope": "bounded experimental prototype; no production deployment",
+  "note": "Owner directive in current conversation; not independently signed EDP authorization. Historical snapshots remain unchanged."
+}

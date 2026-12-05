@@ -1,0 +1,25 @@
+name: GM-01 bounded prototype
+on:
+  push:
+    paths:
+      - 'prototype/**'
+      - '.github/workflows/gm01-prototype.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cpu:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+      - name: Before conservation
+        run: node specs/001-geometric-inference-manifold/verify-conservation.mjs && node specs/001-geometric-inference-manifold/infrastructure/verify.mjs
+      - name: Verify pinned native sources
+        run: node --input-type=module -e 'import fs from "node:fs";import {execFileSync} from "node:child_process";for(const x of JSON.parse(fs.readFileSync("prototype/source-lock.json")).sources){if(execFileSync("git",["hash-object",x.local],{encoding:"utf8"}).trim()!==x.blob)throw Error(x.local)}'
+      - name: Exact CPU reference and bounded streaming
+        run: node prototype/test.mjs
+      - name: After conservation
+        if: always()
+        run: node specs/001-geometric-inference-manifold/verify-conservation.mjs && node specs/001-geometric-inference-manifold/infrastructure/verify.mjs
