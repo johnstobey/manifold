@@ -9,3 +9,7 @@ RAV-89 actual target baseline and RAV-90 remaining exact transport; RAV-91 large
 [Continuation](CONTINUATION.md)
 
 Frozen inspection: `1cdee3a4da1254a1552bcdcd56385b102aa57269` (main). Historical evidence is not a fresh execution or acceptance receipt.
+
+
+## Presentation conservation disposition
+The original README.md is a frozen baseline blob. [Run 47488109342](https://github.com/johnstobey/manifold/actions/runs/47488109342) detected its proposed additive update as a conservation violation. Restore the exact original README blob; use [PRESENTATION.md](PRESENTATION.md) as the new front page. Existing checker and source lock are unchanged. The original README cannot be changed without the governing source-bound revision and approval. No new conservation success is asserted until the successor CI completes.
