@@ -1,0 +1,591 @@
+{
+  "status": "scoped corrective review; not independent audit or EDP seal",
+  "native_kernel": {
+    "sha": "9ae549e225c05b6a69d2acbf36edef677e18c441",
+    "ref": "25056ec03065a31074a170659519f9f2b0604d03",
+    "selftest": 117,
+    "replay": true
+  },
+  "closure": {
+    "reviewClosed": true,
+    "epistemicClosed": false,
+    "operationalClosed": false,
+    "culminated": false
+  },
+  "baseline": {
+    "task": {
+      "id": "GM-01-PRE-EXEC-01",
+      "version": 1,
+      "question": "Complete pre-engineering without reopening scoped verified findings or substituting production authorization for investigative execution",
+      "deliverables": [
+        "full-source-fixpoint",
+        "target-baseline",
+        "neural-mapping",
+        "large-model-compression-and-quality",
+        "metal-native-inference",
+        "EDP-seal"
+      ]
+    },
+    "findings": [
+      {
+        "id": "jigsaw",
+        "version": 1,
+        "statement": "39 authored coordinates recovered; conflicting patch rejected",
+        "scope": "increment 06 bounded native control",
+        "source": "blob 33cf3369b8f7e6e8f9b7c115497b63dadb2b70e7",
+        "status": "established"
+      },
+      {
+        "id": "permutation",
+        "version": 1,
+        "statement": "Shared SwiGLU hidden permutation preserves real operator; 64/64 bitwise logits on trained TinyStories control",
+        "scope": "increment 06, not compression",
+        "source": "blob 33cf3369b8f7e6e8f9b7c115497b63dadb2b70e7",
+        "status": "established"
+      },
+      {
+        "id": "negative",
+        "version": 1,
+        "statement": "Contiguous antipodal codec did not reduce payload on 1610 trained-weight blocks",
+        "scope": "TinyStories-260K control only",
+        "source": "readiness blob 83ae57d3ba46c1903ef3d0ede7e8723823463f64",
+        "status": "established"
+      },
+      {
+        "id": "prism",
+        "version": 1,
+        "statement": "Increment 02 reports direct original PRISM LOCK transcript inspection",
+        "scope": "recorded source recovery; no independent transcript read in this review",
+        "source": "pre-engineering/REMEMBRANCE_INCREMENT_02.md",
+        "status": "established"
+      }
+    ]
+  },
+  "catalogue": [
+    {
+      "id": "GM07-W1",
+      "eventId": "GM07-1",
+      "kind": "observation",
+      "payload": {
+        "taskId": "GM-01-PRE-EXEC-01",
+        "taskVersion": 1,
+        "occurrence": "R1-stale",
+        "target": "GM-01-PRE-EXEC-01",
+        "targetVersion": 1,
+        "mechanism": "Risk R1 states actual weights unavailable despite increment 04/06 trained control",
+        "classification": "omission"
+      },
+      "source": "risk blob a8267b52ae0741f2f43f1149a9728ddab3db66d4; readiness blob 83ae57d3ba46c1903ef3d0ede7e8723823463f64"
+    },
+    {
+      "id": "GM07-W2",
+      "eventId": "GM07-2",
+      "kind": "disposition",
+      "payload": {
+        "taskId": "GM-01-PRE-EXEC-01",
+        "taskVersion": 1,
+        "occurrence": "R1-stale",
+        "action": "restore"
+      },
+      "source": "risk blob a8267b52ae0741f2f43f1149a9728ddab3db66d4; readiness blob 83ae57d3ba46c1903ef3d0ede7e8723823463f64"
+    },
+    {
+      "id": "GM07-W3",
+      "eventId": "GM07-3",
+      "kind": "restoration",
+      "payload": {
+        "taskId": "GM-01-PRE-EXEC-01",
+        "taskVersion": 1,
+        "occurrence": "R1-stale",
+        "result": "Superseding disposition: actual small trained weights tested; large representative weights still outstanding."
+      },
+      "source": "risk blob a8267b52ae0741f2f43f1149a9728ddab3db66d4; readiness blob 83ae57d3ba46c1903ef3d0ede7e8723823463f64"
+    },
+    {
+      "id": "GM07-W4",
+      "eventId": "GM07-4",
+      "kind": "observation",
+      "payload": {
+        "taskId": "GM-01-PRE-EXEC-01",
+        "taskVersion": 1,
+        "occurrence": "R8-stale",
+        "target": "GM-01-PRE-EXEC-01",
+        "targetVersion": 1,
+        "mechanism": "Risk R8 states primary PRISM LOCK unread despite increment 02 reporting direct transcript inspection",
+        "classification": "omission"
+      },
+      "source": "risk blob a8267b52ae0741f2f43f1149a9728ddab3db66d4; increment 02"
+    },
+    {
+      "id": "GM07-W5",
+      "eventId": "GM07-5",
+      "kind": "disposition",
+      "payload": {
+        "taskId": "GM-01-PRE-EXEC-01",
+        "taskVersion": 1,
+        "occurrence": "R8-stale",
+        "action": "restore"
+      },
+      "source": "risk blob a8267b52ae0741f2f43f1149a9728ddab3db66d4; increment 02"
+    },
+    {
+      "id": "GM07-W6",
+      "eventId": "GM07-6",
+      "kind": "restoration",
+      "payload": {
+        "taskId": "GM-01-PRE-EXEC-01",
+        "taskVersion": 1,
+        "occurrence": "R8-stale",
+        "result": "Superseding disposition: original transcript inspection reported complete; quantitative mapping and full branch/archive fixpoint remain open."
+      },
+      "source": "risk blob a8267b52ae0741f2f43f1149a9728ddab3db66d4; increment 02"
+    },
+    {
+      "id": "GM07-W7",
+      "eventId": "GM07-7",
+      "kind": "observation",
+      "payload": {
+        "taskId": "GM-01-PRE-EXEC-01",
+        "taskVersion": 1,
+        "occurrence": "production-gate",
+        "target": "GM-01-PRE-EXEC-01",
+        "targetVersion": 1,
+        "mechanism": "Separate production authorization is a relevant condition, not a prerequisite for continuing authorized pre-engineering",
+        "classification": "relevant_condition"
+      },
+      "source": "GM-01 Articles XVII–XIX; draft contract blob e55de7080ea53ae2915a09f38938ca73a618a306"
+    },
+    {
+      "id": "GM07-W8",
+      "eventId": "GM07-8",
+      "kind": "disposition",
+      "payload": {
+        "taskId": "GM-01-PRE-EXEC-01",
+        "taskVersion": 1,
+        "occurrence": "production-gate",
+        "action": "dismiss"
+      },
+      "source": "No evidence of actual premature production activation; preserve authorization boundary."
+    },
+    {
+      "id": "GM07-W10",
+      "eventId": "GM07-10",
+      "kind": "review_coverage",
+      "payload": {
+        "taskId": "GM-01-PRE-EXEC-01",
+        "taskVersion": 1,
+        "occurrences": [
+          "R1-stale",
+          "R8-stale",
+          "production-gate"
+        ],
+        "frontier": 9
+      },
+      "source": "Scoped readback of increment 02, increment 06, readiness, risk register and draft contract; reviewer-assembled catalogue, not independently authenticated."
+    }
+  ],
+  "state": {
+    "artifacts": [],
+    "findings": [
+      {
+        "history": [],
+        "id": "jigsaw",
+        "scope": "increment 06 bounded native control",
+        "source": "blob 33cf3369b8f7e6e8f9b7c115497b63dadb2b70e7",
+        "statement": "39 authored coordinates recovered; conflicting patch rejected",
+        "status": "established",
+        "taskVersion": 1,
+        "version": 1
+      },
+      {
+        "history": [],
+        "id": "permutation",
+        "scope": "increment 06, not compression",
+        "source": "blob 33cf3369b8f7e6e8f9b7c115497b63dadb2b70e7",
+        "statement": "Shared SwiGLU hidden permutation preserves real operator; 64/64 bitwise logits on trained TinyStories control",
+        "status": "established",
+        "taskVersion": 1,
+        "version": 1
+      },
+      {
+        "history": [],
+        "id": "negative",
+        "scope": "TinyStories-260K control only",
+        "source": "readiness blob 83ae57d3ba46c1903ef3d0ede7e8723823463f64",
+        "statement": "Contiguous antipodal codec did not reduce payload on 1610 trained-weight blocks",
+        "status": "established",
+        "taskVersion": 1,
+        "version": 1
+      },
+      {
+        "history": [],
+        "id": "prism",
+        "scope": "recorded source recovery; no independent transcript read in this review",
+        "source": "pre-engineering/REMEMBRANCE_INCREMENT_02.md",
+        "statement": "Increment 02 reports direct original PRISM LOCK transcript inspection",
+        "status": "established",
+        "taskVersion": 1,
+        "version": 1
+      },
+      {
+        "history": [],
+        "id": "native-neural",
+        "scope": "representative models and actual target GPU",
+        "source": "GM-01 research obligation",
+        "statement": "A learned operation-preserving geometric representation reduces peak memory and preserves engineering-task quality on 8GB Mac",
+        "status": "candidate",
+        "taskVersion": 1,
+        "version": 1
+      }
+    ],
+    "issues": [
+      {
+        "classification": "omission",
+        "disposition": "GM07-W2",
+        "id": "R1-stale",
+        "mechanism": "Risk R1 states actual weights unavailable despite increment 04/06 trained control",
+        "restoration": "GM07-W3",
+        "status": "restored",
+        "target": "GM-01-PRE-EXEC-01",
+        "targetVersion": 1,
+        "taskVersion": 1,
+        "witness": "GM07-W1"
+      },
+      {
+        "classification": "omission",
+        "disposition": "GM07-W5",
+        "id": "R8-stale",
+        "mechanism": "Risk R8 states primary PRISM LOCK unread despite increment 02 reporting direct transcript inspection",
+        "restoration": "GM07-W6",
+        "status": "restored",
+        "target": "GM-01-PRE-EXEC-01",
+        "targetVersion": 1,
+        "taskVersion": 1,
+        "witness": "GM07-W4"
+      },
+      {
+        "classification": "relevant_condition",
+        "disposition": "GM07-W8",
+        "id": "production-gate",
+        "mechanism": "Separate production authorization is a relevant condition, not a prerequisite for continuing authorized pre-engineering",
+        "status": "dismissed",
+        "target": "GM-01-PRE-EXEC-01",
+        "targetVersion": 1,
+        "taskVersion": 1,
+        "witness": "GM07-W7"
+      }
+    ],
+    "log": [
+      {
+        "catalogueSize": 1,
+        "decision": "ISSUE_RECORDED",
+        "event": {
+          "id": "GM07-1",
+          "kind": "observe",
+          "payload": {
+            "classification": "omission",
+            "mechanism": "Risk R1 states actual weights unavailable despite increment 04/06 trained control",
+            "occurrence": "R1-stale",
+            "target": "GM-01-PRE-EXEC-01",
+            "targetVersion": 1,
+            "taskId": "GM-01-PRE-EXEC-01",
+            "taskVersion": 1
+          },
+          "witness": "GM07-W1"
+        },
+        "witnessSnapshot": {
+          "eventId": "GM07-1",
+          "id": "GM07-W1",
+          "kind": "observation",
+          "payload": {
+            "classification": "omission",
+            "mechanism": "Risk R1 states actual weights unavailable despite increment 04/06 trained control",
+            "occurrence": "R1-stale",
+            "target": "GM-01-PRE-EXEC-01",
+            "targetVersion": 1,
+            "taskId": "GM-01-PRE-EXEC-01",
+            "taskVersion": 1
+          },
+          "source": "risk blob a8267b52ae0741f2f43f1149a9728ddab3db66d4; readiness blob 83ae57d3ba46c1903ef3d0ede7e8723823463f64"
+        }
+      },
+      {
+        "catalogueSize": 2,
+        "decision": "DISPOSITION_RECORDED",
+        "event": {
+          "id": "GM07-2",
+          "kind": "dispose",
+          "payload": {
+            "action": "restore",
+            "occurrence": "R1-stale",
+            "taskId": "GM-01-PRE-EXEC-01",
+            "taskVersion": 1
+          },
+          "witness": "GM07-W2"
+        },
+        "witnessSnapshot": {
+          "eventId": "GM07-2",
+          "id": "GM07-W2",
+          "kind": "disposition",
+          "payload": {
+            "action": "restore",
+            "occurrence": "R1-stale",
+            "taskId": "GM-01-PRE-EXEC-01",
+            "taskVersion": 1
+          },
+          "source": "risk blob a8267b52ae0741f2f43f1149a9728ddab3db66d4; readiness blob 83ae57d3ba46c1903ef3d0ede7e8723823463f64"
+        }
+      },
+      {
+        "catalogueSize": 3,
+        "decision": "RESTORED_WITH_WITNESS",
+        "event": {
+          "id": "GM07-3",
+          "kind": "restore",
+          "payload": {
+            "occurrence": "R1-stale",
+            "result": "Superseding disposition: actual small trained weights tested; large representative weights still outstanding.",
+            "taskId": "GM-01-PRE-EXEC-01",
+            "taskVersion": 1
+          },
+          "witness": "GM07-W3"
+        },
+        "witnessSnapshot": {
+          "eventId": "GM07-3",
+          "id": "GM07-W3",
+          "kind": "restoration",
+          "payload": {
+            "occurrence": "R1-stale",
+            "result": "Superseding disposition: actual small trained weights tested; large representative weights still outstanding.",
+            "taskId": "GM-01-PRE-EXEC-01",
+            "taskVersion": 1
+          },
+          "source": "risk blob a8267b52ae0741f2f43f1149a9728ddab3db66d4; readiness blob 83ae57d3ba46c1903ef3d0ede7e8723823463f64"
+        }
+      },
+      {
+        "catalogueSize": 4,
+        "decision": "ISSUE_RECORDED",
+        "event": {
+          "id": "GM07-4",
+          "kind": "observe",
+          "payload": {
+            "classification": "omission",
+            "mechanism": "Risk R8 states primary PRISM LOCK unread despite increment 02 reporting direct transcript inspection",
+            "occurrence": "R8-stale",
+            "target": "GM-01-PRE-EXEC-01",
+            "targetVersion": 1,
+            "taskId": "GM-01-PRE-EXEC-01",
+            "taskVersion": 1
+          },
+          "witness": "GM07-W4"
+        },
+        "witnessSnapshot": {
+          "eventId": "GM07-4",
+          "id": "GM07-W4",
+          "kind": "observation",
+          "payload": {
+            "classification": "omission",
+            "mechanism": "Risk R8 states primary PRISM LOCK unread despite increment 02 reporting direct transcript inspection",
+            "occurrence": "R8-stale",
+            "target": "GM-01-PRE-EXEC-01",
+            "targetVersion": 1,
+            "taskId": "GM-01-PRE-EXEC-01",
+            "taskVersion": 1
+          },
+          "source": "risk blob a8267b52ae0741f2f43f1149a9728ddab3db66d4; increment 02"
+        }
+      },
+      {
+        "catalogueSize": 5,
+        "decision": "DISPOSITION_RECORDED",
+        "event": {
+          "id": "GM07-5",
+          "kind": "dispose",
+          "payload": {
+            "action": "restore",
+            "occurrence": "R8-stale",
+            "taskId": "GM-01-PRE-EXEC-01",
+            "taskVersion": 1
+          },
+          "witness": "GM07-W5"
+        },
+        "witnessSnapshot": {
+          "eventId": "GM07-5",
+          "id": "GM07-W5",
+          "kind": "disposition",
+          "payload": {
+            "action": "restore",
+            "occurrence": "R8-stale",
+            "taskId": "GM-01-PRE-EXEC-01",
+            "taskVersion": 1
+          },
+          "source": "risk blob a8267b52ae0741f2f43f1149a9728ddab3db66d4; increment 02"
+        }
+      },
+      {
+        "catalogueSize": 6,
+        "decision": "RESTORED_WITH_WITNESS",
+        "event": {
+          "id": "GM07-6",
+          "kind": "restore",
+          "payload": {
+            "occurrence": "R8-stale",
+            "result": "Superseding disposition: original transcript inspection reported complete; quantitative mapping and full branch/archive fixpoint remain open.",
+            "taskId": "GM-01-PRE-EXEC-01",
+            "taskVersion": 1
+          },
+          "witness": "GM07-W6"
+        },
+        "witnessSnapshot": {
+          "eventId": "GM07-6",
+          "id": "GM07-W6",
+          "kind": "restoration",
+          "payload": {
+            "occurrence": "R8-stale",
+            "result": "Superseding disposition: original transcript inspection reported complete; quantitative mapping and full branch/archive fixpoint remain open.",
+            "taskId": "GM-01-PRE-EXEC-01",
+            "taskVersion": 1
+          },
+          "source": "risk blob a8267b52ae0741f2f43f1149a9728ddab3db66d4; increment 02"
+        }
+      },
+      {
+        "catalogueSize": 7,
+        "decision": "ISSUE_RECORDED",
+        "event": {
+          "id": "GM07-7",
+          "kind": "observe",
+          "payload": {
+            "classification": "relevant_condition",
+            "mechanism": "Separate production authorization is a relevant condition, not a prerequisite for continuing authorized pre-engineering",
+            "occurrence": "production-gate",
+            "target": "GM-01-PRE-EXEC-01",
+            "targetVersion": 1,
+            "taskId": "GM-01-PRE-EXEC-01",
+            "taskVersion": 1
+          },
+          "witness": "GM07-W7"
+        },
+        "witnessSnapshot": {
+          "eventId": "GM07-7",
+          "id": "GM07-W7",
+          "kind": "observation",
+          "payload": {
+            "classification": "relevant_condition",
+            "mechanism": "Separate production authorization is a relevant condition, not a prerequisite for continuing authorized pre-engineering",
+            "occurrence": "production-gate",
+            "target": "GM-01-PRE-EXEC-01",
+            "targetVersion": 1,
+            "taskId": "GM-01-PRE-EXEC-01",
+            "taskVersion": 1
+          },
+          "source": "GM-01 Articles XVII–XIX; draft contract blob e55de7080ea53ae2915a09f38938ca73a618a306"
+        }
+      },
+      {
+        "catalogueSize": 8,
+        "decision": "DISPOSITION_RECORDED",
+        "event": {
+          "id": "GM07-8",
+          "kind": "dispose",
+          "payload": {
+            "action": "dismiss",
+            "occurrence": "production-gate",
+            "taskId": "GM-01-PRE-EXEC-01",
+            "taskVersion": 1
+          },
+          "witness": "GM07-W8"
+        },
+        "witnessSnapshot": {
+          "eventId": "GM07-8",
+          "id": "GM07-W8",
+          "kind": "disposition",
+          "payload": {
+            "action": "dismiss",
+            "occurrence": "production-gate",
+            "taskId": "GM-01-PRE-EXEC-01",
+            "taskVersion": 1
+          },
+          "source": "No evidence of actual premature production activation; preserve authorization boundary."
+        }
+      },
+      {
+        "catalogueSize": 8,
+        "decision": "CANDIDATE_RECORDED",
+        "event": {
+          "id": "GM07-9",
+          "kind": "candidate",
+          "payload": {
+            "id": "native-neural",
+            "scope": "representative models and actual target GPU",
+            "source": "GM-01 research obligation",
+            "statement": "A learned operation-preserving geometric representation reduces peak memory and preserves engineering-task quality on 8GB Mac",
+            "taskId": "GM-01-PRE-EXEC-01",
+            "taskVersion": 1
+          }
+        },
+        "witnessSnapshot": null
+      },
+      {
+        "event": {
+          "id": "GM07-10",
+          "kind": "review",
+          "payload": {
+            "frontier": 9,
+            "occurrences": [
+              "R1-stale",
+              "R8-stale",
+              "production-gate"
+            ],
+            "taskId": "GM-01-PRE-EXEC-01",
+            "taskVersion": 1
+          },
+          "witness": "GM07-W10"
+        },
+        "decision": "REVIEW_RECORDED",
+        "catalogueSize": 9,
+        "witnessSnapshot": {
+          "eventId": "GM07-10",
+          "id": "GM07-W10",
+          "kind": "review_coverage",
+          "payload": {
+            "frontier": 9,
+            "occurrences": [
+              "R1-stale",
+              "R8-stale",
+              "production-gate"
+            ],
+            "taskId": "GM-01-PRE-EXEC-01",
+            "taskVersion": 1
+          },
+          "source": "Scoped readback of increment 02, increment 06, readiness, risk register and draft contract; reviewer-assembled catalogue, not independently authenticated."
+        }
+      }
+    ],
+    "review": {
+      "frontier": 10,
+      "witness": "GM07-W10",
+      "taskVersion": 1
+    },
+    "task": {
+      "deliverables": [
+        "full-source-fixpoint",
+        "target-baseline",
+        "neural-mapping",
+        "large-model-compression-and-quality",
+        "metal-native-inference",
+        "EDP-seal"
+      ],
+      "id": "GM-01-PRE-EXEC-01",
+      "question": "Complete pre-engineering without reopening scoped verified findings or substituting production authorization for investigative execution",
+      "version": 1
+    }
+  },
+  "continuation": [
+    "Conserve all verified increments and negative controls; do not rerun unrelated work.",
+    "Continue authorized pre-engineering without seeking production permission: derive and test GQA/RoPE-compatible neural charts, larger real tensors, bounded working-set materialization, target baseline when available.",
+    "Preserve Haumea Y, Eris Z, and recursively unbounded 144-cell generation with finite physical materialization; verify actual operator mapping rather than invent it.",
+    "Keep full source fixpoint, local hardware evidence, model-quality benchmarks and EDP sealing explicit. No production activation."
+  ]
+}
