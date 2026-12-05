@@ -1,0 +1,100 @@
+{
+  "scope": "publication custody, not independent research certification",
+  "designCommit": "50d14b244f40a57bac9c890b48cfe2eacad836c6",
+  "parent": "7dcbc5c6fe114702f21270feab3da4ad03a4c862",
+  "existingBlobs": 47,
+  "existingAllUnchanged": true,
+  "designFiles": 22,
+  "readback": "All 22 files retrieved from exact designCommit; connector returned blob identities matched committed tree. The original batch byte-for-byte comparison was interrupted by tool-call limit; this is committed-tree identity verification.",
+  "entries": [
+    {
+      "path": "design-concept/CANONICAL_MANIFOLD_SPECIFICATION.md",
+      "blob": "2ee3bdc53627457a6dbe415f374cb79c578bfea3"
+    },
+    {
+      "path": "design-concept/DESIGN_CONCEPT_READINESS_DETERMINATION.md",
+      "blob": "31174e2925b9088a54ed9d20473900c24f36baee"
+    },
+    {
+      "path": "design-concept/EBD_RECA_TERMINAL_RECEIPT.json",
+      "blob": "e0f01948c32446260c83f9982c42e6649848c101"
+    },
+    {
+      "path": "design-concept/EXPERIMENTAL_VERIFICATION_RECEIPTS.json",
+      "blob": "cb3d89462eb8fa328ebde05cbea10ff1a82e22c8"
+    },
+    {
+      "path": "design-concept/GEOMETRIC_INFERENCE_SPECIFICATION.md",
+      "blob": "e5fa5fbda160b556f05cd0a94802162fb20c1d31"
+    },
+    {
+      "path": "design-concept/GM-01-PROTOTYPE-EXECUTION-CONTRACT.md",
+      "blob": "5c21a64acd873350039e130d78f311e51d125465"
+    },
+    {
+      "path": "design-concept/GPU_NATIVE_EXECUTION_ARCHITECTURE.md",
+      "blob": "017a95f5195fec3b3e729140a5258530a86e367f"
+    },
+    {
+      "path": "design-concept/MASTER_DESIGN_CONCEPT.md",
+      "blob": "ed08243bb509aadc4040a726f9ffbce340a2600a"
+    },
+    {
+      "path": "design-concept/MASTER_GEOMETRIC_BLUEPRINT.md",
+      "blob": "4904fc602a199ecde74498013ccc19b2ea462287"
+    },
+    {
+      "path": "design-concept/MASTER_GEOMETRIC_BLUEPRINT.svg",
+      "blob": "3a7f98785f136be77860ffab5dd245a962bf6219"
+    },
+    {
+      "path": "design-concept/MATHEMATICAL_DERIVATIONS_AND_PROOFS.md",
+      "blob": "2f1c2be0a78054d27318292640d7a3b7229a4d76"
+    },
+    {
+      "path": "design-concept/NEURAL_GEOMETRIC_CORRESPONDENCE.md",
+      "blob": "069e8b29e26b9a1ec92375a2e77fd863042cf6d7"
+    },
+    {
+      "path": "design-concept/OLLAMA_IMPLEMENTATION_INTERFACE.md",
+      "blob": "8e24d4c375abc4f739f3206e0d7343325785d89a"
+    },
+    {
+      "path": "design-concept/PLANETARY_OPERATOR_ARCHITECTURE.md",
+      "blob": "986b756769a2352281dfc155c6eaeab93682d72f"
+    },
+    {
+      "path": "design-concept/RECURSIVE_OMNI_LATTICE_SPECIFICATION.md",
+      "blob": "c3a98635d48d91658ad36e7c97c9eed4556562e1"
+    },
+    {
+      "path": "design-concept/RECURSIVE_REMEMBERING_RECEIPT.json",
+      "blob": "2569145a3550b48c86a87b9b64c0fdd1474d14f6"
+    },
+    {
+      "path": "design-concept/RESOURCE_MODEL_8GB_MAC.md",
+      "blob": "2fbc9ecc4062b8f7e01c3e7d95290309ce627095"
+    },
+    {
+      "path": "design-concept/SOURCE_AND_DEPENDENCY_REGISTER.json",
+      "blob": "78b39e878079c6b5e898dbf77af26dd47afaa591"
+    },
+    {
+      "path": "design-concept/SPACETIME_COMPUTATIONAL_MECHANISM.md",
+      "blob": "4e306aa2d83db904d231c962af21489dfee2a65e"
+    },
+    {
+      "path": "design-concept/TEMPORAL_MATERIALIZATION_SPECIFICATION.md",
+      "blob": "8d5daf5a02b134170fc72b0349cadccaee904329"
+    },
+    {
+      "path": "design-concept/experiments/gqa-online-probe.mjs",
+      "blob": "5f96e1239504cae896a932eb21f22ffdb8cf3bc7"
+    },
+    {
+      "path": "design-concept/experiments/lattice-path-probe.mjs",
+      "blob": "ac19351d3a85fa64719ca1fb770cda2a968a01dd"
+    }
+  ],
+  "closure": "scoped RECA review complete; research and operational gates open"
+}
