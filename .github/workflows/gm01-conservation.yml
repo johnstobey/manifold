@@ -1,0 +1,18 @@
+name: GM-01 specification conservation
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  conserve:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+      - name: Original conservation checker
+        run: node specs/001-geometric-inference-manifold/verify-conservation.mjs
+      - name: Extended conservation and native RECA
+        run: node specs/001-geometric-inference-manifold/infrastructure/verify.mjs

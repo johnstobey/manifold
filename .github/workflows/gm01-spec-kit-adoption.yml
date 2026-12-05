@@ -1,0 +1,39 @@
+name: GM-01 official Spec Kit adoption probe
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  adoption:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+      - name: Before conservation
+        run: node specs/001-geometric-inference-manifold/verify-conservation.mjs && node specs/001-geometric-inference-manifold/infrastructure/verify.mjs
+      - name: Install official pinned Specify CLI and inspect help
+        run: |
+          python -m pip install uv
+          uv tool install specify-cli --from git+https://github.com/github/spec-kit.git@4ffb98d96e958f51492544e31a6edeee2f029cfd
+          export PATH="$HOME/.local/bin:$PATH"
+          specify --help
+          specify init --help
+          specify integration install --help
+      - name: Isolated initialization and generated file review
+        run: |
+          export PATH="$HOME/.local/bin:$PATH"
+          git worktree add --detach "$RUNNER_TEMP/gm01-adoption" HEAD
+          cd "$RUNNER_TEMP/gm01-adoption"
+          cp .specify/memory/constitution.md "$RUNNER_TEMP/gm01-constitution.md"
+          specify init --here --force --integration claude
+          specify integration install codex
+          cp "$RUNNER_TEMP/gm01-constitution.md" .specify/memory/constitution.md
+          git status --short
+          git diff --stat
+          git diff --exit-code
+          find .specify .claude .codex -type f -print 2>/dev/null || true
+          node specs/001-geometric-inference-manifold/verify-conservation.mjs
+          node specs/001-geometric-inference-manifold/infrastructure/verify.mjs
+      - name: After conservation on original checkout
+        run: node specs/001-geometric-inference-manifold/verify-conservation.mjs && node specs/001-geometric-inference-manifold/infrastructure/verify.mjs

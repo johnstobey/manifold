@@ -1,0 +1,76 @@
+{
+  "baseline": "f6080cbc67d26c8eb00263ef84232021f7de6dc2",
+  "conserved": 78,
+  "existingCheckerBefore": "PASS from actual connector inputs, separate call",
+  "nativeKernel": "9ae549e225c05b6a69d2acbf36edef677e18c441",
+  "nativeTests": 117,
+  "fixtureResults": [
+    {
+      "name": "baseline",
+      "errors": []
+    },
+    {
+      "name": "deleted requirement",
+      "errors": [
+        "locked blob changed: specs/001-geometric-inference-manifold/spec.md"
+      ]
+    },
+    {
+      "name": "weakened acceptance",
+      "errors": [
+        "locked blob changed: specs/001-geometric-inference-manifold/spec.md"
+      ]
+    },
+    {
+      "name": "changed plan",
+      "errors": [
+        "locked blob changed: specs/001-geometric-inference-manifold/plan.md"
+      ]
+    },
+    {
+      "name": "changed source lock",
+      "errors": [
+        "locked blob changed: specs/001-geometric-inference-manifold/source-lock.json"
+      ]
+    },
+    {
+      "name": "negative control removed",
+      "errors": [
+        "locked blob changed: design-concept/EXPERIMENTAL_VERIFICATION_RECEIPTS.json"
+      ]
+    },
+    {
+      "name": "false completion",
+      "errors": [
+        "unexpected status: RAV-89"
+      ]
+    },
+    {
+      "name": "stale revision",
+      "errors": [
+        "stale or unrelated revision"
+      ]
+    },
+    {
+      "name": "replay sequence",
+      "errors": [
+        "stale or replayed update"
+      ]
+    },
+    {
+      "name": "dependency dilution",
+      "errors": [
+        "changed dependencies: RAV-92"
+      ]
+    },
+    {
+      "name": "unauthorized activation",
+      "errors": [
+        "scope/activation mismatch"
+      ]
+    }
+  ],
+  "linearErrors": [],
+  "scope": "V8 execution of actual pure guard and native self-test; Node/Git CI wrapper pending run; local Git DNS failure; no official CLI initialization claimed",
+  "prototypeActivated": false
+}

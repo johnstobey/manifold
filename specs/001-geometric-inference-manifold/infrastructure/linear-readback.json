@@ -1,0 +1,51 @@
+{
+  "project": "P-RAV-3",
+  "revision": "f6080cbc67d26c8eb00263ef84232021f7de6dc2",
+  "prototypeActivated": false,
+  "statuses": {
+    "RAV-85": "Done",
+    "RAV-97": "Backlog",
+    "RAV-95": "Backlog",
+    "RAV-94": "Backlog",
+    "RAV-93": "Backlog",
+    "RAV-91": "Backlog",
+    "RAV-86": "Done",
+    "RAV-92": "Backlog",
+    "RAV-90": "Backlog",
+    "RAV-96": "Backlog",
+    "RAV-89": "Backlog",
+    "RAV-88": "Done",
+    "RAV-87": "Done"
+  },
+  "blockers": {
+    "RAV-89": [],
+    "RAV-90": [],
+    "RAV-91": [
+      "RAV-89"
+    ],
+    "RAV-92": [
+      "RAV-89",
+      "RAV-90"
+    ],
+    "RAV-93": [
+      "RAV-89",
+      "RAV-90",
+      "RAV-92"
+    ],
+    "RAV-94": [
+      "RAV-93"
+    ],
+    "RAV-95": [
+      "RAV-89",
+      "RAV-94"
+    ],
+    "RAV-96": [],
+    "RAV-97": [
+      "RAV-91",
+      "RAV-95",
+      "RAV-96"
+    ]
+  },
+  "sequence": 2,
+  "scope": "connector readback snapshot; not live CI access"
+}
