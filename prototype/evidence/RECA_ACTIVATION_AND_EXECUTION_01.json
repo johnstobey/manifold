@@ -1,0 +1,764 @@
+{
+  "status": "native scoped execution review; not independently authenticated EDP",
+  "kernel": "9ae549e225c05b6a69d2acbf36edef677e18c441",
+  "baseline": {
+    "task": {
+      "id": "GM-01-CONCEPT-EXEC-01",
+      "version": 1,
+      "question": "Recover intrinsic design, preserve findings and resolve neural correspondence",
+      "deliverables": [
+        "concept-package",
+        "full-source-fixpoint",
+        "large-model-resource-and-quality",
+        "target-metal",
+        "EDP-seal"
+      ]
+    },
+    "findings": [
+      {
+        "id": "prior",
+        "version": 1,
+        "statement": "Parent verified scoped findings conserved",
+        "scope": "increments 01–07",
+        "source": "7dcbc5c6fe114702f21270feab3da4ad03a4c862",
+        "status": "established"
+      },
+      {
+        "id": "gqa",
+        "version": 1,
+        "statement": "GQA-compatible permutation and online attention preserve 128 tested trained logit vectors each and combined",
+        "scope": "TinyStories CPU fixed token IDs",
+        "source": "5f96e1239504cae896a932eb21f22ffdb8cf3bc7",
+        "status": "established"
+      }
+    ]
+  },
+  "catalogue": [
+    {
+      "id": "DC-W1",
+      "eventId": "DC-1",
+      "kind": "observation",
+      "payload": {
+        "taskId": "GM-01-CONCEPT-EXEC-01",
+        "taskVersion": 1,
+        "occurrence": "planet-frame",
+        "target": "GM-01-CONCEPT-EXEC-01",
+        "targetVersion": 1,
+        "mechanism": "Cancer-origin proposal and Aries-origin adopted registry must not be conflated",
+        "classification": "omission"
+      },
+      "source": "94df001cad57b1df10fa31745aeb5e80922abafa"
+    },
+    {
+      "id": "DC-W2",
+      "eventId": "DC-2",
+      "kind": "disposition",
+      "payload": {
+        "taskId": "GM-01-CONCEPT-EXEC-01",
+        "taskVersion": 1,
+        "occurrence": "planet-frame",
+        "action": "restore"
+      },
+      "source": "94df001cad57b1df10fa31745aeb5e80922abafa"
+    },
+    {
+      "id": "DC-W3",
+      "eventId": "DC-3",
+      "kind": "restoration",
+      "payload": {
+        "taskId": "GM-01-CONCEPT-EXEC-01",
+        "taskVersion": 1,
+        "occurrence": "planet-frame",
+        "result": "Recover adopted registry with explicit frame transport and historical scope"
+      },
+      "source": "PLANETARY_OPERATOR_ARCHITECTURE.md"
+    },
+    {
+      "id": "DC-W5",
+      "eventId": "DC-5",
+      "kind": "review_coverage",
+      "payload": {
+        "taskId": "GM-01-CONCEPT-EXEC-01",
+        "taskVersion": 1,
+        "occurrences": [
+          "planet-frame"
+        ],
+        "frontier": 4
+      },
+      "source": "Scoped review of source and experimental outputs; self-authored catalogue"
+    },
+    {
+      "id": "P01-W1",
+      "eventId": "P01-1",
+      "kind": "authorize_task",
+      "payload": {
+        "taskId": "GM-01-CONCEPT-EXEC-01",
+        "taskVersion": 1,
+        "question": "Owner-activated bounded prototype implementation, preserve immutable parent and separate target acceptance",
+        "deliverables": [
+          "cpu-reference-evidence",
+          "target-baseline",
+          "larger-trained-economics",
+          "optimized-streaming-baseline",
+          "metal",
+          "isolated-ollama",
+          "target-acceptance",
+          "historical-rre",
+          "edp"
+        ]
+      },
+      "source": "Explicit owner activation in current conversation; prototype/activation.json; no production authorization or independent signature"
+    },
+    {
+      "id": "P01-W2",
+      "eventId": "P01-2",
+      "kind": "observation",
+      "payload": {
+        "taskId": "GM-01-CONCEPT-EXEC-01",
+        "taskVersion": 2,
+        "occurrence": "activation-snapshot",
+        "target": "GM-01-CONCEPT-EXEC-01",
+        "targetVersion": 2,
+        "mechanism": "Previous immutable activation=false applies to prior infrastructure task, not current authorized prototype",
+        "classification": "omission"
+      },
+      "source": "Parent historical source-lock and new activation record"
+    },
+    {
+      "id": "P01-W3",
+      "eventId": "P01-3",
+      "kind": "disposition",
+      "payload": {
+        "taskId": "GM-01-CONCEPT-EXEC-01",
+        "taskVersion": 2,
+        "occurrence": "activation-snapshot",
+        "action": "restore"
+      },
+      "source": "Owner explicit activation, preserve old snapshot"
+    },
+    {
+      "id": "P01-W4",
+      "eventId": "P01-4",
+      "kind": "restoration",
+      "payload": {
+        "taskId": "GM-01-CONCEPT-EXEC-01",
+        "taskVersion": 2,
+        "occurrence": "activation-snapshot",
+        "result": "Add activation overlay; preserve parent blobs and old receipt without interpreting them as current task status"
+      },
+      "source": "prototype/activation.json"
+    },
+    {
+      "id": "P01-W6",
+      "eventId": "P01-6",
+      "kind": "support",
+      "payload": {
+        "target": "cpu-p01",
+        "version": 1,
+        "statement": "100 reference checks passed; direct antipodal packed evaluation uses 72 products (73 with one defect), raw fallback exact",
+        "scope": "Synthetic integer controls, hosted Linux CPU; not wall-clock speed",
+        "source": "Verified GitHub Actions step logs 47463789646; tested commit b48ef5f0bb4f3da43e72711cb82a117d4990a9bc"
+      },
+      "source": "GitHub Actions readback; reviewer-assembled catalogue"
+    },
+    {
+      "id": "P01-W8",
+      "eventId": "P01-8",
+      "kind": "support",
+      "payload": {
+        "target": "trained-p01",
+        "version": 1,
+        "statement": "36 trained matrices round-trip and 128/128 full logit vectors bitwise equal; 0 of 2148 tiles structured, full wire 287205 vs 273376 raw codes plus scales",
+        "scope": "Pinned TinyStories-260K trained control, fixed tokens, CPU; no model-fit claim",
+        "source": "Verified GitHub Actions step logs 47463789646; tested commit b48ef5f0bb4f3da43e72711cb82a117d4990a9bc"
+      },
+      "source": "GitHub Actions readback; reviewer-assembled catalogue"
+    },
+    {
+      "id": "P01-W9",
+      "eventId": "P01-9",
+      "kind": "artifact_readback",
+      "payload": {
+        "taskId": "GM-01-CONCEPT-EXEC-01",
+        "taskVersion": 2,
+        "artifact": "cpu-reference-evidence",
+        "revision": "b48ef5f0bb4f3da43e72711cb82a117d4990a9bc",
+        "digest": "2aa01f766cd04a75fa43d7376e0af5855fea4d95"
+      },
+      "source": "Actual committed trained regression source and passing CI logs; scoped artifact only"
+    },
+    {
+      "id": "P01-W10",
+      "eventId": "P01-10",
+      "kind": "review_coverage",
+      "payload": {
+        "taskId": "GM-01-CONCEPT-EXEC-01",
+        "taskVersion": 2,
+        "occurrences": [
+          "activation-snapshot"
+        ],
+        "frontier": 14
+      },
+      "source": "Scoped review of activation, source custody, test log, negative compression and target gaps"
+    }
+  ],
+  "state": {
+    "artifacts": [
+      {
+        "digest": "2aa01f766cd04a75fa43d7376e0af5855fea4d95",
+        "id": "cpu-reference-evidence",
+        "revision": "b48ef5f0bb4f3da43e72711cb82a117d4990a9bc",
+        "status": "verified",
+        "taskVersion": 2,
+        "witness": "P01-W9"
+      }
+    ],
+    "findings": [
+      {
+        "history": [],
+        "id": "prior",
+        "scope": "increments 01–07",
+        "source": "7dcbc5c6fe114702f21270feab3da4ad03a4c862",
+        "statement": "Parent verified scoped findings conserved",
+        "status": "established",
+        "taskVersion": 1,
+        "version": 1
+      },
+      {
+        "history": [],
+        "id": "gqa",
+        "scope": "TinyStories CPU fixed token IDs",
+        "source": "5f96e1239504cae896a932eb21f22ffdb8cf3bc7",
+        "statement": "GQA-compatible permutation and online attention preserve 128 tested trained logit vectors each and combined",
+        "status": "established",
+        "taskVersion": 1,
+        "version": 1
+      },
+      {
+        "history": [],
+        "id": "compression",
+        "scope": "actual Mac and representative models",
+        "source": "open research",
+        "statement": "Geometric representation provides substantial larger-model memory reduction while preserving quality",
+        "status": "candidate",
+        "taskVersion": 1,
+        "version": 1
+      },
+      {
+        "history": [
+          {
+            "scope": "Synthetic integer controls, hosted Linux CPU; not wall-clock speed",
+            "source": "CI 47463789646, job 145495450452",
+            "statement": "100 reference checks passed; direct antipodal packed evaluation uses 72 products (73 with one defect), raw fallback exact",
+            "status": "candidate",
+            "version": 1
+          }
+        ],
+        "id": "cpu-p01",
+        "scope": "Synthetic integer controls, hosted Linux CPU; not wall-clock speed",
+        "source": "Verified GitHub Actions step logs 47463789646; tested commit b48ef5f0bb4f3da43e72711cb82a117d4990a9bc",
+        "statement": "100 reference checks passed; direct antipodal packed evaluation uses 72 products (73 with one defect), raw fallback exact",
+        "status": "established",
+        "taskVersion": 2,
+        "version": 2
+      },
+      {
+        "history": [
+          {
+            "scope": "Pinned TinyStories-260K trained control, fixed tokens, CPU; no model-fit claim",
+            "source": "CI 47463789646, job 145495450452",
+            "statement": "36 trained matrices round-trip and 128/128 full logit vectors bitwise equal; 0 of 2148 tiles structured, full wire 287205 vs 273376 raw codes plus scales",
+            "status": "candidate",
+            "version": 1
+          }
+        ],
+        "id": "trained-p01",
+        "scope": "Pinned TinyStories-260K trained control, fixed tokens, CPU; no model-fit claim",
+        "source": "Verified GitHub Actions step logs 47463789646; tested commit b48ef5f0bb4f3da43e72711cb82a117d4990a9bc",
+        "statement": "36 trained matrices round-trip and 128/128 full logit vectors bitwise equal; 0 of 2148 tiles structured, full wire 287205 vs 273376 raw codes plus scales",
+        "status": "established",
+        "taskVersion": 2,
+        "version": 2
+      }
+    ],
+    "issues": [
+      {
+        "classification": "omission",
+        "disposition": "DC-W2",
+        "id": "planet-frame",
+        "mechanism": "Cancer-origin proposal and Aries-origin adopted registry must not be conflated",
+        "restoration": "DC-W3",
+        "status": "restored",
+        "target": "GM-01-CONCEPT-EXEC-01",
+        "targetVersion": 1,
+        "taskVersion": 1,
+        "witness": "DC-W1"
+      },
+      {
+        "classification": "omission",
+        "disposition": "P01-W3",
+        "id": "activation-snapshot",
+        "mechanism": "Previous immutable activation=false applies to prior infrastructure task, not current authorized prototype",
+        "restoration": "P01-W4",
+        "status": "restored",
+        "target": "GM-01-CONCEPT-EXEC-01",
+        "targetVersion": 2,
+        "taskVersion": 2,
+        "witness": "P01-W2"
+      }
+    ],
+    "log": [
+      {
+        "catalogueSize": 1,
+        "decision": "ISSUE_RECORDED",
+        "event": {
+          "id": "DC-1",
+          "kind": "observe",
+          "payload": {
+            "classification": "omission",
+            "mechanism": "Cancer-origin proposal and Aries-origin adopted registry must not be conflated",
+            "occurrence": "planet-frame",
+            "target": "GM-01-CONCEPT-EXEC-01",
+            "targetVersion": 1,
+            "taskId": "GM-01-CONCEPT-EXEC-01",
+            "taskVersion": 1
+          },
+          "witness": "DC-W1"
+        },
+        "witnessSnapshot": {
+          "eventId": "DC-1",
+          "id": "DC-W1",
+          "kind": "observation",
+          "payload": {
+            "classification": "omission",
+            "mechanism": "Cancer-origin proposal and Aries-origin adopted registry must not be conflated",
+            "occurrence": "planet-frame",
+            "target": "GM-01-CONCEPT-EXEC-01",
+            "targetVersion": 1,
+            "taskId": "GM-01-CONCEPT-EXEC-01",
+            "taskVersion": 1
+          },
+          "source": "94df001cad57b1df10fa31745aeb5e80922abafa"
+        }
+      },
+      {
+        "catalogueSize": 2,
+        "decision": "DISPOSITION_RECORDED",
+        "event": {
+          "id": "DC-2",
+          "kind": "dispose",
+          "payload": {
+            "action": "restore",
+            "occurrence": "planet-frame",
+            "taskId": "GM-01-CONCEPT-EXEC-01",
+            "taskVersion": 1
+          },
+          "witness": "DC-W2"
+        },
+        "witnessSnapshot": {
+          "eventId": "DC-2",
+          "id": "DC-W2",
+          "kind": "disposition",
+          "payload": {
+            "action": "restore",
+            "occurrence": "planet-frame",
+            "taskId": "GM-01-CONCEPT-EXEC-01",
+            "taskVersion": 1
+          },
+          "source": "94df001cad57b1df10fa31745aeb5e80922abafa"
+        }
+      },
+      {
+        "catalogueSize": 3,
+        "decision": "RESTORED_WITH_WITNESS",
+        "event": {
+          "id": "DC-3",
+          "kind": "restore",
+          "payload": {
+            "occurrence": "planet-frame",
+            "result": "Recover adopted registry with explicit frame transport and historical scope",
+            "taskId": "GM-01-CONCEPT-EXEC-01",
+            "taskVersion": 1
+          },
+          "witness": "DC-W3"
+        },
+        "witnessSnapshot": {
+          "eventId": "DC-3",
+          "id": "DC-W3",
+          "kind": "restoration",
+          "payload": {
+            "occurrence": "planet-frame",
+            "result": "Recover adopted registry with explicit frame transport and historical scope",
+            "taskId": "GM-01-CONCEPT-EXEC-01",
+            "taskVersion": 1
+          },
+          "source": "PLANETARY_OPERATOR_ARCHITECTURE.md"
+        }
+      },
+      {
+        "catalogueSize": 3,
+        "decision": "CANDIDATE_RECORDED",
+        "event": {
+          "id": "DC-4",
+          "kind": "candidate",
+          "payload": {
+            "id": "compression",
+            "scope": "actual Mac and representative models",
+            "source": "open research",
+            "statement": "Geometric representation provides substantial larger-model memory reduction while preserving quality",
+            "taskId": "GM-01-CONCEPT-EXEC-01",
+            "taskVersion": 1
+          }
+        },
+        "witnessSnapshot": null
+      },
+      {
+        "catalogueSize": 4,
+        "decision": "REVIEW_RECORDED",
+        "event": {
+          "id": "DC-5",
+          "kind": "review",
+          "payload": {
+            "frontier": 4,
+            "occurrences": [
+              "planet-frame"
+            ],
+            "taskId": "GM-01-CONCEPT-EXEC-01",
+            "taskVersion": 1
+          },
+          "witness": "DC-W5"
+        },
+        "witnessSnapshot": {
+          "eventId": "DC-5",
+          "id": "DC-W5",
+          "kind": "review_coverage",
+          "payload": {
+            "frontier": 4,
+            "occurrences": [
+              "planet-frame"
+            ],
+            "taskId": "GM-01-CONCEPT-EXEC-01",
+            "taskVersion": 1
+          },
+          "source": "Scoped review of source and experimental outputs; self-authored catalogue"
+        }
+      },
+      {
+        "catalogueSize": 5,
+        "decision": "AUTHORIZED_TASK_CHANGE",
+        "event": {
+          "id": "P01-1",
+          "kind": "task_change",
+          "payload": {
+            "deliverables": [
+              "cpu-reference-evidence",
+              "target-baseline",
+              "larger-trained-economics",
+              "optimized-streaming-baseline",
+              "metal",
+              "isolated-ollama",
+              "target-acceptance",
+              "historical-rre",
+              "edp"
+            ],
+            "question": "Owner-activated bounded prototype implementation, preserve immutable parent and separate target acceptance",
+            "taskId": "GM-01-CONCEPT-EXEC-01",
+            "taskVersion": 1
+          },
+          "witness": "P01-W1"
+        },
+        "witnessSnapshot": {
+          "eventId": "P01-1",
+          "id": "P01-W1",
+          "kind": "authorize_task",
+          "payload": {
+            "deliverables": [
+              "cpu-reference-evidence",
+              "target-baseline",
+              "larger-trained-economics",
+              "optimized-streaming-baseline",
+              "metal",
+              "isolated-ollama",
+              "target-acceptance",
+              "historical-rre",
+              "edp"
+            ],
+            "question": "Owner-activated bounded prototype implementation, preserve immutable parent and separate target acceptance",
+            "taskId": "GM-01-CONCEPT-EXEC-01",
+            "taskVersion": 1
+          },
+          "source": "Explicit owner activation in current conversation; prototype/activation.json; no production authorization or independent signature"
+        }
+      },
+      {
+        "catalogueSize": 6,
+        "decision": "ISSUE_RECORDED",
+        "event": {
+          "id": "P01-2",
+          "kind": "observe",
+          "payload": {
+            "classification": "omission",
+            "mechanism": "Previous immutable activation=false applies to prior infrastructure task, not current authorized prototype",
+            "occurrence": "activation-snapshot",
+            "target": "GM-01-CONCEPT-EXEC-01",
+            "targetVersion": 2,
+            "taskId": "GM-01-CONCEPT-EXEC-01",
+            "taskVersion": 2
+          },
+          "witness": "P01-W2"
+        },
+        "witnessSnapshot": {
+          "eventId": "P01-2",
+          "id": "P01-W2",
+          "kind": "observation",
+          "payload": {
+            "classification": "omission",
+            "mechanism": "Previous immutable activation=false applies to prior infrastructure task, not current authorized prototype",
+            "occurrence": "activation-snapshot",
+            "target": "GM-01-CONCEPT-EXEC-01",
+            "targetVersion": 2,
+            "taskId": "GM-01-CONCEPT-EXEC-01",
+            "taskVersion": 2
+          },
+          "source": "Parent historical source-lock and new activation record"
+        }
+      },
+      {
+        "catalogueSize": 7,
+        "decision": "DISPOSITION_RECORDED",
+        "event": {
+          "id": "P01-3",
+          "kind": "dispose",
+          "payload": {
+            "action": "restore",
+            "occurrence": "activation-snapshot",
+            "taskId": "GM-01-CONCEPT-EXEC-01",
+            "taskVersion": 2
+          },
+          "witness": "P01-W3"
+        },
+        "witnessSnapshot": {
+          "eventId": "P01-3",
+          "id": "P01-W3",
+          "kind": "disposition",
+          "payload": {
+            "action": "restore",
+            "occurrence": "activation-snapshot",
+            "taskId": "GM-01-CONCEPT-EXEC-01",
+            "taskVersion": 2
+          },
+          "source": "Owner explicit activation, preserve old snapshot"
+        }
+      },
+      {
+        "catalogueSize": 8,
+        "decision": "RESTORED_WITH_WITNESS",
+        "event": {
+          "id": "P01-4",
+          "kind": "restore",
+          "payload": {
+            "occurrence": "activation-snapshot",
+            "result": "Add activation overlay; preserve parent blobs and old receipt without interpreting them as current task status",
+            "taskId": "GM-01-CONCEPT-EXEC-01",
+            "taskVersion": 2
+          },
+          "witness": "P01-W4"
+        },
+        "witnessSnapshot": {
+          "eventId": "P01-4",
+          "id": "P01-W4",
+          "kind": "restoration",
+          "payload": {
+            "occurrence": "activation-snapshot",
+            "result": "Add activation overlay; preserve parent blobs and old receipt without interpreting them as current task status",
+            "taskId": "GM-01-CONCEPT-EXEC-01",
+            "taskVersion": 2
+          },
+          "source": "prototype/activation.json"
+        }
+      },
+      {
+        "catalogueSize": 8,
+        "decision": "CANDIDATE_RECORDED",
+        "event": {
+          "id": "P01-5",
+          "kind": "candidate",
+          "payload": {
+            "id": "cpu-p01",
+            "scope": "Synthetic integer controls, hosted Linux CPU; not wall-clock speed",
+            "source": "CI 47463789646, job 145495450452",
+            "statement": "100 reference checks passed; direct antipodal packed evaluation uses 72 products (73 with one defect), raw fallback exact",
+            "taskId": "GM-01-CONCEPT-EXEC-01",
+            "taskVersion": 2
+          }
+        },
+        "witnessSnapshot": null
+      },
+      {
+        "catalogueSize": 9,
+        "decision": "SUPPORTED_PROMOTION",
+        "event": {
+          "id": "P01-6",
+          "kind": "promote",
+          "payload": {
+            "scope": "Synthetic integer controls, hosted Linux CPU; not wall-clock speed",
+            "source": "Verified GitHub Actions step logs 47463789646; tested commit b48ef5f0bb4f3da43e72711cb82a117d4990a9bc",
+            "statement": "100 reference checks passed; direct antipodal packed evaluation uses 72 products (73 with one defect), raw fallback exact",
+            "target": "cpu-p01",
+            "version": 1
+          },
+          "witness": "P01-W6"
+        },
+        "witnessSnapshot": {
+          "eventId": "P01-6",
+          "id": "P01-W6",
+          "kind": "support",
+          "payload": {
+            "scope": "Synthetic integer controls, hosted Linux CPU; not wall-clock speed",
+            "source": "Verified GitHub Actions step logs 47463789646; tested commit b48ef5f0bb4f3da43e72711cb82a117d4990a9bc",
+            "statement": "100 reference checks passed; direct antipodal packed evaluation uses 72 products (73 with one defect), raw fallback exact",
+            "target": "cpu-p01",
+            "version": 1
+          },
+          "source": "GitHub Actions readback; reviewer-assembled catalogue"
+        }
+      },
+      {
+        "catalogueSize": 9,
+        "decision": "CANDIDATE_RECORDED",
+        "event": {
+          "id": "P01-7",
+          "kind": "candidate",
+          "payload": {
+            "id": "trained-p01",
+            "scope": "Pinned TinyStories-260K trained control, fixed tokens, CPU; no model-fit claim",
+            "source": "CI 47463789646, job 145495450452",
+            "statement": "36 trained matrices round-trip and 128/128 full logit vectors bitwise equal; 0 of 2148 tiles structured, full wire 287205 vs 273376 raw codes plus scales",
+            "taskId": "GM-01-CONCEPT-EXEC-01",
+            "taskVersion": 2
+          }
+        },
+        "witnessSnapshot": null
+      },
+      {
+        "catalogueSize": 10,
+        "decision": "SUPPORTED_PROMOTION",
+        "event": {
+          "id": "P01-8",
+          "kind": "promote",
+          "payload": {
+            "scope": "Pinned TinyStories-260K trained control, fixed tokens, CPU; no model-fit claim",
+            "source": "Verified GitHub Actions step logs 47463789646; tested commit b48ef5f0bb4f3da43e72711cb82a117d4990a9bc",
+            "statement": "36 trained matrices round-trip and 128/128 full logit vectors bitwise equal; 0 of 2148 tiles structured, full wire 287205 vs 273376 raw codes plus scales",
+            "target": "trained-p01",
+            "version": 1
+          },
+          "witness": "P01-W8"
+        },
+        "witnessSnapshot": {
+          "eventId": "P01-8",
+          "id": "P01-W8",
+          "kind": "support",
+          "payload": {
+            "scope": "Pinned TinyStories-260K trained control, fixed tokens, CPU; no model-fit claim",
+            "source": "Verified GitHub Actions step logs 47463789646; tested commit b48ef5f0bb4f3da43e72711cb82a117d4990a9bc",
+            "statement": "36 trained matrices round-trip and 128/128 full logit vectors bitwise equal; 0 of 2148 tiles structured, full wire 287205 vs 273376 raw codes plus scales",
+            "target": "trained-p01",
+            "version": 1
+          },
+          "source": "GitHub Actions readback; reviewer-assembled catalogue"
+        }
+      },
+      {
+        "catalogueSize": 11,
+        "decision": "ARTIFACT_VERIFIED",
+        "event": {
+          "id": "P01-9",
+          "kind": "artifact",
+          "payload": {
+            "artifact": "cpu-reference-evidence",
+            "digest": "2aa01f766cd04a75fa43d7376e0af5855fea4d95",
+            "revision": "b48ef5f0bb4f3da43e72711cb82a117d4990a9bc",
+            "taskId": "GM-01-CONCEPT-EXEC-01",
+            "taskVersion": 2
+          },
+          "witness": "P01-W9"
+        },
+        "witnessSnapshot": {
+          "eventId": "P01-9",
+          "id": "P01-W9",
+          "kind": "artifact_readback",
+          "payload": {
+            "artifact": "cpu-reference-evidence",
+            "digest": "2aa01f766cd04a75fa43d7376e0af5855fea4d95",
+            "revision": "b48ef5f0bb4f3da43e72711cb82a117d4990a9bc",
+            "taskId": "GM-01-CONCEPT-EXEC-01",
+            "taskVersion": 2
+          },
+          "source": "Actual committed trained regression source and passing CI logs; scoped artifact only"
+        }
+      },
+      {
+        "event": {
+          "id": "P01-10",
+          "kind": "review",
+          "payload": {
+            "frontier": 14,
+            "occurrences": [
+              "activation-snapshot"
+            ],
+            "taskId": "GM-01-CONCEPT-EXEC-01",
+            "taskVersion": 2
+          },
+          "witness": "P01-W10"
+        },
+        "decision": "REVIEW_RECORDED",
+        "catalogueSize": 12,
+        "witnessSnapshot": {
+          "eventId": "P01-10",
+          "id": "P01-W10",
+          "kind": "review_coverage",
+          "payload": {
+            "frontier": 14,
+            "occurrences": [
+              "activation-snapshot"
+            ],
+            "taskId": "GM-01-CONCEPT-EXEC-01",
+            "taskVersion": 2
+          },
+          "source": "Scoped review of activation, source custody, test log, negative compression and target gaps"
+        }
+      }
+    ],
+    "review": {
+      "frontier": 15,
+      "witness": "P01-W10",
+      "taskVersion": 2
+    },
+    "task": {
+      "deliverables": [
+        "cpu-reference-evidence",
+        "target-baseline",
+        "larger-trained-economics",
+        "optimized-streaming-baseline",
+        "metal",
+        "isolated-ollama",
+        "target-acceptance",
+        "historical-rre",
+        "edp"
+      ],
+      "id": "GM-01-CONCEPT-EXEC-01",
+      "question": "Owner-activated bounded prototype implementation, preserve immutable parent and separate target acceptance",
+      "version": 2
+    }
+  },
+  "replay": true,
+  "closure": {
+    "reviewClosed": true,
+    "epistemicClosed": true,
+    "operationalClosed": false,
+    "culminated": false
+  },
+  "parentReplay": true,
+  "selfTests": 117
+}

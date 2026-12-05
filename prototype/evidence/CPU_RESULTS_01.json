@@ -1,0 +1,69 @@
+{
+  "testedCommit": "b48ef5f0bb4f3da43e72711cb82a117d4990a9bc",
+  "workflow": 47463789646,
+  "job": 145495450452,
+  "scope": "hosted Linux CPU",
+  "tests": 100,
+  "trained": {
+    "matrices": 36,
+    "rawCodeBytes": 259328,
+    "scaleBytes": 14048,
+    "fullWireBytes": 287205,
+    "structured": 0,
+    "raw": 2148,
+    "steps": 128,
+    "bitwise": 128,
+    "top1": 128,
+    "maxAbs": 0
+  },
+  "packed": [
+    {
+      "shape": [
+        12,
+        12
+      ],
+      "kind": "structured",
+      "products": 72,
+      "denseProducts": 144,
+      "wire": 463
+    },
+    {
+      "shape": [
+        12,
+        12
+      ],
+      "kind": "one defect",
+      "products": 73,
+      "denseProducts": 144,
+      "wire": 462
+    },
+    {
+      "shape": [
+        25,
+        29
+      ],
+      "kind": "raw",
+      "products": 725,
+      "denseProducts": 725,
+      "wire": 1168
+    },
+    {
+      "shape": [
+        192,
+        192
+      ],
+      "kind": "raw",
+      "products": 36864,
+      "denseProducts": 36864,
+      "wire": 38224,
+      "explicitBufferSubtotal": 4280
+    }
+  ],
+  "governance": {
+    "protected": 78,
+    "fixtures": 11,
+    "nativeTests": 117,
+    "priorReplays": true
+  },
+  "targetMacMeasured": false
+}

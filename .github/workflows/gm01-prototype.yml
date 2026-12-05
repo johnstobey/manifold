@@ -26,6 +26,14 @@ jobs:
           test "$(git hash-object "$RUNNER_TEMP/gm01-weights.ts")" = "17376eba78653ee2cc3fa1ebbf5ec5deb9c0e51a"
       - name: Trained graph packed inference regression
         run: node prototype/trained-regression.mjs "$RUNNER_TEMP/gm01-weights.ts"
+      - name: Verify native activation and scoped RECA execution receipt
+        run: node prototype/verify-execution.mjs
+      - name: Baseline collector syntax and non-target refusal
+        run: |
+          python3 -m py_compile prototype/mac-baseline.py
+          set +e
+          python3 prototype/mac-baseline.py
+          test "$?" -eq 2
       - name: After conservation
         if: always()
         run: node specs/001-geometric-inference-manifold/verify-conservation.mjs && node specs/001-geometric-inference-manifold/infrastructure/verify.mjs
