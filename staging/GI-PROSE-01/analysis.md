@@ -1,0 +1,3 @@
+# Candidate consistency analysis
+FR-001→T01/T03→AC-01; FR-002→T02/T03→AC-02; FR-003/004→T04→AC-03; FR-005/008→T05/T08→AC-06; FR-006/007→T06→AC-04; FR-009→T07→AC-05. T09 independent review.
+Open evidence: actual full data schema/census and hash-vs-Rust parity; executable Labyrinth/H/M binding; course-specific rhetorical correspondences; native codec invocation; actual CLI and templates. No assumption these are completed. No semantic isomorphism claim from coordinate coverage. No new operator/classifier. No circular task dependencies identified in candidate graph. This is a manual consistency review, not executed Spec Kit analysis.
