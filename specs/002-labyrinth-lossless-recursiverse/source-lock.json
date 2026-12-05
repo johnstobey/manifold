@@ -1,0 +1,121 @@
+{
+  "schema": "GI-LAB-LTC-RVC/source-lock/1",
+  "date": "2026-12-05",
+  "status": "source custody candidate; no implementation or admission receipt",
+  "base": {
+    "repository": "johnstobey/manifold",
+    "commit": "45a4d9eb37c11d713b65562916892182e85601c0",
+    "tree": "e008153afde7709920496a01931a369b96eb50e8"
+  },
+  "sources": [
+    {
+      "repo": "Ravenproofs",
+      "ref": "3ca70459ea79ac33444ff053289194f10e70a1f5",
+      "path": "specs/ENGLISH_DICTIONARY_POPULATION_LABYRINTH_RECOVERY_2026-12-05.md",
+      "blob": "308538590a77951d39b10e6dc28251f9be2bd0f0"
+    },
+    {
+      "repo": "Ravenproofs",
+      "ref": "523856f38baf2dd147646862c8e9c8b0ec9f6844",
+      "path": "agent_results/GI-DICTPOP-01/direct/VERIFICATION_RECEIPT.json",
+      "blob": "4bd8b44a8b5ef94cf9c7f3afa1a8559d837aa947"
+    },
+    {
+      "repo": "Ravenproofs",
+      "ref": "523856f38baf2dd147646862c8e9c8b0ec9f6844",
+      "path": "agent_results/GI-DICTPOP-01/direct/S0_LATTICE.jsonl",
+      "blob": "1164dae8d41cfa7ff3cad2c797ac3e61c2d2e187",
+      "status": "inherited pin; full bytes not retrieved this turn"
+    },
+    {
+      "repo": "Ravenproofs",
+      "ref": "523856f38baf2dd147646862c8e9c8b0ec9f6844",
+      "path": "agent_results/GI-DICTPOP-01/direct/RELATIONAL_CONFIGS.jsonl",
+      "blob": "c441ab5cc115b74060b24e687ed30422326a4115",
+      "status": "inherited pin; full bytes not retrieved this turn"
+    },
+    {
+      "repo": "Ravenproofs",
+      "ref": "3ca70459ea79ac33444ff053289194f10e70a1f5",
+      "path": "research/GI-CPRX-TECH-01/RRE-RVC-01/specs/ENGLISH_MATH_AND_LANGUAGES_REALIZATION_SPEC.md",
+      "blob": "6a2434fd1d39cb57442439cb70c6c0c9520f5a75"
+    },
+    {
+      "repo": "Ravenproofs",
+      "ref": "bb088a5683fe290739be9d90ad19972487c3652b",
+      "path": "research/GI-CPRX-TECH-01/RRE-RVC-01/specs/LOSSLESS_TRANSLATION_CODEC_SPEC.md",
+      "blob": "8b41c0a9cf623ca849ad7b08d5f94684699040c1"
+    },
+    {
+      "repo": "Ravenproofs",
+      "ref": "bb088a5683fe290739be9d90ad19972487c3652b",
+      "path": "research/GI-CPRX-TECH-01/RRE-RVC-01/specs/OMNI_COLOR_SOLID_CONSTITUTION.md",
+      "blob": "f95a8ad3a80cb4770685bc65ab7e3dc8f33a9687",
+      "status": "inherited governing pin"
+    },
+    {
+      "repo": "Ravenproofs",
+      "ref": "bb088a5683fe290739be9d90ad19972487c3652b",
+      "path": "research/GI-CPRX-TECH-01/RRE-RVC-01/specs/OMNI_NATIVE_FILE_FORMAT_SPEC.md",
+      "blob": "cdb14730a3fe598306a61ef00802bd08d84b7605",
+      "status": "inherited governing pin"
+    },
+    {
+      "repo": "Recursiverse-Suite",
+      "ref": "5c17d5dbbd33b58f0e6bd59abd61aa5803779eca",
+      "path": "research/universal_kernel/2026-11-15/raw/repository_inspections/labyrinth.source.txt",
+      "blob": "a4a7e27981002e0f27ca888c17781347cc3b5a0a"
+    },
+    {
+      "repo": "Recursiverse-Suite",
+      "ref": "5c17d5dbbd33b58f0e6bd59abd61aa5803779eca",
+      "path": "integrations/rvc_master_20261029/languages/GRAMMARS.md",
+      "blob": "5c7d731812cad49b8e2fe123b6643d2ca443fa63"
+    },
+    {
+      "repo": "Ravenproofs",
+      "ref": "3ca70459ea79ac33444ff053289194f10e70a1f5",
+      "path": "coordination/LINEAR_EXECUTION_STANDARD.md",
+      "blob": "b627bda6f67d4761a73ef71e6788ff0020429cc1"
+    }
+  ],
+  "linear": {
+    "project": "P-RAV-2",
+    "existing": [
+      "RAV-14",
+      "RAV-18",
+      "RAV-20",
+      "RAV-22",
+      "RAV-23",
+      "RAV-26",
+      "RAV-28",
+      "RAV-30",
+      "RAV-32",
+      "RAV-34",
+      "RAV-37",
+      "RAV-38",
+      "RAV-39",
+      "RAV-41",
+      "RAV-42",
+      "RAV-47",
+      "RAV-78"
+    ],
+    "scope": "RAV-32 infrastructure, RAV-41 suite, RAV-42 self-hosting; existing issue scopes and current lease govern actual implementation",
+    "wgs": [
+      "RAV-79",
+      "RAV-80",
+      "RAV-81",
+      "RAV-82",
+      "RAV-83",
+      "RAV-84"
+    ]
+  },
+  "notExecuted": [
+    "official Spec Kit workflow",
+    "full corpus read/hash",
+    "native tests",
+    "supervisor lease",
+    "implementation",
+    "independent acceptance"
+  ]
+}
