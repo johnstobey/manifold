@@ -5,7 +5,7 @@ on:
       - '.github/workflows/gm01-spec-kit-adoption.yml'
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
 jobs:
   adoption:
     runs-on: ubuntu-latest
@@ -21,6 +21,7 @@ jobs:
           uv tool install specify-cli --from git+https://github.com/github/spec-kit.git@4ffb98d96e958f51492544e31a6edeee2f029cfd
           export PATH="$HOME/.local/bin:$PATH"
           specify --help
+          uv tool list
           specify init --help
           specify integration install --help
       - name: Isolated initialization and generated file review
@@ -29,16 +30,30 @@ jobs:
           git worktree add --detach "$RUNNER_TEMP/gm01-adoption" HEAD
           cd "$RUNNER_TEMP/gm01-adoption"
           cp .specify/memory/constitution.md "$RUNNER_TEMP/gm01-constitution.md"
-          specify init --here --force --integration claude
+          specify init --here --force --integration claude --ignore-agent-tools
           specify integration install codex
           cp "$RUNNER_TEMP/gm01-constitution.md" .specify/memory/constitution.md
           git status --short
           git diff --stat
           git diff --exit-code
+          git diff --cached --exit-code
           find .specify .claude .codex -type f -print 2>/dev/null || true
           git status --porcelain=v1 --untracked-files=all > "$RUNNER_TEMP/gm01-generated-paths.txt"
           git diff --binary > "$RUNNER_TEMP/gm01-generated-diff.patch"
           node specs/001-geometric-inference-manifold/verify-conservation.mjs
           node specs/001-geometric-inference-manifold/infrastructure/verify.mjs
+          git add -A
+          git diff --cached --name-status
+          if git diff --cached --name-only --diff-filter=MDT | grep .; then
+            echo "Tracked file change detected; refusing generated branch publication"
+            exit 1
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Official pinned Spec Kit generated agent integration (review required)"
+          node specs/001-geometric-inference-manifold/verify-conservation.mjs
+          node specs/001-geometric-inference-manifold/infrastructure/verify.mjs
+          git push origin HEAD:refs/heads/gm01/spec-kit-adoption-${GITHUB_RUN_ID}
       - name: After conservation on original checkout
+        if: always()
         run: node specs/001-geometric-inference-manifold/verify-conservation.mjs && node specs/001-geometric-inference-manifold/infrastructure/verify.mjs
