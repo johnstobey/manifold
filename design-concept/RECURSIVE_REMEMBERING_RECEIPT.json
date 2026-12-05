@@ -1,0 +1,24 @@
+{
+  "scope": "incremental recovery; not full corpus fixpoint",
+  "prior": "../pre-engineering/REMEMBERING_RECEIPT.json",
+  "priorRecaReplay": true,
+  "passes": [
+    {
+      "pass": 1,
+      "recovered": "parent 6 increments and correction; mathematical and spacetime specifications, prior crosswalk"
+    },
+    {
+      "pass": 2,
+      "recovered": "owner-adopted planetary registry and 144 occupancy; frame distinction; source-qualified Sacred Seals and SpecterFrame"
+    },
+    {
+      "pass": 3,
+      "derived": "recursive product path with depth; operation-preserving GQA chart and temporal online attention"
+    },
+    {
+      "pass": 4,
+      "verified": "native RECA replay, trained forward controls and lattice path controls; no universal neural compression"
+    }
+  ],
+  "limitations": "Full RRE runtime not invoked; no exhaustive native Jigsaw rerun (conserved earlier execution), no full archive or source fixpoint."
+}

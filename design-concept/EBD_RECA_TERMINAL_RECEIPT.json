@@ -1,0 +1,304 @@
+{
+  "status": "scoped review; not global culmination or EDP",
+  "kernel": "9ae549e225c05b6a69d2acbf36edef677e18c441",
+  "selfTests": 117,
+  "priorReplay": true,
+  "replay": true,
+  "closure": {
+    "reviewClosed": true,
+    "epistemicClosed": false,
+    "operationalClosed": false,
+    "culminated": false
+  },
+  "baseline": {
+    "task": {
+      "id": "GM-01-CONCEPT-EXEC-01",
+      "version": 1,
+      "question": "Recover intrinsic design, preserve findings and resolve neural correspondence",
+      "deliverables": [
+        "concept-package",
+        "full-source-fixpoint",
+        "large-model-resource-and-quality",
+        "target-metal",
+        "EDP-seal"
+      ]
+    },
+    "findings": [
+      {
+        "id": "prior",
+        "version": 1,
+        "statement": "Parent verified scoped findings conserved",
+        "scope": "increments 01–07",
+        "source": "7dcbc5c6fe114702f21270feab3da4ad03a4c862",
+        "status": "established"
+      },
+      {
+        "id": "gqa",
+        "version": 1,
+        "statement": "GQA-compatible permutation and online attention preserve 128 tested trained logit vectors each and combined",
+        "scope": "TinyStories CPU fixed token IDs",
+        "source": "5f96e1239504cae896a932eb21f22ffdb8cf3bc7",
+        "status": "established"
+      }
+    ]
+  },
+  "catalogue": [
+    {
+      "id": "DC-W1",
+      "eventId": "DC-1",
+      "kind": "observation",
+      "payload": {
+        "taskId": "GM-01-CONCEPT-EXEC-01",
+        "taskVersion": 1,
+        "occurrence": "planet-frame",
+        "target": "GM-01-CONCEPT-EXEC-01",
+        "targetVersion": 1,
+        "mechanism": "Cancer-origin proposal and Aries-origin adopted registry must not be conflated",
+        "classification": "omission"
+      },
+      "source": "94df001cad57b1df10fa31745aeb5e80922abafa"
+    },
+    {
+      "id": "DC-W2",
+      "eventId": "DC-2",
+      "kind": "disposition",
+      "payload": {
+        "taskId": "GM-01-CONCEPT-EXEC-01",
+        "taskVersion": 1,
+        "occurrence": "planet-frame",
+        "action": "restore"
+      },
+      "source": "94df001cad57b1df10fa31745aeb5e80922abafa"
+    },
+    {
+      "id": "DC-W3",
+      "eventId": "DC-3",
+      "kind": "restoration",
+      "payload": {
+        "taskId": "GM-01-CONCEPT-EXEC-01",
+        "taskVersion": 1,
+        "occurrence": "planet-frame",
+        "result": "Recover adopted registry with explicit frame transport and historical scope"
+      },
+      "source": "PLANETARY_OPERATOR_ARCHITECTURE.md"
+    },
+    {
+      "id": "DC-W5",
+      "eventId": "DC-5",
+      "kind": "review_coverage",
+      "payload": {
+        "taskId": "GM-01-CONCEPT-EXEC-01",
+        "taskVersion": 1,
+        "occurrences": [
+          "planet-frame"
+        ],
+        "frontier": 4
+      },
+      "source": "Scoped review of source and experimental outputs; self-authored catalogue"
+    }
+  ],
+  "state": {
+    "artifacts": [],
+    "findings": [
+      {
+        "history": [],
+        "id": "prior",
+        "scope": "increments 01–07",
+        "source": "7dcbc5c6fe114702f21270feab3da4ad03a4c862",
+        "statement": "Parent verified scoped findings conserved",
+        "status": "established",
+        "taskVersion": 1,
+        "version": 1
+      },
+      {
+        "history": [],
+        "id": "gqa",
+        "scope": "TinyStories CPU fixed token IDs",
+        "source": "5f96e1239504cae896a932eb21f22ffdb8cf3bc7",
+        "statement": "GQA-compatible permutation and online attention preserve 128 tested trained logit vectors each and combined",
+        "status": "established",
+        "taskVersion": 1,
+        "version": 1
+      },
+      {
+        "history": [],
+        "id": "compression",
+        "scope": "actual Mac and representative models",
+        "source": "open research",
+        "statement": "Geometric representation provides substantial larger-model memory reduction while preserving quality",
+        "status": "candidate",
+        "taskVersion": 1,
+        "version": 1
+      }
+    ],
+    "issues": [
+      {
+        "classification": "omission",
+        "disposition": "DC-W2",
+        "id": "planet-frame",
+        "mechanism": "Cancer-origin proposal and Aries-origin adopted registry must not be conflated",
+        "restoration": "DC-W3",
+        "status": "restored",
+        "target": "GM-01-CONCEPT-EXEC-01",
+        "targetVersion": 1,
+        "taskVersion": 1,
+        "witness": "DC-W1"
+      }
+    ],
+    "log": [
+      {
+        "catalogueSize": 1,
+        "decision": "ISSUE_RECORDED",
+        "event": {
+          "id": "DC-1",
+          "kind": "observe",
+          "payload": {
+            "classification": "omission",
+            "mechanism": "Cancer-origin proposal and Aries-origin adopted registry must not be conflated",
+            "occurrence": "planet-frame",
+            "target": "GM-01-CONCEPT-EXEC-01",
+            "targetVersion": 1,
+            "taskId": "GM-01-CONCEPT-EXEC-01",
+            "taskVersion": 1
+          },
+          "witness": "DC-W1"
+        },
+        "witnessSnapshot": {
+          "eventId": "DC-1",
+          "id": "DC-W1",
+          "kind": "observation",
+          "payload": {
+            "classification": "omission",
+            "mechanism": "Cancer-origin proposal and Aries-origin adopted registry must not be conflated",
+            "occurrence": "planet-frame",
+            "target": "GM-01-CONCEPT-EXEC-01",
+            "targetVersion": 1,
+            "taskId": "GM-01-CONCEPT-EXEC-01",
+            "taskVersion": 1
+          },
+          "source": "94df001cad57b1df10fa31745aeb5e80922abafa"
+        }
+      },
+      {
+        "catalogueSize": 2,
+        "decision": "DISPOSITION_RECORDED",
+        "event": {
+          "id": "DC-2",
+          "kind": "dispose",
+          "payload": {
+            "action": "restore",
+            "occurrence": "planet-frame",
+            "taskId": "GM-01-CONCEPT-EXEC-01",
+            "taskVersion": 1
+          },
+          "witness": "DC-W2"
+        },
+        "witnessSnapshot": {
+          "eventId": "DC-2",
+          "id": "DC-W2",
+          "kind": "disposition",
+          "payload": {
+            "action": "restore",
+            "occurrence": "planet-frame",
+            "taskId": "GM-01-CONCEPT-EXEC-01",
+            "taskVersion": 1
+          },
+          "source": "94df001cad57b1df10fa31745aeb5e80922abafa"
+        }
+      },
+      {
+        "catalogueSize": 3,
+        "decision": "RESTORED_WITH_WITNESS",
+        "event": {
+          "id": "DC-3",
+          "kind": "restore",
+          "payload": {
+            "occurrence": "planet-frame",
+            "result": "Recover adopted registry with explicit frame transport and historical scope",
+            "taskId": "GM-01-CONCEPT-EXEC-01",
+            "taskVersion": 1
+          },
+          "witness": "DC-W3"
+        },
+        "witnessSnapshot": {
+          "eventId": "DC-3",
+          "id": "DC-W3",
+          "kind": "restoration",
+          "payload": {
+            "occurrence": "planet-frame",
+            "result": "Recover adopted registry with explicit frame transport and historical scope",
+            "taskId": "GM-01-CONCEPT-EXEC-01",
+            "taskVersion": 1
+          },
+          "source": "PLANETARY_OPERATOR_ARCHITECTURE.md"
+        }
+      },
+      {
+        "catalogueSize": 3,
+        "decision": "CANDIDATE_RECORDED",
+        "event": {
+          "id": "DC-4",
+          "kind": "candidate",
+          "payload": {
+            "id": "compression",
+            "scope": "actual Mac and representative models",
+            "source": "open research",
+            "statement": "Geometric representation provides substantial larger-model memory reduction while preserving quality",
+            "taskId": "GM-01-CONCEPT-EXEC-01",
+            "taskVersion": 1
+          }
+        },
+        "witnessSnapshot": null
+      },
+      {
+        "event": {
+          "id": "DC-5",
+          "kind": "review",
+          "payload": {
+            "frontier": 4,
+            "occurrences": [
+              "planet-frame"
+            ],
+            "taskId": "GM-01-CONCEPT-EXEC-01",
+            "taskVersion": 1
+          },
+          "witness": "DC-W5"
+        },
+        "decision": "REVIEW_RECORDED",
+        "catalogueSize": 4,
+        "witnessSnapshot": {
+          "eventId": "DC-5",
+          "id": "DC-W5",
+          "kind": "review_coverage",
+          "payload": {
+            "frontier": 4,
+            "occurrences": [
+              "planet-frame"
+            ],
+            "taskId": "GM-01-CONCEPT-EXEC-01",
+            "taskVersion": 1
+          },
+          "source": "Scoped review of source and experimental outputs; self-authored catalogue"
+        }
+      }
+    ],
+    "review": {
+      "frontier": 5,
+      "witness": "DC-W5",
+      "taskVersion": 1
+    },
+    "task": {
+      "deliverables": [
+        "concept-package",
+        "full-source-fixpoint",
+        "large-model-resource-and-quality",
+        "target-metal",
+        "EDP-seal"
+      ],
+      "id": "GM-01-CONCEPT-EXEC-01",
+      "question": "Recover intrinsic design, preserve findings and resolve neural correspondence",
+      "version": 1
+    }
+  },
+  "publication": "Git readback pending at receipt construction; not a verified artifact event"
+}

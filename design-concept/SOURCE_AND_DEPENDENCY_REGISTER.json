@@ -1,0 +1,99 @@
+{
+  "parent": "7dcbc5c6fe114702f21270feab3da4ad03a4c862",
+  "parentProvenance": "../pre-engineering/SOURCE_PROVENANCE_REGISTER.json",
+  "new": [
+    {
+      "repo": "johnstobey/Ravenproofs",
+      "ref": "2010e7b52ed53539223a0ebfcb6399453f3eb2f1",
+      "path": "research/GEOMETRIC_INTELLIGENCE_INNOVATION/GI-SR-01/WEBSITE/TMW-01/analysis/PLANETARY_MATRIX_016.json",
+      "blob": "94df001cad57b1df10fa31745aeb5e80922abafa"
+    },
+    {
+      "repo": "johnstobey/Ravenproofs",
+      "ref": "2010e7b52ed53539223a0ebfcb6399453f3eb2f1",
+      "path": "research/GEOMETRIC_INTELLIGENCE_BLUEPRINT/MATHEMATICAL_ARCHITECTURE.md",
+      "blob": "fba04b564818ff40426cbd387e691b57afb7c9b0"
+    },
+    {
+      "repo": "johnstobey/Ravenproofs",
+      "ref": "2010e7b52ed53539223a0ebfcb6399453f3eb2f1",
+      "path": "design/specterframe/SPECTERFRAME_DESIGN_RECOVERY_2026-12-04.md",
+      "blob": "f8a360b4af5204a57d82ebb8f8cf62120b4548cc"
+    },
+    {
+      "repo": "johnstobey/Ravenproofs",
+      "ref": "2010e7b52ed53539223a0ebfcb6399453f3eb2f1",
+      "path": "research/GEOMETRIC_INTELLIGENCE_INNOVATION/artifacts/SACRED_SEALS_OBSIDIAN_CODEX_RECONCILIATION_2026-12-04.md",
+      "blob": "c66492e19a9dd03c5f953a7a2cb69554c7d528f3"
+    },
+    {
+      "repo": "johnstobey/Ravenproofs",
+      "ref": "25056ec03065a31074a170659519f9f2b0604d03",
+      "path": "research/GI-CPRX-TECH-01/RECA-NG-01/reca-v0.3.mjs",
+      "blob": "9ae549e225c05b6a69d2acbf36edef677e18c441"
+    }
+  ],
+  "trained": {
+    "source": "https://github.com/maddiedreese/cc-storytime/blob/9f8d44f978f3d57b0fcc6ed52c53babfddc4e88f/hooks/weights.ts",
+    "blob": "17376eba78653ee2cc3fa1ebbf5ec5deb9c0e51a",
+    "script": "experiments/gqa-online-probe.mjs",
+    "scriptBlob": "5f96e1239504cae896a932eb21f22ffdb8cf3bc7",
+    "shape": [
+      64,
+      172,
+      5,
+      8,
+      4,
+      512,
+      512
+    ],
+    "groups": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "query": [
+      7,
+      6,
+      3,
+      2,
+      1,
+      0,
+      5,
+      4
+    ],
+    "steps": 128,
+    "logitsPerStep": 512,
+    "permuted": {
+      "bitwise": 128,
+      "top1": 128,
+      "maxAbs": 0
+    },
+    "online": {
+      "bitwise": 128,
+      "top1": 128,
+      "maxAbs": 0
+    },
+    "both": {
+      "bitwise": 128,
+      "top1": 128,
+      "maxAbs": 0
+    },
+    "negative": {
+      "bitwise": 0,
+      "top1": 59,
+      "maxAbs": 14.217571258544922,
+      "relativeL2": 0.24610451486250234
+    },
+    "scope": "actual pretrained TinyStories-260K row-int8, independent JS CPU runner, fixed token IDs, no tokenizer or larger-model quality benchmark"
+  },
+  "open": [
+    "full historical branches and archive",
+    "original RRE runtime beyond recovered components",
+    "dispatch and exact geometry",
+    "larger checkpoints",
+    "target Mac",
+    "EDP seal"
+  ]
+}

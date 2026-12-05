@@ -1,0 +1,65 @@
+{
+  "trained": {
+    "source": "https://github.com/maddiedreese/cc-storytime/blob/9f8d44f978f3d57b0fcc6ed52c53babfddc4e88f/hooks/weights.ts",
+    "blob": "17376eba78653ee2cc3fa1ebbf5ec5deb9c0e51a",
+    "script": "experiments/gqa-online-probe.mjs",
+    "scriptBlob": "5f96e1239504cae896a932eb21f22ffdb8cf3bc7",
+    "shape": [
+      64,
+      172,
+      5,
+      8,
+      4,
+      512,
+      512
+    ],
+    "groups": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "query": [
+      7,
+      6,
+      3,
+      2,
+      1,
+      0,
+      5,
+      4
+    ],
+    "steps": 128,
+    "logitsPerStep": 512,
+    "permuted": {
+      "bitwise": 128,
+      "top1": 128,
+      "maxAbs": 0
+    },
+    "online": {
+      "bitwise": 128,
+      "top1": 128,
+      "maxAbs": 0
+    },
+    "both": {
+      "bitwise": 128,
+      "top1": 128,
+      "maxAbs": 0
+    },
+    "negative": {
+      "bitwise": 0,
+      "top1": 59,
+      "maxAbs": 14.217571258544922,
+      "relativeL2": 0.24610451486250234
+    },
+    "scope": "actual pretrained TinyStories-260K row-int8, independent JS CPU runner, fixed token IDs, no tokenizer or larger-model quality benchmark"
+  },
+  "lattice": {
+    "checks": 998,
+    "paths": 320,
+    "maxDepth": 256,
+    "scope": "candidate product path codec; no arbitrary information compression or historical native recursion extension claimed"
+  },
+  "priorRecaReplay": true,
+  "nativeRecaSelfTests": 117
+}
