@@ -20,6 +20,12 @@ jobs:
         run: node --input-type=module -e 'import fs from "node:fs";import {execFileSync} from "node:child_process";for(const x of JSON.parse(fs.readFileSync("prototype/source-lock.json")).sources){if(execFileSync("git",["hash-object",x.local],{encoding:"utf8"}).trim()!==x.blob)throw Error(x.local)}'
       - name: Exact CPU reference and bounded streaming
         run: node prototype/test.mjs
+      - name: Fetch pinned trained control and verify custody
+        run: |
+          curl --fail --location --retry 2 'https://raw.githubusercontent.com/maddiedreese/cc-storytime/9f8d44f978f3d57b0fcc6ed52c53babfddc4e88f/hooks/weights.ts' -o "$RUNNER_TEMP/gm01-weights.ts"
+          test "$(git hash-object "$RUNNER_TEMP/gm01-weights.ts")" = "17376eba78653ee2cc3fa1ebbf5ec5deb9c0e51a"
+      - name: Trained graph packed inference regression
+        run: node prototype/trained-regression.mjs "$RUNNER_TEMP/gm01-weights.ts"
       - name: After conservation
         if: always()
         run: node specs/001-geometric-inference-manifold/verify-conservation.mjs && node specs/001-geometric-inference-manifold/infrastructure/verify.mjs
