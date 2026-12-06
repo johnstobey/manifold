@@ -40,9 +40,32 @@
     }
   ],
   "unresolved": [
-    "Rust crate and binary custody",
     "GI-PROSE terminal package",
     "native governance and checkpoint bindings",
-    "v12 parser/lowering"
-  ]
+    "v12 parser/lowering",
+    "compatible Rust binary custody or compiler and dependencies"
+  ],
+  "rust": {
+    "repository": "johnstobey/Machine",
+    "path": "dual-ring-research/codex/rust-runtime",
+    "crate": "codex-native",
+    "cargoBlob": "9a18c5813b9359c9d4cc0d10ad199f3d4ce613ae",
+    "mainBlob": "89d98fc629d7e6e3e4e88ed8b367c0c0054a2353",
+    "readmeBlob": "7e73d4f052ac46c74892a6b04c7eb385f874200e",
+    "status": "SOURCE_INSPECTED_NOT_EXECUTED",
+    "languages": [
+      "fulgurite",
+      "shorthand",
+      "obsidian",
+      "dewey",
+      "machine"
+    ],
+    "gaps": [
+      "v12 anchored direction and explicit execution modes",
+      "node-weighted execution",
+      "complete Dewey semantic validation",
+      "v12 envelope and governance",
+      "runtime binary custody and toolchain"
+    ]
+  }
 }
