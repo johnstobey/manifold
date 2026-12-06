@@ -17,7 +17,15 @@
     "node": "v22.16.0",
     "rust": "not found on PATH",
     "gitNetwork": "DNS failure",
-    "packageRecovery": "unresolved"
+    "packageRecovery": "unresolved",
+    "nativePackaging": {
+      "repository": "johnstobey/Machine",
+      "commit": "ee608a712b459c49de730305c59a52b02a2fe9e4",
+      "runId": 47595415360,
+      "status": "IN_PROGRESS_AT_INSPECTION",
+      "production": "Rust",
+      "javascript": "optional differential oracle"
+    }
   },
   "allowedWrites": [
     "specs/002-sovereign-relational-context/*"
