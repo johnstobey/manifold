@@ -7,3 +7,7 @@
 - [ ] T06 Execute negative controls and restart verification; measure runtime (R05–06/A04–05).
 - [ ] T07 Execute matched literary control and independent review; preserve unresolved scope; existing EDP disposition (A06).
 No checkbox implies a new Linear assignment or acceptance. Reconcile with existing RAV-98 and relevant workstreams before execution, preserve original five-turn ceiling and authorization boundaries.
+
+- [x] Specify and commit native Rust packaging workflow (Machine ee608a712b459c49de730305c59a52b02a2fe9e4).
+- [ ] Retrieve verified binary artifact; validate ABI and hashes; execute local native fixtures.
+- [ ] Compile v12 law/physics bindings and complete CT01–11 with actual receipts.
