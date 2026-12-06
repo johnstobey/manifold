@@ -1,0 +1,27 @@
+{
+  "schema": "ENGINEERING/12",
+  "featureId": "SR-CONTEXT-01",
+  "status": "SPECIFIED",
+  "authority": {
+    "codexCommit": "6bfeaea4d6bc4a16ecdc831569508e553ea9be96",
+    "codexBlob": "ccdee2c62dd01879ee8c31a63c14d09e65fd9d9d"
+  },
+  "sourcePins": {
+    "obsidian": "4df71230e49e79b0776c91c8557c7e48bfd807c0",
+    "kernel": "1d497cb51752635333b59b9c05a8f072337dc80b",
+    "omega": "3da1ca59a3d7086a46b901da39f9a6c10f9176ec",
+    "geometry": "2476aee5b5a2219e3d59e7cf0d77bfe5ceff697b",
+    "omegaDewey": "a8078c1b40cc2a65ba2abb47af2c208532f98324"
+  },
+  "runtime": {
+    "node": "v22.16.0",
+    "rust": "not found on PATH",
+    "gitNetwork": "DNS failure",
+    "packageRecovery": "unresolved"
+  },
+  "allowedWrites": [
+    "specs/002-sovereign-relational-context/*"
+  ],
+  "activation": "SPECIFICATION_ONLY",
+  "predecessorCheckpoint": null
+}
