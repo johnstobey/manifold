@@ -1,0 +1,48 @@
+{
+  "schema": "ENGINEERING/12-registry",
+  "sourceRoot": "johnstobey/Recursiverse-Suite/integrations/rvc_master_20261029/native/rk3/src/",
+  "entries": [
+    {
+      "file": "obsidian_dewey_v1.mjs",
+      "entrypoint": "parseObsidian",
+      "blob": "4df71230e49e79b0776c91c8557c7e48bfd807c0",
+      "status": "SOURCE_INSPECTED_NOT_EXECUTED"
+    },
+    {
+      "file": "obsidian_dewey_v1.mjs",
+      "entrypoint": "restoreObsidian",
+      "blob": "4df71230e49e79b0776c91c8557c7e48bfd807c0",
+      "status": "SOURCE_INSPECTED_NOT_EXECUTED"
+    },
+    {
+      "file": "obsidian_dewey_v1.mjs",
+      "entrypoint": "parseFulguriteSubset",
+      "blob": "4df71230e49e79b0776c91c8557c7e48bfd807c0",
+      "status": "SOURCE_INSPECTED_NOT_EXECUTED"
+    },
+    {
+      "file": "geometric_field_v0.mjs",
+      "entrypoint": "transform",
+      "blob": "2476aee5b5a2219e3d59e7cf0d77bfe5ceff697b",
+      "status": "SOURCE_INSPECTED_NOT_EXECUTED"
+    },
+    {
+      "file": "omega_dewey_geometry_v1.mjs",
+      "entrypoint": "encodeOmegaDewey",
+      "blob": "a8078c1b40cc2a65ba2abb47af2c208532f98324",
+      "status": "SOURCE_INSPECTED_NOT_EXECUTED"
+    },
+    {
+      "file": "omega_dewey_geometry_v1.mjs",
+      "entrypoint": "decodeOmegaDewey",
+      "blob": "a8078c1b40cc2a65ba2abb47af2c208532f98324",
+      "status": "SOURCE_INSPECTED_NOT_EXECUTED"
+    }
+  ],
+  "unresolved": [
+    "Rust crate and binary custody",
+    "GI-PROSE terminal package",
+    "native governance and checkpoint bindings",
+    "v12 parser/lowering"
+  ]
+}
