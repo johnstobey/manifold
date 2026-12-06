@@ -1,0 +1,13 @@
+{
+  "schema": "ENGINEERING/12-geometry",
+  "carrier": "Z12xZ12",
+  "address": "[a,b]",
+  "cardinality": 144,
+  "delta": "(b-a) mod 12",
+  "aspect": "min(delta,12-delta)",
+  "frame": "canonical 30 degree",
+  "physicalIncidence": "UNRESOLVED",
+  "routing": "UNRESOLVED",
+  "roles": "authorization/candidate execution, interim profile",
+  "sourceArtwork": "exact hash pending"
+}
