@@ -1,7 +1,7 @@
 {
   "schema": "ENGINEERING/12",
   "featureId": "SR-CONTEXT-01",
-  "status": "SPECIFIED",
+  "status": "PARTIAL_EXECUTED",
   "authority": {
     "codexCommit": "6bfeaea4d6bc4a16ecdc831569508e553ea9be96",
     "codexBlob": "ccdee2c62dd01879ee8c31a63c14d09e65fd9d9d"
@@ -17,12 +17,12 @@
     "node": "v22.16.0",
     "rust": "not found on PATH",
     "gitNetwork": "DNS failure",
-    "packageRecovery": "unresolved",
+    "packageRecovery": "terminal candidate recovered and reproduced; production corpus absent",
     "nativePackaging": {
       "repository": "johnstobey/Machine",
       "commit": "ee608a712b459c49de730305c59a52b02a2fe9e4",
       "runId": 47595415360,
-      "status": "IN_PROGRESS_AT_INSPECTION",
+      "status": "SUCCESS_LOCAL_EXECUTION",
       "production": "Rust",
       "javascript": "optional differential oracle"
     }
@@ -31,5 +31,5 @@
     "specs/002-sovereign-relational-context/*"
   ],
   "activation": "SPECIFICATION_ONLY",
-  "predecessorCheckpoint": null
+  "predecessorCheckpoint": "INTEGRATION_CHECKPOINT_001.json"
 }
