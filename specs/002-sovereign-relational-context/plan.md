@@ -7,3 +7,6 @@ Candidate planning only; no prototype activation or additional GI-PROSE-01 turn.
 5. Exercise adversarial controls, exact roundtrip, restart, resource measurement and matched geometry-off prose comparison. Publish exact commands/hashes/results and independent review disposition. No promotion merely because prose is produced.
 6. Integrate geometrical handshake and existing verified runtime after source-bound mapping; report residuals individually; no global block on independent bounded demonstration.
 Owner decisions Q01–Q03 affect only their dependent lanes. Existing Spec Kit CLI initialization remains distinct; these manually authored files are not CLI receipts.
+
+### Native transport
+Build and test via Machine portable workflow at ee608a712b459c49de730305c59a52b02a2fe9e4; retrieve through authorized artifact connector, materialize, verify hashes and linkage, execute native fixtures and compare typed traces. Local DNS/compiler failure is scoped to direct retrieval/build.
