@@ -30,3 +30,6 @@ A06 independent verification and existing EDP disposition; no self-certification
 Q01 Does the left/right ring represent authorization/execution or Clearing/Alignment (or two explicit frames of one geometry)?
 Q02 Is the original image authoritative for every vertex/edge, or may an explicit routing layer encode the 144 addresses without requiring 144 physical intersections?
 Q03 Confirm whether the first context-window demonstration is geometric prose (the existing RAV-98 objective) or general bidirectional language translation; do not silently substitute.
+
+### Native runtime requirement
+Production runtime is existing Rust codex-native; JS is optional differential oracle, not dependency. Portable package must be source-pinned, ABI-compatible, checksum-verified and tested offline. No acceptance until CT01–11 evidence.
