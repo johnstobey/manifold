@@ -12,3 +12,7 @@ Status: project-specific binding of existing governing sources, not a replacemen
 6. Claims must match test scope. Exact source reconstruction, numerical equivalence, compression, speed, physical memory and task quality are distinct. Preserve negative and incomplete outcomes; no inferred planetary neural coefficients or physical field claims.
 
 Use specs/001-geometric-inference-manifold/ for the initial traceable work package. Do not run a constitution generation step that overwrites this adapter or the governing sources.
+
+## Codex v12 engineering binding
+
+Apply [Tobey Codex v12 A003+A004](../../specs/003-codex-v12-bridge/CODEX_V12.md), pinned at commit `6bfeaea4d6bc4a16ecdc831569508e553ea9be96`, blob `ccdee2c62dd01879ee8c31a63c14d09e65fd9d9d`, Parts VII–VIII, to new feature specifications, plans, tasks, execution contracts and evidence. Use ENGINEERING/12 logical packet and SR-CONTEXT/12 profile in `specs/002-sovereign-relational-context/`. Preserve superior governance, existing EDP disposition, scope, and closed root ceilings. This binding is not CLI initialization or runtime activation.
