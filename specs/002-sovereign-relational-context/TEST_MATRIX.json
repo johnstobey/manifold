@@ -1,0 +1,71 @@
+{
+  "schema": "ENGINEERING/12-test-matrix",
+  "tests": [
+    {
+      "id": "CT01",
+      "oracleRef": "Codex:8.6:CT01",
+      "status": "UNRESOLVED",
+      "evidenceRefs": []
+    },
+    {
+      "id": "CT02",
+      "oracleRef": "Codex:8.6:CT02",
+      "status": "UNRESOLVED",
+      "evidenceRefs": []
+    },
+    {
+      "id": "CT03",
+      "oracleRef": "Codex:8.6:CT03",
+      "status": "UNRESOLVED",
+      "evidenceRefs": []
+    },
+    {
+      "id": "CT04",
+      "oracleRef": "Codex:8.6:CT04",
+      "status": "UNRESOLVED",
+      "evidenceRefs": []
+    },
+    {
+      "id": "CT05",
+      "oracleRef": "Codex:8.6:CT05",
+      "status": "UNRESOLVED",
+      "evidenceRefs": []
+    },
+    {
+      "id": "CT06",
+      "oracleRef": "Codex:8.6:CT06",
+      "status": "UNRESOLVED",
+      "evidenceRefs": []
+    },
+    {
+      "id": "CT07",
+      "oracleRef": "Codex:8.6:CT07",
+      "status": "UNRESOLVED",
+      "evidenceRefs": []
+    },
+    {
+      "id": "CT08",
+      "oracleRef": "Codex:8.6:CT08",
+      "status": "UNRESOLVED",
+      "evidenceRefs": []
+    },
+    {
+      "id": "CT09",
+      "oracleRef": "Codex:8.6:CT09",
+      "status": "UNRESOLVED",
+      "evidenceRefs": []
+    },
+    {
+      "id": "CT10",
+      "oracleRef": "Codex:8.6:CT10",
+      "status": "UNRESOLVED",
+      "evidenceRefs": []
+    },
+    {
+      "id": "CT11",
+      "oracleRef": "Codex:8.6:CT11",
+      "status": "UNRESOLVED",
+      "evidenceRefs": []
+    }
+  ]
+}
