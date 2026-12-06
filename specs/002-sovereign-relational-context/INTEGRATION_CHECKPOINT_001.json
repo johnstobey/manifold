@@ -1,0 +1,33 @@
+{
+  "schema": "SR-CONTEXT/integration-checkpoint/1",
+  "authority": "Owner EXECUTE; separate SR-CONTEXT candidate, no reopening GI-PROSE root",
+  "terminalArchiveSha256": "564e15fd155d6ebdd5f34d67d408732c03a4de32c14b82d34356d5757e7bd387",
+  "terminalManifestChecks": 81,
+  "runtimeManifestChecks": 43,
+  "tests": 29,
+  "essaySha256": "0545fcc9351d9afad1158d2473aac98319f0cf140160dbbfc2c86243e7ced1b6",
+  "controlSha256": "3cd33fd4850a5dd67bc697077de80556035dd66fe69c32e7c66ffe76e45ce545",
+  "graphSha256": "5e1e609e6e01fed4d3f1775e68409828b8c6402310bc6b891393740c8c0ca7dd",
+  "nativeBinarySha256": "bbb428ab9bbf60a26e6b67610bf54567b0bc3b85ac87badbd0f804a49844b0cd",
+  "freshNativeAspectTransitions": 84,
+  "freshNativeAntipodeCrossChecks": 36,
+  "reflectionRustResidual": 36,
+  "nativeNegativeControls": 3,
+  "elapsedMs": 406,
+  "commands": [
+    "sha256sum -c TERMINAL_SHA256SUMS",
+    "sha256sum -c ../RUNTIME_SHA256SUMS",
+    "python -m unittest -q test_engine.py test_extension.py",
+    "python run_turn4.py",
+    "python native_bridge.py"
+  ],
+  "residuals": [
+    "production corpus files not local",
+    "RMS full dispatch and Rust Labyrinth lexicon parity",
+    "v12 grammar and signed governance/handshake integration",
+    "physical artifact incidence",
+    "surface entailment and independent review",
+    "Recursiverse migration"
+  ],
+  "status": "PARTIAL_EXECUTED"
+}
