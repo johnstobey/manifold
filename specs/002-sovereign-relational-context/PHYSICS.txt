@@ -1,0 +1,4 @@
+# Candidate Fulgurite/12 bindings; not executable until registry and inputs resolve.
+OP sr-context:rotate geometry:transform ["input:bits"] {"offset":3,"orientation":1} output:bits SR-CONTEXT-01 source:geometry
+CHECK sr-context:restore obsidian:restoreObsidian ["input:record"] SR-CONTEXT-01 source:obsidian
+# handshake, admission, ledger, language planning and finalization require actual source binding; do not substitute.
