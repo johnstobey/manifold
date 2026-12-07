@@ -1,0 +1,82 @@
+{
+  "root": "12f07dd6d1c3704e2f21f02b6d3d75537e2f0d81",
+  "extension": "e4f19ded56861baaf0528d4c1cb23e2afbbb9655",
+  "predecessor": "ba7837fea3d08808b4fa58b8d0cd7f7e01d3f12c",
+  "ledger": "7da62f729c3fef9181354d028aa8ba2f2dbb3b08",
+  "lock": "1887d596154e32f53b2dd6fb817a7c7f24e4f956",
+  "archive_sha256": "564e15fd155d6ebdd5f34d67d408732c03a4de32c14b82d34356d5757e7bd387",
+  "manifest": {
+    "terminal": 81,
+    "runtime": 43,
+    "binary": 11
+  },
+  "regression": {
+    "command": "python -m unittest -q test_engine.py test_extension.py",
+    "exit": 0,
+    "passed": 29,
+    "failed": 0
+  },
+  "replay": {
+    "command": "python run_turn4.py",
+    "exit": 0,
+    "graph_sha256": "5e1e609e6e01fed4d3f1775e68409828b8c6402310bc6b891393740c8c0ca7dd",
+    "essay_sha256": "0545fcc9351d9afad1158d2473aac98319f0cf140160dbbfc2c86243e7ced1b6",
+    "control_sha256": "3cd33fd4850a5dd67bc697077de80556035dd66fe69c32e7c66ffe76e45ce545"
+  },
+  "native": {
+    "source_commit": "ee608a712b459c49de730305c59a52b02a2fe9e4",
+    "binary_sha256": "bbb428ab9bbf60a26e6b67610bf54567b0bc3b85ac87badbd0f804a49844b0cd",
+    "policy_blob": "bf00bb534ae7947c283fc55f674aad726269e25d",
+    "policy_sha256": "c8b8e799f66e4255b78b7678557ae0adc6f102f2243f5139f4985d5db63df62d",
+    "script_commit": "2730b695eabd7e382f5500c53febc9d9388c2071",
+    "script_blob": "9bbb6e66c20ea329b7f18efd026c586d50152916",
+    "command": "python native_replay.py --runtime <scratch runtime> --binary <recovered codex-native> --policy <pinned policy.json> --output native_receipt.json",
+    "exit": 0,
+    "paragraph_edges": 24,
+    "proposition_edges": 48,
+    "composites": 48,
+    "J": 36,
+    "R": 36,
+    "fields": 12,
+    "scope_transports": 3,
+    "negative_controls": [
+      [
+        "altered dependent edge",
+        "proposition path"
+      ],
+      [
+        "altered composition endpoint",
+        "composition witness disagreement"
+      ],
+      [
+        "missing governing policy",
+        "machine requires governing Obsidian policy"
+      ],
+      [
+        "invalid ring position",
+        "invalid ring position"
+      ],
+      [
+        "undeclared operator",
+        "unknown variant oracle"
+      ]
+    ],
+    "conflicting_observations": [
+      3,
+      4
+    ],
+    "alternative_results": [
+      "sat",
+      "sat",
+      "unsat"
+    ],
+    "local_full_receipt_sha256": "7d8a9aed80fb03fab26da91dd46681e0bf0f0be6b82e7f925ad29c06a7e88c53"
+  },
+  "limitations": [
+    "native replay uses recovered baseline binary; Turn 2 successor tests conserved separately",
+    "not new semantic entailment certification",
+    "native Grace Functional recovered but not invoked by this replay; GC0–5 complete enforcement not claimed",
+    "no full corpus replay or new prose generation",
+    "full trace receipt is local; committed summary and exact script"
+  ]
+}
