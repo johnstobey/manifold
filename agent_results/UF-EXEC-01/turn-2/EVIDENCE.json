@@ -1,0 +1,22 @@
+{
+  "root": "12f07dd6d1c3704e2f21f02b6d3d75537e2f0d81",
+  "predecessor": "30091516a737d55d5531d9a8d4e9a5cfc1941ca9",
+  "native_baseline": {
+    "repo": "johnstobey/Machine",
+    "commit": "6b505a19df05524327deeabf67598203037ca753",
+    "run": 47729562709,
+    "job": 146335566887,
+    "conclusion": "success",
+    "tests": 13,
+    "failed": 0,
+    "artifact": 16021361792,
+    "digest": "3210d662542d648be7e5e138a1f354cd80794604de662294375604681104f271",
+    "formal_run": 47729562551,
+    "formal_conclusion": "success"
+  },
+  "candidate": {
+    "commit": "33541b1a76dd52387311c0400585c1fdb5c7caed",
+    "module_commit": "0ad47e3c28fa7aa0ccb5c64d51ab2ad8e9693745",
+    "scope": "bounded existing native parser correspondence, not general English, not full OP/REL/CHECK, no activation"
+  }
+}
