@@ -1,0 +1,29 @@
+name: UF terminal inherited adapter custody
+on:
+  push:
+    branches: [agent/UF-EXEC-01-turn1]
+    paths: ['.github/workflows/uf-terminal-adapter-custody.yml']
+permissions:
+  contents: read
+jobs:
+  custody:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify inherited adapter identities
+        run: |
+          set -euo pipefail
+          test "$(git hash-object agent_results/UF-EXEC-01/turn-3/native_replay.py)" = 9bbb6e66c20ea329b7f18efd026c586d50152916
+          test "$(git hash-object agent_results/UF-EXEC-01/turn-4/reciprocal_replay.py)" = c755d7a36ac32194dcb993cf8998a5f21758a566
+          test "$(git hash-object agent_results/UF-EXEC-01/turn-4/invariant_replay.mjs)" = 50dffdd12690d66099f6e40b4d4d45a38bce3891
+      - uses: actions/upload-artifact@v4
+        with:
+          name: uf-inherited-adapters
+          path: |
+            agent_results/UF-EXEC-01/turn-3/native_replay.py
+            agent_results/UF-EXEC-01/turn-4/reciprocal_replay.py
+            agent_results/UF-EXEC-01/turn-4/invariant_replay.mjs
+            agent_results/UF-EXEC-01/turn-4/RK3_SOURCE_BUNDLE.json
+          if-no-files-found: error
