@@ -1,0 +1,64 @@
+{
+  "contract": "365f5a39e20b3cc57c521e3059e0d2a525383be6",
+  "root": "12f07dd6d1c3704e2f21f02b6d3d75537e2f0d81",
+  "predecessor": "e6095b2cac269fab40c695d4bd730085c9bd6bde",
+  "ledger": "7da62f729c3fef9181354d028aa8ba2f2dbb3b08",
+  "lock": "1887d596154e32f53b2dd6fb817a7c7f24e4f956",
+  "verified_pins": 5,
+  "archive_sha256": "564e15fd155d6ebdd5f34d67d408732c03a4de32c14b82d34356d5757e7bd387",
+  "native_archive_sha256": "388f8ada84c06fbbcf73982adef7aec11e10130bbdae7c21afda010a40c7b86c",
+  "native_binary_sha256": "bbb428ab9bbf60a26e6b67610bf54567b0bc3b85ac87badbd0f804a49844b0cd",
+  "source_bundle_commit": "92e99403ead023bb8be97314e1c9a40b1e0a3f6d",
+  "reciprocal": {
+    "script_commit": "f1de41625f60becf0560cbb180de76b002845b9c",
+    "script_blob": "c755d7a36ac32194dcb993cf8998a5f21758a566",
+    "command": "python reciprocal_replay.py {export,import,negative} --runtime /mnt/data/uf-turn3/runtime --binary /mnt/data/uf-recovery/native/codex-native --policy /mnt/data/uf-turn3/integration/policy.json --packet exchange.json",
+    "actual_stdout": [
+      {
+        "export": true,
+        "packet_sha256": "6c82062f12ddb077ad8c5e3201ffe6c6628048478232230d2930d2b2f38aeb58",
+        "witnesses": 24
+      },
+      {
+        "source_bytes": 4931,
+        "source_phrase_transformation_witnesses": 24,
+        "fresh_process_replay": true
+      },
+      {
+        "negative": "stale graph",
+        "rejected": "stale or conflicting evidence"
+      },
+      {
+        "negative": "conflicting endpoint",
+        "rejected": "stale or conflicting evidence"
+      },
+      {
+        "negative": "unauthorized activation",
+        "rejected": "unauthorized activation"
+      }
+    ],
+    "scope": "read-only evidence export/import; no sovereign handshake or signed mutation integration claimed"
+  },
+  "invariant": {
+    "script_commit": "57e0cfcf06da06359d47e6235454a5d1526c20a2",
+    "script_blob": "50dffdd12690d66099f6e40b4d4d45a38bce3891",
+    "command": "node invariant_replay.mjs /mnt/data/uf-turn3/runtime /mnt/data/uf-recovery/native/codex-native /mnt/data/uf-turn3/integration/policy.json invariant.json",
+    "actual_stdout": {
+      "dihedral": 288,
+      "register_roundtrips": 288,
+      "leading_zero_addresses": 144,
+      "negative_controls": 3
+    },
+    "full_trace_sha256": "30f35aeeea91e6010d97d4b8946088fd77954f4f458bc8f5138314b2e90559a1",
+    "scope": "native Machine, existing canonical kernel, Omega and binary field; not nine frontend execution"
+  },
+  "residuals": [
+    "COS and CS-CW-01 raw materialization denied; inherited, not absent",
+    "RK3 governed store source inspected; dependency closure fetch hit connector call limit; original tests not run",
+    "full authorized persistent exchange, actual COS/CS-CW binding and nine frontend/Labyrinth integration remain",
+    "predecessor residuals carried unchanged except evidenced completions"
+  ],
+  "edp": "not run; candidate only",
+  "deletions": 0,
+  "new_issues": 0
+}
