@@ -1,0 +1,13 @@
+{
+  "root": "12f07dd6d1c3704e2f21f02b6d3d75537e2f0d81",
+  "sourceBlob": "03c1dbdec82bd9127d9ad4c82e1f44dab9a3a9e6",
+  "command": "node test.mjs",
+  "exit": 0,
+  "placement_checks": 16,
+  "roundtrip_paths": 192,
+  "negative_controls": 6,
+  "status": "PASS",
+  "scope": "source phrase geometry only",
+  "nativeRust": "NOT_RUN",
+  "gitCloneExit": 128
+}
