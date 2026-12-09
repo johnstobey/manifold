@@ -1,0 +1,240 @@
+{
+  "tag": "Source-stated",
+  "counts": {
+    "seven supports": 1,
+    "all ordered witnesses retained": 1,
+    "order and origin from typed dispatcher": 24,
+    "support membership": 24,
+    "completion independent of chosen support origin": 84,
+    "incompatible incidence": 204,
+    "support-equivalent origin counterexample": 1,
+    "twelve distinct hub-to-periphery edges": 1,
+    "hub has own nonangular type": 12,
+    "hub cannot dispatch angularly": 1,
+    "peripheral ordered forward and inverse": 1,
+    "Campus role preserved": 12,
+    "RK3 adapter anchor role preserved": 12,
+    "leading-zero parent/child occurrence": 1,
+    "exact-angle re-encoding commutes with transport": 2304,
+    "transport conserves occurrence and ancestry": 2304,
+    "even lift agreement": 576,
+    "commutation with Z12 projection": 576,
+    "odd lift opposition": 576,
+    "missing lift witness rejected by exact replay": 1,
+    "invalid lift rejected": 1,
+    "invalid base pair rejected": 1,
+    "insufficient angular depth rejected": 1,
+    "off-grid refinement rejected": 1,
+    "omitting lift would leave two different replay outcomes": 1
+  },
+  "total": 6721,
+  "witnesses": {
+    "supportEquivalent": [
+      [
+        0,
+        4,
+        8
+      ],
+      [
+        4,
+        8,
+        0
+      ]
+    ],
+    "hub": {
+      "a": "C0",
+      "angular": false,
+      "b": "C1",
+      "kind": "hub",
+      "relation": "INTEGRATION_INTERFACE"
+    },
+    "peripheral": {
+      "from": 0,
+      "to": 4
+    },
+    "roles": [
+      {
+        "id": "SGT:k0",
+        "campus": {
+          "profile": "SGT-MASTER-01-floor",
+          "index": 0
+        },
+        "rk3": {
+          "profile": "RK3.0-anchor-label",
+          "label": "Witness"
+        }
+      },
+      {
+        "id": "SGT:k1",
+        "campus": {
+          "profile": "SGT-MASTER-01-floor",
+          "index": 0
+        },
+        "rk3": {
+          "profile": "RK3.0-anchor-label",
+          "label": "Unassigned"
+        }
+      },
+      {
+        "id": "SGT:k2",
+        "campus": {
+          "profile": "SGT-MASTER-01-floor",
+          "index": 0
+        },
+        "rk3": {
+          "profile": "RK3.0-anchor-label",
+          "label": "Unassigned"
+        }
+      },
+      {
+        "id": "SGT:k3",
+        "campus": {
+          "profile": "SGT-MASTER-01-floor",
+          "index": 0
+        },
+        "rk3": {
+          "profile": "RK3.0-anchor-label",
+          "label": "Unassigned"
+        }
+      },
+      {
+        "id": "SGT:k4",
+        "campus": {
+          "profile": "SGT-MASTER-01-floor",
+          "index": 1
+        },
+        "rk3": {
+          "profile": "RK3.0-anchor-label",
+          "label": "Shadow"
+        }
+      },
+      {
+        "id": "SGT:k5",
+        "campus": {
+          "profile": "SGT-MASTER-01-floor",
+          "index": 1
+        },
+        "rk3": {
+          "profile": "RK3.0-anchor-label",
+          "label": "Unassigned"
+        }
+      },
+      {
+        "id": "SGT:k6",
+        "campus": {
+          "profile": "SGT-MASTER-01-floor",
+          "index": 1
+        },
+        "rk3": {
+          "profile": "RK3.0-anchor-label",
+          "label": "Unassigned"
+        }
+      },
+      {
+        "id": "SGT:k7",
+        "campus": {
+          "profile": "SGT-MASTER-01-floor",
+          "index": 1
+        },
+        "rk3": {
+          "profile": "RK3.0-anchor-label",
+          "label": "Unassigned"
+        }
+      },
+      {
+        "id": "SGT:k8",
+        "campus": {
+          "profile": "SGT-MASTER-01-floor",
+          "index": 2
+        },
+        "rk3": {
+          "profile": "RK3.0-anchor-label",
+          "label": "Echo"
+        }
+      },
+      {
+        "id": "SGT:k9",
+        "campus": {
+          "profile": "SGT-MASTER-01-floor",
+          "index": 2
+        },
+        "rk3": {
+          "profile": "RK3.0-anchor-label",
+          "label": "Unassigned"
+        }
+      },
+      {
+        "id": "SGT:k10",
+        "campus": {
+          "profile": "SGT-MASTER-01-floor",
+          "index": 2
+        },
+        "rk3": {
+          "profile": "RK3.0-anchor-label",
+          "label": "Unassigned"
+        }
+      },
+      {
+        "id": "SGT:k11",
+        "campus": {
+          "profile": "SGT-MASTER-01-floor",
+          "index": 2
+        },
+        "rk3": {
+          "profile": "RK3.0-anchor-label",
+          "label": "Unassigned"
+        }
+      }
+    ],
+    "mixedReplay": {
+      "input": {
+        "angle": {
+          "profile": "RIV-0-address/1",
+          "value": "72",
+          "depth": 3
+        },
+        "occurrence": {
+          "profile": "RIV-0-address/1",
+          "value": "60",
+          "depth": 3
+        }
+      },
+      "base": {
+        "a": 5,
+        "b": 0
+      },
+      "alternatives": [
+        {
+          "liftBit": 0,
+          "result": {
+            "angle": {
+              "profile": "RIV-0-address/1",
+              "value": "360",
+              "depth": 3
+            },
+            "occurrence": {
+              "profile": "RIV-0-address/1",
+              "value": "60",
+              "depth": 3
+            }
+          }
+        },
+        {
+          "liftBit": 1,
+          "result": {
+            "angle": {
+              "profile": "RIV-0-address/1",
+              "value": "1224",
+              "depth": 3
+            },
+            "occurrence": {
+              "profile": "RIV-0-address/1",
+              "value": "60",
+              "depth": 3
+            }
+          }
+        }
+      ]
+    }
+  }
+}

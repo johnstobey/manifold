@@ -1,0 +1,187 @@
+{
+  "tag": "Source-stated",
+  "candidateA": {
+    "tag": "Source-stated",
+    "size": [
+      512,
+      512
+    ],
+    "tip_annotations": [
+      [
+        256,
+        234
+      ],
+      [
+        279,
+        256
+      ],
+      [
+        256,
+        278
+      ],
+      [
+        233,
+        256
+      ]
+    ],
+    "stroke_half_width_px": 2.7,
+    "open_corner_trim_px": 6,
+    "assessment_band_px": 5,
+    "band_pixels": 1250,
+    "scores": {
+      "128": {
+        "closed_strokes": {
+          "overlap": 606,
+          "union": 738,
+          "iou": 0.821138
+        },
+        "strokes_with_open_corners": {
+          "overlap": 476,
+          "union": 732,
+          "iou": 0.650273
+        }
+      },
+      "160": {
+        "closed_strokes": {
+          "overlap": 586,
+          "union": 729,
+          "iou": 0.803841
+        },
+        "strokes_with_open_corners": {
+          "overlap": 459,
+          "union": 720,
+          "iou": 0.6375
+        }
+      },
+      "192": {
+        "closed_strokes": {
+          "overlap": 557,
+          "union": 718,
+          "iou": 0.775766
+        },
+        "strokes_with_open_corners": {
+          "overlap": 435,
+          "union": 704,
+          "iou": 0.617898
+        }
+      }
+    }
+  },
+  "candidateB": {
+    "tag": "Source-stated",
+    "size": [
+      382,
+      346
+    ],
+    "candidate_grid_rails": [
+      [
+        [
+          8,
+          10
+        ],
+        [
+          74,
+          66
+        ]
+      ],
+      [
+        [
+          361,
+          9
+        ],
+        [
+          306,
+          65
+        ]
+      ],
+      [
+        [
+          8,
+          336
+        ],
+        [
+          73,
+          273
+        ]
+      ],
+      [
+        [
+          363,
+          337
+        ],
+        [
+          306,
+          273
+        ]
+      ]
+    ],
+    "pairwise_intersections_px": [
+      [
+        200.01,
+        172.917
+      ],
+      [
+        187.346,
+        162.172
+      ],
+      [
+        268.994,
+        231.45
+      ],
+      [
+        670.257,
+        -305.88
+      ],
+      [
+        208.849,
+        163.918
+      ],
+      [
+        198.052,
+        151.796
+      ]
+    ],
+    "core_roi_xyxy": [
+      151,
+      138,
+      187,
+      166
+    ],
+    "core_luma_threshold": 210,
+    "bright_pixel_count": 82,
+    "centroid_px": [
+      170.805,
+      153.585
+    ],
+    "screen_sample_annotations": [
+      [
+        169,
+        153
+      ],
+      [
+        193,
+        140
+      ],
+      [
+        154,
+        133
+      ],
+      [
+        145,
+        162
+      ]
+    ],
+    "countermodel_depths": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "hypothetical_second_view_horizontal_delta_normalized": [
+      "0",
+      "1/20",
+      "1/15",
+      "3/40"
+    ]
+  }
+}
