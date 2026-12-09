@@ -10,7 +10,9 @@
 
 **[Inference]** The four candidate results in [spec.md](spec.md) qualify coordinate intersection, endpoint composition, alternative mixed-angle lifts, and closure of their selected isometries. The checked field ends at that domain boundary; architecture-wide closure remains open.
 
-**[Open]** Original 14-image packet bytes and ALL_DATA.txt were unavailable in the inspected workspace and repository tree. Ten precursor diagram hash records were recovered, while their source bytes and the relationship of that set to the requested fourteen remain unresolved. Image-based generator recovery is pending exact bytes. GitHub branch and private coordination readback supply publication identities. [SHA-256 manifest](SHA256SUMS)
+**[Source-stated]** Source recovery correction. The owner identified the posted archetype-organized repository collection as the insight source. Its pinned index maps the 168, 302, and 428 stages and distinguishes the posted registers, the condensed compilation, and the archive restoration gap. Turn 2 uses the posted registers and that source index. Exact private locators are in the isolated custody note.
+
+**[Open]** The original 14-image packet still requires source-byte reconciliation. The ten registered renderings have custody metadata. None of their expected Git blob IDs appeared in the inspected archetype branch tree. [SHA-256 manifest](SHA256SUMS)
 
 **[Source-stated]** Before this commit, the Manifold baseline commands `node specs/001-geometric-inference-manifold/verify-conservation.mjs` and `node specs/001-geometric-inference-manifold/infrastructure/verify.mjs` each exited 1 from repository root. They flagged the pre-existing governance adapter difference and locked `.specify/memory/constitution.md` blob respectively. **[Open]** Manifold conservation review and independent acceptance remain pending. The Campus candidate is additive.
 
