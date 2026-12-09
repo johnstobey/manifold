@@ -1,0 +1,2646 @@
+{
+  "tag": "Inference",
+  "ancestors": [
+    "SGT-MASTER-01 §2–3",
+    "GI-RJM-02 AM0.01–04",
+    "GI-REVIEW-RJ-01 scope pilot"
+  ],
+  "vertices": [
+    {
+      "tag": "Source-stated",
+      "id": "SGT:k0",
+      "ancestors": [
+        "SGT-MASTER-01 §2–3",
+        "GI-RJM-02 AM0.01–04",
+        "GI-REVIEW-RJ-01 scope pilot"
+      ],
+      "coordinates": {
+        "k": 0,
+        "element": 0,
+        "modality": 0,
+        "campusRole": 0
+      },
+      "zone": "Operative",
+      "seal": "Ignition",
+      "precinct": "Activation",
+      "scopeIndex": 0,
+      "operators": [
+        "H01",
+        "M01",
+        "M13"
+      ],
+      "witness": {
+        "triangle": [
+          0,
+          4,
+          8
+        ],
+        "square": [
+          0,
+          3,
+          6,
+          9
+        ],
+        "scope": [
+          0,
+          1,
+          6,
+          7
+        ]
+      }
+    },
+    {
+      "tag": "Source-stated",
+      "id": "SGT:k1",
+      "ancestors": [
+        "SGT-MASTER-01 §2–3",
+        "GI-RJM-02 AM0.01–04",
+        "GI-REVIEW-RJ-01 scope pilot"
+      ],
+      "coordinates": {
+        "k": 1,
+        "element": 1,
+        "modality": 1,
+        "campusRole": 0
+      },
+      "zone": "Spacetime",
+      "seal": "Memory",
+      "precinct": "Remembrance",
+      "scopeIndex": 0,
+      "operators": [
+        "H02",
+        "M02",
+        "M14"
+      ],
+      "witness": {
+        "triangle": [
+          1,
+          5,
+          9
+        ],
+        "square": [
+          1,
+          4,
+          7,
+          10
+        ],
+        "scope": [
+          0,
+          1,
+          6,
+          7
+        ]
+      }
+    },
+    {
+      "tag": "Source-stated",
+      "id": "SGT:k2",
+      "ancestors": [
+        "SGT-MASTER-01 §2–3",
+        "GI-RJM-02 AM0.01–04",
+        "GI-REVIEW-RJ-01 scope pilot"
+      ],
+      "coordinates": {
+        "k": 2,
+        "element": 2,
+        "modality": 2,
+        "campusRole": 0
+      },
+      "zone": "Constitutive",
+      "seal": "Triune Integration",
+      "precinct": "Relational constitution",
+      "scopeIndex": 1,
+      "operators": [
+        "H03",
+        "M03",
+        "M15"
+      ],
+      "witness": {
+        "triangle": [
+          2,
+          6,
+          10
+        ],
+        "square": [
+          2,
+          5,
+          8,
+          11
+        ],
+        "scope": [
+          2,
+          5,
+          8,
+          11
+        ]
+      }
+    },
+    {
+      "tag": "Source-stated",
+      "id": "SGT:k3",
+      "ancestors": [
+        "SGT-MASTER-01 §2–3",
+        "GI-RJM-02 AM0.01–04",
+        "GI-REVIEW-RJ-01 scope pilot"
+      ],
+      "coordinates": {
+        "k": 3,
+        "element": 3,
+        "modality": 0,
+        "campusRole": 0
+      },
+      "zone": "Organismic",
+      "seal": "Blessing",
+      "precinct": "Cooperation",
+      "scopeIndex": 2,
+      "operators": [
+        "H04",
+        "M04",
+        "M16"
+      ],
+      "witness": {
+        "triangle": [
+          3,
+          7,
+          11
+        ],
+        "square": [
+          3,
+          6,
+          9,
+          0
+        ],
+        "scope": [
+          3,
+          4,
+          9,
+          10
+        ]
+      }
+    },
+    {
+      "tag": "Source-stated",
+      "id": "SGT:k4",
+      "ancestors": [
+        "SGT-MASTER-01 §2–3",
+        "GI-RJM-02 AM0.01–04",
+        "GI-REVIEW-RJ-01 scope pilot"
+      ],
+      "coordinates": {
+        "k": 4,
+        "element": 0,
+        "modality": 1,
+        "campusRole": 1
+      },
+      "zone": "Operative",
+      "seal": "Executor Covenant",
+      "precinct": "Authorized execution",
+      "scopeIndex": 2,
+      "operators": [
+        "H05",
+        "M05",
+        "M17"
+      ],
+      "witness": {
+        "triangle": [
+          4,
+          8,
+          0
+        ],
+        "square": [
+          4,
+          7,
+          10,
+          1
+        ],
+        "scope": [
+          3,
+          4,
+          9,
+          10
+        ]
+      }
+    },
+    {
+      "tag": "Source-stated",
+      "id": "SGT:k5",
+      "ancestors": [
+        "SGT-MASTER-01 §2–3",
+        "GI-RJM-02 AM0.01–04",
+        "GI-REVIEW-RJ-01 scope pilot"
+      ],
+      "coordinates": {
+        "k": 5,
+        "element": 1,
+        "modality": 2,
+        "campusRole": 1
+      },
+      "zone": "Spacetime",
+      "seal": "Flame Protocol",
+      "precinct": "Conserved law through time",
+      "scopeIndex": 1,
+      "operators": [
+        "H06",
+        "M06",
+        "M18"
+      ],
+      "witness": {
+        "triangle": [
+          5,
+          9,
+          1
+        ],
+        "square": [
+          5,
+          8,
+          11,
+          2
+        ],
+        "scope": [
+          2,
+          5,
+          8,
+          11
+        ]
+      }
+    },
+    {
+      "tag": "Source-stated",
+      "id": "SGT:k6",
+      "ancestors": [
+        "SGT-MASTER-01 §2–3",
+        "GI-RJM-02 AM0.01–04",
+        "GI-REVIEW-RJ-01 scope pilot"
+      ],
+      "coordinates": {
+        "k": 6,
+        "element": 2,
+        "modality": 0,
+        "campusRole": 1
+      },
+      "zone": "Constitutive",
+      "seal": "Recursive Lattice",
+      "precinct": "Native substrate/refinement",
+      "scopeIndex": 0,
+      "operators": [
+        "H07",
+        "M07",
+        "M19"
+      ],
+      "witness": {
+        "triangle": [
+          6,
+          10,
+          2
+        ],
+        "square": [
+          6,
+          9,
+          0,
+          3
+        ],
+        "scope": [
+          0,
+          1,
+          6,
+          7
+        ]
+      }
+    },
+    {
+      "tag": "Source-stated",
+      "id": "SGT:k7",
+      "ancestors": [
+        "SGT-MASTER-01 §2–3",
+        "GI-RJM-02 AM0.01–04",
+        "GI-REVIEW-RJ-01 scope pilot"
+      ],
+      "coordinates": {
+        "k": 7,
+        "element": 3,
+        "modality": 1,
+        "campusRole": 1
+      },
+      "zone": "Organismic",
+      "seal": "Entropy Sink",
+      "precinct": "Residual resolution/regeneration",
+      "scopeIndex": 0,
+      "operators": [
+        "H08",
+        "M08",
+        "M20"
+      ],
+      "witness": {
+        "triangle": [
+          7,
+          11,
+          3
+        ],
+        "square": [
+          7,
+          10,
+          1,
+          4
+        ],
+        "scope": [
+          0,
+          1,
+          6,
+          7
+        ]
+      }
+    },
+    {
+      "tag": "Source-stated",
+      "id": "SGT:k8",
+      "ancestors": [
+        "SGT-MASTER-01 §2–3",
+        "GI-RJM-02 AM0.01–04",
+        "GI-REVIEW-RJ-01 scope pilot"
+      ],
+      "coordinates": {
+        "k": 8,
+        "element": 0,
+        "modality": 2,
+        "campusRole": 2
+      },
+      "zone": "Operative",
+      "seal": "Flower of Life",
+      "precinct": "Harmonic activation/coordination",
+      "scopeIndex": 1,
+      "operators": [
+        "H09",
+        "M09",
+        "M21"
+      ],
+      "witness": {
+        "triangle": [
+          8,
+          0,
+          4
+        ],
+        "square": [
+          8,
+          11,
+          2,
+          5
+        ],
+        "scope": [
+          2,
+          5,
+          8,
+          11
+        ]
+      }
+    },
+    {
+      "tag": "Source-stated",
+      "id": "SGT:k9",
+      "ancestors": [
+        "SGT-MASTER-01 §2–3",
+        "GI-RJM-02 AM0.01–04",
+        "GI-REVIEW-RJ-01 scope pilot"
+      ],
+      "coordinates": {
+        "k": 9,
+        "element": 1,
+        "modality": 0,
+        "campusRole": 2
+      },
+      "zone": "Spacetime",
+      "seal": "Honor",
+      "precinct": "Continuity/obligation",
+      "scopeIndex": 2,
+      "operators": [
+        "H10",
+        "M10",
+        "M22"
+      ],
+      "witness": {
+        "triangle": [
+          9,
+          1,
+          5
+        ],
+        "square": [
+          9,
+          0,
+          3,
+          6
+        ],
+        "scope": [
+          3,
+          4,
+          9,
+          10
+        ]
+      }
+    },
+    {
+      "tag": "Source-stated",
+      "id": "SGT:k10",
+      "ancestors": [
+        "SGT-MASTER-01 §2–3",
+        "GI-RJM-02 AM0.01–04",
+        "GI-REVIEW-RJ-01 scope pilot"
+      ],
+      "coordinates": {
+        "k": 10,
+        "element": 2,
+        "modality": 1,
+        "campusRole": 2
+      },
+      "zone": "Constitutive",
+      "seal": "Threshold",
+      "precinct": "Admissible incidence",
+      "scopeIndex": 2,
+      "operators": [
+        "H11",
+        "M11",
+        "M23"
+      ],
+      "witness": {
+        "triangle": [
+          10,
+          2,
+          6
+        ],
+        "square": [
+          10,
+          1,
+          4,
+          7
+        ],
+        "scope": [
+          3,
+          4,
+          9,
+          10
+        ]
+      }
+    },
+    {
+      "tag": "Source-stated",
+      "id": "SGT:k11",
+      "ancestors": [
+        "SGT-MASTER-01 §2–3",
+        "GI-RJM-02 AM0.01–04",
+        "GI-REVIEW-RJ-01 scope pilot"
+      ],
+      "coordinates": {
+        "k": 11,
+        "element": 3,
+        "modality": 2,
+        "campusRole": 2
+      },
+      "zone": "Organismic",
+      "seal": "Circulation",
+      "precinct": "Differentiated flow",
+      "scopeIndex": 1,
+      "operators": [
+        "H12",
+        "M12",
+        "M24"
+      ],
+      "witness": {
+        "triangle": [
+          11,
+          3,
+          7
+        ],
+        "square": [
+          11,
+          2,
+          5,
+          8
+        ],
+        "scope": [
+          2,
+          5,
+          8,
+          11
+        ]
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:0:0",
+      "from": "SGT:k0",
+      "to": "SGT:k0",
+      "operator": "H13",
+      "inverseOperator": "H13",
+      "delta": 0,
+      "aspect": 0,
+      "atlasRowMajor": 0,
+      "omegaLittle": 0,
+      "sameScope": true,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:0:1",
+      "from": "SGT:k0",
+      "to": "SGT:k1",
+      "operator": "H14",
+      "inverseOperator": "H24",
+      "delta": 1,
+      "aspect": 1,
+      "atlasRowMajor": 1,
+      "omegaLittle": 12,
+      "sameScope": true,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:0:2",
+      "from": "SGT:k0",
+      "to": "SGT:k2",
+      "operator": "H15",
+      "inverseOperator": "H23",
+      "delta": 2,
+      "aspect": 2,
+      "atlasRowMajor": 2,
+      "omegaLittle": 24,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:0:3",
+      "from": "SGT:k0",
+      "to": "SGT:k3",
+      "operator": "H16",
+      "inverseOperator": "H22",
+      "delta": 3,
+      "aspect": 3,
+      "atlasRowMajor": 3,
+      "omegaLittle": 36,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:0:4",
+      "from": "SGT:k0",
+      "to": "SGT:k4",
+      "operator": "H17",
+      "inverseOperator": "H21",
+      "delta": 4,
+      "aspect": 4,
+      "atlasRowMajor": 4,
+      "omegaLittle": 48,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:0:5",
+      "from": "SGT:k0",
+      "to": "SGT:k5",
+      "operator": "H18",
+      "inverseOperator": "H20",
+      "delta": 5,
+      "aspect": 5,
+      "atlasRowMajor": 5,
+      "omegaLittle": 60,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:0:6",
+      "from": "SGT:k0",
+      "to": "SGT:k6",
+      "operator": "H19",
+      "inverseOperator": "H19",
+      "delta": 6,
+      "aspect": 6,
+      "atlasRowMajor": 6,
+      "omegaLittle": 72,
+      "sameScope": true,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:0:7",
+      "from": "SGT:k0",
+      "to": "SGT:k7",
+      "operator": "H20",
+      "inverseOperator": "H18",
+      "delta": 7,
+      "aspect": 5,
+      "atlasRowMajor": 7,
+      "omegaLittle": 84,
+      "sameScope": true,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:0:8",
+      "from": "SGT:k0",
+      "to": "SGT:k8",
+      "operator": "H21",
+      "inverseOperator": "H17",
+      "delta": 8,
+      "aspect": 4,
+      "atlasRowMajor": 8,
+      "omegaLittle": 96,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:0:9",
+      "from": "SGT:k0",
+      "to": "SGT:k9",
+      "operator": "H22",
+      "inverseOperator": "H16",
+      "delta": 9,
+      "aspect": 3,
+      "atlasRowMajor": 9,
+      "omegaLittle": 108,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:0:10",
+      "from": "SGT:k0",
+      "to": "SGT:k10",
+      "operator": "H23",
+      "inverseOperator": "H15",
+      "delta": 10,
+      "aspect": 2,
+      "atlasRowMajor": 10,
+      "omegaLittle": 120,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:0:11",
+      "from": "SGT:k0",
+      "to": "SGT:k11",
+      "operator": "H24",
+      "inverseOperator": "H14",
+      "delta": 11,
+      "aspect": 1,
+      "atlasRowMajor": 11,
+      "omegaLittle": 132,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:1:0",
+      "from": "SGT:k1",
+      "to": "SGT:k0",
+      "operator": "H24",
+      "inverseOperator": "H14",
+      "delta": 11,
+      "aspect": 1,
+      "atlasRowMajor": 12,
+      "omegaLittle": 1,
+      "sameScope": true,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:1:1",
+      "from": "SGT:k1",
+      "to": "SGT:k1",
+      "operator": "H13",
+      "inverseOperator": "H13",
+      "delta": 0,
+      "aspect": 0,
+      "atlasRowMajor": 13,
+      "omegaLittle": 13,
+      "sameScope": true,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:1:2",
+      "from": "SGT:k1",
+      "to": "SGT:k2",
+      "operator": "H14",
+      "inverseOperator": "H24",
+      "delta": 1,
+      "aspect": 1,
+      "atlasRowMajor": 14,
+      "omegaLittle": 25,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:1:3",
+      "from": "SGT:k1",
+      "to": "SGT:k3",
+      "operator": "H15",
+      "inverseOperator": "H23",
+      "delta": 2,
+      "aspect": 2,
+      "atlasRowMajor": 15,
+      "omegaLittle": 37,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:1:4",
+      "from": "SGT:k1",
+      "to": "SGT:k4",
+      "operator": "H16",
+      "inverseOperator": "H22",
+      "delta": 3,
+      "aspect": 3,
+      "atlasRowMajor": 16,
+      "omegaLittle": 49,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:1:5",
+      "from": "SGT:k1",
+      "to": "SGT:k5",
+      "operator": "H17",
+      "inverseOperator": "H21",
+      "delta": 4,
+      "aspect": 4,
+      "atlasRowMajor": 17,
+      "omegaLittle": 61,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:1:6",
+      "from": "SGT:k1",
+      "to": "SGT:k6",
+      "operator": "H18",
+      "inverseOperator": "H20",
+      "delta": 5,
+      "aspect": 5,
+      "atlasRowMajor": 18,
+      "omegaLittle": 73,
+      "sameScope": true,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:1:7",
+      "from": "SGT:k1",
+      "to": "SGT:k7",
+      "operator": "H19",
+      "inverseOperator": "H19",
+      "delta": 6,
+      "aspect": 6,
+      "atlasRowMajor": 19,
+      "omegaLittle": 85,
+      "sameScope": true,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:1:8",
+      "from": "SGT:k1",
+      "to": "SGT:k8",
+      "operator": "H20",
+      "inverseOperator": "H18",
+      "delta": 7,
+      "aspect": 5,
+      "atlasRowMajor": 20,
+      "omegaLittle": 97,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:1:9",
+      "from": "SGT:k1",
+      "to": "SGT:k9",
+      "operator": "H21",
+      "inverseOperator": "H17",
+      "delta": 8,
+      "aspect": 4,
+      "atlasRowMajor": 21,
+      "omegaLittle": 109,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:1:10",
+      "from": "SGT:k1",
+      "to": "SGT:k10",
+      "operator": "H22",
+      "inverseOperator": "H16",
+      "delta": 9,
+      "aspect": 3,
+      "atlasRowMajor": 22,
+      "omegaLittle": 121,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:1:11",
+      "from": "SGT:k1",
+      "to": "SGT:k11",
+      "operator": "H23",
+      "inverseOperator": "H15",
+      "delta": 10,
+      "aspect": 2,
+      "atlasRowMajor": 23,
+      "omegaLittle": 133,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:2:0",
+      "from": "SGT:k2",
+      "to": "SGT:k0",
+      "operator": "H23",
+      "inverseOperator": "H15",
+      "delta": 10,
+      "aspect": 2,
+      "atlasRowMajor": 24,
+      "omegaLittle": 2,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:2:1",
+      "from": "SGT:k2",
+      "to": "SGT:k1",
+      "operator": "H24",
+      "inverseOperator": "H14",
+      "delta": 11,
+      "aspect": 1,
+      "atlasRowMajor": 25,
+      "omegaLittle": 14,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:2:2",
+      "from": "SGT:k2",
+      "to": "SGT:k2",
+      "operator": "H13",
+      "inverseOperator": "H13",
+      "delta": 0,
+      "aspect": 0,
+      "atlasRowMajor": 26,
+      "omegaLittle": 26,
+      "sameScope": true,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:2:3",
+      "from": "SGT:k2",
+      "to": "SGT:k3",
+      "operator": "H14",
+      "inverseOperator": "H24",
+      "delta": 1,
+      "aspect": 1,
+      "atlasRowMajor": 27,
+      "omegaLittle": 38,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:2:4",
+      "from": "SGT:k2",
+      "to": "SGT:k4",
+      "operator": "H15",
+      "inverseOperator": "H23",
+      "delta": 2,
+      "aspect": 2,
+      "atlasRowMajor": 28,
+      "omegaLittle": 50,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:2:5",
+      "from": "SGT:k2",
+      "to": "SGT:k5",
+      "operator": "H16",
+      "inverseOperator": "H22",
+      "delta": 3,
+      "aspect": 3,
+      "atlasRowMajor": 29,
+      "omegaLittle": 62,
+      "sameScope": true,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:2:6",
+      "from": "SGT:k2",
+      "to": "SGT:k6",
+      "operator": "H17",
+      "inverseOperator": "H21",
+      "delta": 4,
+      "aspect": 4,
+      "atlasRowMajor": 30,
+      "omegaLittle": 74,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:2:7",
+      "from": "SGT:k2",
+      "to": "SGT:k7",
+      "operator": "H18",
+      "inverseOperator": "H20",
+      "delta": 5,
+      "aspect": 5,
+      "atlasRowMajor": 31,
+      "omegaLittle": 86,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:2:8",
+      "from": "SGT:k2",
+      "to": "SGT:k8",
+      "operator": "H19",
+      "inverseOperator": "H19",
+      "delta": 6,
+      "aspect": 6,
+      "atlasRowMajor": 32,
+      "omegaLittle": 98,
+      "sameScope": true,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:2:9",
+      "from": "SGT:k2",
+      "to": "SGT:k9",
+      "operator": "H20",
+      "inverseOperator": "H18",
+      "delta": 7,
+      "aspect": 5,
+      "atlasRowMajor": 33,
+      "omegaLittle": 110,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:2:10",
+      "from": "SGT:k2",
+      "to": "SGT:k10",
+      "operator": "H21",
+      "inverseOperator": "H17",
+      "delta": 8,
+      "aspect": 4,
+      "atlasRowMajor": 34,
+      "omegaLittle": 122,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:2:11",
+      "from": "SGT:k2",
+      "to": "SGT:k11",
+      "operator": "H22",
+      "inverseOperator": "H16",
+      "delta": 9,
+      "aspect": 3,
+      "atlasRowMajor": 35,
+      "omegaLittle": 134,
+      "sameScope": true,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:3:0",
+      "from": "SGT:k3",
+      "to": "SGT:k0",
+      "operator": "H22",
+      "inverseOperator": "H16",
+      "delta": 9,
+      "aspect": 3,
+      "atlasRowMajor": 36,
+      "omegaLittle": 3,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:3:1",
+      "from": "SGT:k3",
+      "to": "SGT:k1",
+      "operator": "H23",
+      "inverseOperator": "H15",
+      "delta": 10,
+      "aspect": 2,
+      "atlasRowMajor": 37,
+      "omegaLittle": 15,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:3:2",
+      "from": "SGT:k3",
+      "to": "SGT:k2",
+      "operator": "H24",
+      "inverseOperator": "H14",
+      "delta": 11,
+      "aspect": 1,
+      "atlasRowMajor": 38,
+      "omegaLittle": 27,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:3:3",
+      "from": "SGT:k3",
+      "to": "SGT:k3",
+      "operator": "H13",
+      "inverseOperator": "H13",
+      "delta": 0,
+      "aspect": 0,
+      "atlasRowMajor": 39,
+      "omegaLittle": 39,
+      "sameScope": true,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:3:4",
+      "from": "SGT:k3",
+      "to": "SGT:k4",
+      "operator": "H14",
+      "inverseOperator": "H24",
+      "delta": 1,
+      "aspect": 1,
+      "atlasRowMajor": 40,
+      "omegaLittle": 51,
+      "sameScope": true,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:3:5",
+      "from": "SGT:k3",
+      "to": "SGT:k5",
+      "operator": "H15",
+      "inverseOperator": "H23",
+      "delta": 2,
+      "aspect": 2,
+      "atlasRowMajor": 41,
+      "omegaLittle": 63,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:3:6",
+      "from": "SGT:k3",
+      "to": "SGT:k6",
+      "operator": "H16",
+      "inverseOperator": "H22",
+      "delta": 3,
+      "aspect": 3,
+      "atlasRowMajor": 42,
+      "omegaLittle": 75,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:3:7",
+      "from": "SGT:k3",
+      "to": "SGT:k7",
+      "operator": "H17",
+      "inverseOperator": "H21",
+      "delta": 4,
+      "aspect": 4,
+      "atlasRowMajor": 43,
+      "omegaLittle": 87,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:3:8",
+      "from": "SGT:k3",
+      "to": "SGT:k8",
+      "operator": "H18",
+      "inverseOperator": "H20",
+      "delta": 5,
+      "aspect": 5,
+      "atlasRowMajor": 44,
+      "omegaLittle": 99,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:3:9",
+      "from": "SGT:k3",
+      "to": "SGT:k9",
+      "operator": "H19",
+      "inverseOperator": "H19",
+      "delta": 6,
+      "aspect": 6,
+      "atlasRowMajor": 45,
+      "omegaLittle": 111,
+      "sameScope": true,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:3:10",
+      "from": "SGT:k3",
+      "to": "SGT:k10",
+      "operator": "H20",
+      "inverseOperator": "H18",
+      "delta": 7,
+      "aspect": 5,
+      "atlasRowMajor": 46,
+      "omegaLittle": 123,
+      "sameScope": true,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:3:11",
+      "from": "SGT:k3",
+      "to": "SGT:k11",
+      "operator": "H21",
+      "inverseOperator": "H17",
+      "delta": 8,
+      "aspect": 4,
+      "atlasRowMajor": 47,
+      "omegaLittle": 135,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:4:0",
+      "from": "SGT:k4",
+      "to": "SGT:k0",
+      "operator": "H21",
+      "inverseOperator": "H17",
+      "delta": 8,
+      "aspect": 4,
+      "atlasRowMajor": 48,
+      "omegaLittle": 4,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:4:1",
+      "from": "SGT:k4",
+      "to": "SGT:k1",
+      "operator": "H22",
+      "inverseOperator": "H16",
+      "delta": 9,
+      "aspect": 3,
+      "atlasRowMajor": 49,
+      "omegaLittle": 16,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:4:2",
+      "from": "SGT:k4",
+      "to": "SGT:k2",
+      "operator": "H23",
+      "inverseOperator": "H15",
+      "delta": 10,
+      "aspect": 2,
+      "atlasRowMajor": 50,
+      "omegaLittle": 28,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:4:3",
+      "from": "SGT:k4",
+      "to": "SGT:k3",
+      "operator": "H24",
+      "inverseOperator": "H14",
+      "delta": 11,
+      "aspect": 1,
+      "atlasRowMajor": 51,
+      "omegaLittle": 40,
+      "sameScope": true,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:4:4",
+      "from": "SGT:k4",
+      "to": "SGT:k4",
+      "operator": "H13",
+      "inverseOperator": "H13",
+      "delta": 0,
+      "aspect": 0,
+      "atlasRowMajor": 52,
+      "omegaLittle": 52,
+      "sameScope": true,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:4:5",
+      "from": "SGT:k4",
+      "to": "SGT:k5",
+      "operator": "H14",
+      "inverseOperator": "H24",
+      "delta": 1,
+      "aspect": 1,
+      "atlasRowMajor": 53,
+      "omegaLittle": 64,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:4:6",
+      "from": "SGT:k4",
+      "to": "SGT:k6",
+      "operator": "H15",
+      "inverseOperator": "H23",
+      "delta": 2,
+      "aspect": 2,
+      "atlasRowMajor": 54,
+      "omegaLittle": 76,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:4:7",
+      "from": "SGT:k4",
+      "to": "SGT:k7",
+      "operator": "H16",
+      "inverseOperator": "H22",
+      "delta": 3,
+      "aspect": 3,
+      "atlasRowMajor": 55,
+      "omegaLittle": 88,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:4:8",
+      "from": "SGT:k4",
+      "to": "SGT:k8",
+      "operator": "H17",
+      "inverseOperator": "H21",
+      "delta": 4,
+      "aspect": 4,
+      "atlasRowMajor": 56,
+      "omegaLittle": 100,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:4:9",
+      "from": "SGT:k4",
+      "to": "SGT:k9",
+      "operator": "H18",
+      "inverseOperator": "H20",
+      "delta": 5,
+      "aspect": 5,
+      "atlasRowMajor": 57,
+      "omegaLittle": 112,
+      "sameScope": true,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:4:10",
+      "from": "SGT:k4",
+      "to": "SGT:k10",
+      "operator": "H19",
+      "inverseOperator": "H19",
+      "delta": 6,
+      "aspect": 6,
+      "atlasRowMajor": 58,
+      "omegaLittle": 124,
+      "sameScope": true,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:4:11",
+      "from": "SGT:k4",
+      "to": "SGT:k11",
+      "operator": "H20",
+      "inverseOperator": "H18",
+      "delta": 7,
+      "aspect": 5,
+      "atlasRowMajor": 59,
+      "omegaLittle": 136,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:5:0",
+      "from": "SGT:k5",
+      "to": "SGT:k0",
+      "operator": "H20",
+      "inverseOperator": "H18",
+      "delta": 7,
+      "aspect": 5,
+      "atlasRowMajor": 60,
+      "omegaLittle": 5,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:5:1",
+      "from": "SGT:k5",
+      "to": "SGT:k1",
+      "operator": "H21",
+      "inverseOperator": "H17",
+      "delta": 8,
+      "aspect": 4,
+      "atlasRowMajor": 61,
+      "omegaLittle": 17,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:5:2",
+      "from": "SGT:k5",
+      "to": "SGT:k2",
+      "operator": "H22",
+      "inverseOperator": "H16",
+      "delta": 9,
+      "aspect": 3,
+      "atlasRowMajor": 62,
+      "omegaLittle": 29,
+      "sameScope": true,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:5:3",
+      "from": "SGT:k5",
+      "to": "SGT:k3",
+      "operator": "H23",
+      "inverseOperator": "H15",
+      "delta": 10,
+      "aspect": 2,
+      "atlasRowMajor": 63,
+      "omegaLittle": 41,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:5:4",
+      "from": "SGT:k5",
+      "to": "SGT:k4",
+      "operator": "H24",
+      "inverseOperator": "H14",
+      "delta": 11,
+      "aspect": 1,
+      "atlasRowMajor": 64,
+      "omegaLittle": 53,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:5:5",
+      "from": "SGT:k5",
+      "to": "SGT:k5",
+      "operator": "H13",
+      "inverseOperator": "H13",
+      "delta": 0,
+      "aspect": 0,
+      "atlasRowMajor": 65,
+      "omegaLittle": 65,
+      "sameScope": true,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:5:6",
+      "from": "SGT:k5",
+      "to": "SGT:k6",
+      "operator": "H14",
+      "inverseOperator": "H24",
+      "delta": 1,
+      "aspect": 1,
+      "atlasRowMajor": 66,
+      "omegaLittle": 77,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:5:7",
+      "from": "SGT:k5",
+      "to": "SGT:k7",
+      "operator": "H15",
+      "inverseOperator": "H23",
+      "delta": 2,
+      "aspect": 2,
+      "atlasRowMajor": 67,
+      "omegaLittle": 89,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:5:8",
+      "from": "SGT:k5",
+      "to": "SGT:k8",
+      "operator": "H16",
+      "inverseOperator": "H22",
+      "delta": 3,
+      "aspect": 3,
+      "atlasRowMajor": 68,
+      "omegaLittle": 101,
+      "sameScope": true,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:5:9",
+      "from": "SGT:k5",
+      "to": "SGT:k9",
+      "operator": "H17",
+      "inverseOperator": "H21",
+      "delta": 4,
+      "aspect": 4,
+      "atlasRowMajor": 69,
+      "omegaLittle": 113,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:5:10",
+      "from": "SGT:k5",
+      "to": "SGT:k10",
+      "operator": "H18",
+      "inverseOperator": "H20",
+      "delta": 5,
+      "aspect": 5,
+      "atlasRowMajor": 70,
+      "omegaLittle": 125,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:5:11",
+      "from": "SGT:k5",
+      "to": "SGT:k11",
+      "operator": "H19",
+      "inverseOperator": "H19",
+      "delta": 6,
+      "aspect": 6,
+      "atlasRowMajor": 71,
+      "omegaLittle": 137,
+      "sameScope": true,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:6:0",
+      "from": "SGT:k6",
+      "to": "SGT:k0",
+      "operator": "H19",
+      "inverseOperator": "H19",
+      "delta": 6,
+      "aspect": 6,
+      "atlasRowMajor": 72,
+      "omegaLittle": 6,
+      "sameScope": true,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:6:1",
+      "from": "SGT:k6",
+      "to": "SGT:k1",
+      "operator": "H20",
+      "inverseOperator": "H18",
+      "delta": 7,
+      "aspect": 5,
+      "atlasRowMajor": 73,
+      "omegaLittle": 18,
+      "sameScope": true,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:6:2",
+      "from": "SGT:k6",
+      "to": "SGT:k2",
+      "operator": "H21",
+      "inverseOperator": "H17",
+      "delta": 8,
+      "aspect": 4,
+      "atlasRowMajor": 74,
+      "omegaLittle": 30,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:6:3",
+      "from": "SGT:k6",
+      "to": "SGT:k3",
+      "operator": "H22",
+      "inverseOperator": "H16",
+      "delta": 9,
+      "aspect": 3,
+      "atlasRowMajor": 75,
+      "omegaLittle": 42,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:6:4",
+      "from": "SGT:k6",
+      "to": "SGT:k4",
+      "operator": "H23",
+      "inverseOperator": "H15",
+      "delta": 10,
+      "aspect": 2,
+      "atlasRowMajor": 76,
+      "omegaLittle": 54,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:6:5",
+      "from": "SGT:k6",
+      "to": "SGT:k5",
+      "operator": "H24",
+      "inverseOperator": "H14",
+      "delta": 11,
+      "aspect": 1,
+      "atlasRowMajor": 77,
+      "omegaLittle": 66,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:6:6",
+      "from": "SGT:k6",
+      "to": "SGT:k6",
+      "operator": "H13",
+      "inverseOperator": "H13",
+      "delta": 0,
+      "aspect": 0,
+      "atlasRowMajor": 78,
+      "omegaLittle": 78,
+      "sameScope": true,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:6:7",
+      "from": "SGT:k6",
+      "to": "SGT:k7",
+      "operator": "H14",
+      "inverseOperator": "H24",
+      "delta": 1,
+      "aspect": 1,
+      "atlasRowMajor": 79,
+      "omegaLittle": 90,
+      "sameScope": true,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:6:8",
+      "from": "SGT:k6",
+      "to": "SGT:k8",
+      "operator": "H15",
+      "inverseOperator": "H23",
+      "delta": 2,
+      "aspect": 2,
+      "atlasRowMajor": 80,
+      "omegaLittle": 102,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:6:9",
+      "from": "SGT:k6",
+      "to": "SGT:k9",
+      "operator": "H16",
+      "inverseOperator": "H22",
+      "delta": 3,
+      "aspect": 3,
+      "atlasRowMajor": 81,
+      "omegaLittle": 114,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:6:10",
+      "from": "SGT:k6",
+      "to": "SGT:k10",
+      "operator": "H17",
+      "inverseOperator": "H21",
+      "delta": 4,
+      "aspect": 4,
+      "atlasRowMajor": 82,
+      "omegaLittle": 126,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:6:11",
+      "from": "SGT:k6",
+      "to": "SGT:k11",
+      "operator": "H18",
+      "inverseOperator": "H20",
+      "delta": 5,
+      "aspect": 5,
+      "atlasRowMajor": 83,
+      "omegaLittle": 138,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:7:0",
+      "from": "SGT:k7",
+      "to": "SGT:k0",
+      "operator": "H18",
+      "inverseOperator": "H20",
+      "delta": 5,
+      "aspect": 5,
+      "atlasRowMajor": 84,
+      "omegaLittle": 7,
+      "sameScope": true,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:7:1",
+      "from": "SGT:k7",
+      "to": "SGT:k1",
+      "operator": "H19",
+      "inverseOperator": "H19",
+      "delta": 6,
+      "aspect": 6,
+      "atlasRowMajor": 85,
+      "omegaLittle": 19,
+      "sameScope": true,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:7:2",
+      "from": "SGT:k7",
+      "to": "SGT:k2",
+      "operator": "H20",
+      "inverseOperator": "H18",
+      "delta": 7,
+      "aspect": 5,
+      "atlasRowMajor": 86,
+      "omegaLittle": 31,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:7:3",
+      "from": "SGT:k7",
+      "to": "SGT:k3",
+      "operator": "H21",
+      "inverseOperator": "H17",
+      "delta": 8,
+      "aspect": 4,
+      "atlasRowMajor": 87,
+      "omegaLittle": 43,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:7:4",
+      "from": "SGT:k7",
+      "to": "SGT:k4",
+      "operator": "H22",
+      "inverseOperator": "H16",
+      "delta": 9,
+      "aspect": 3,
+      "atlasRowMajor": 88,
+      "omegaLittle": 55,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:7:5",
+      "from": "SGT:k7",
+      "to": "SGT:k5",
+      "operator": "H23",
+      "inverseOperator": "H15",
+      "delta": 10,
+      "aspect": 2,
+      "atlasRowMajor": 89,
+      "omegaLittle": 67,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:7:6",
+      "from": "SGT:k7",
+      "to": "SGT:k6",
+      "operator": "H24",
+      "inverseOperator": "H14",
+      "delta": 11,
+      "aspect": 1,
+      "atlasRowMajor": 90,
+      "omegaLittle": 79,
+      "sameScope": true,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:7:7",
+      "from": "SGT:k7",
+      "to": "SGT:k7",
+      "operator": "H13",
+      "inverseOperator": "H13",
+      "delta": 0,
+      "aspect": 0,
+      "atlasRowMajor": 91,
+      "omegaLittle": 91,
+      "sameScope": true,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:7:8",
+      "from": "SGT:k7",
+      "to": "SGT:k8",
+      "operator": "H14",
+      "inverseOperator": "H24",
+      "delta": 1,
+      "aspect": 1,
+      "atlasRowMajor": 92,
+      "omegaLittle": 103,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:7:9",
+      "from": "SGT:k7",
+      "to": "SGT:k9",
+      "operator": "H15",
+      "inverseOperator": "H23",
+      "delta": 2,
+      "aspect": 2,
+      "atlasRowMajor": 93,
+      "omegaLittle": 115,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:7:10",
+      "from": "SGT:k7",
+      "to": "SGT:k10",
+      "operator": "H16",
+      "inverseOperator": "H22",
+      "delta": 3,
+      "aspect": 3,
+      "atlasRowMajor": 94,
+      "omegaLittle": 127,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:7:11",
+      "from": "SGT:k7",
+      "to": "SGT:k11",
+      "operator": "H17",
+      "inverseOperator": "H21",
+      "delta": 4,
+      "aspect": 4,
+      "atlasRowMajor": 95,
+      "omegaLittle": 139,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:8:0",
+      "from": "SGT:k8",
+      "to": "SGT:k0",
+      "operator": "H17",
+      "inverseOperator": "H21",
+      "delta": 4,
+      "aspect": 4,
+      "atlasRowMajor": 96,
+      "omegaLittle": 8,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:8:1",
+      "from": "SGT:k8",
+      "to": "SGT:k1",
+      "operator": "H18",
+      "inverseOperator": "H20",
+      "delta": 5,
+      "aspect": 5,
+      "atlasRowMajor": 97,
+      "omegaLittle": 20,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:8:2",
+      "from": "SGT:k8",
+      "to": "SGT:k2",
+      "operator": "H19",
+      "inverseOperator": "H19",
+      "delta": 6,
+      "aspect": 6,
+      "atlasRowMajor": 98,
+      "omegaLittle": 32,
+      "sameScope": true,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:8:3",
+      "from": "SGT:k8",
+      "to": "SGT:k3",
+      "operator": "H20",
+      "inverseOperator": "H18",
+      "delta": 7,
+      "aspect": 5,
+      "atlasRowMajor": 99,
+      "omegaLittle": 44,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:8:4",
+      "from": "SGT:k8",
+      "to": "SGT:k4",
+      "operator": "H21",
+      "inverseOperator": "H17",
+      "delta": 8,
+      "aspect": 4,
+      "atlasRowMajor": 100,
+      "omegaLittle": 56,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:8:5",
+      "from": "SGT:k8",
+      "to": "SGT:k5",
+      "operator": "H22",
+      "inverseOperator": "H16",
+      "delta": 9,
+      "aspect": 3,
+      "atlasRowMajor": 101,
+      "omegaLittle": 68,
+      "sameScope": true,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:8:6",
+      "from": "SGT:k8",
+      "to": "SGT:k6",
+      "operator": "H23",
+      "inverseOperator": "H15",
+      "delta": 10,
+      "aspect": 2,
+      "atlasRowMajor": 102,
+      "omegaLittle": 80,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:8:7",
+      "from": "SGT:k8",
+      "to": "SGT:k7",
+      "operator": "H24",
+      "inverseOperator": "H14",
+      "delta": 11,
+      "aspect": 1,
+      "atlasRowMajor": 103,
+      "omegaLittle": 92,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:8:8",
+      "from": "SGT:k8",
+      "to": "SGT:k8",
+      "operator": "H13",
+      "inverseOperator": "H13",
+      "delta": 0,
+      "aspect": 0,
+      "atlasRowMajor": 104,
+      "omegaLittle": 104,
+      "sameScope": true,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:8:9",
+      "from": "SGT:k8",
+      "to": "SGT:k9",
+      "operator": "H14",
+      "inverseOperator": "H24",
+      "delta": 1,
+      "aspect": 1,
+      "atlasRowMajor": 105,
+      "omegaLittle": 116,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:8:10",
+      "from": "SGT:k8",
+      "to": "SGT:k10",
+      "operator": "H15",
+      "inverseOperator": "H23",
+      "delta": 2,
+      "aspect": 2,
+      "atlasRowMajor": 106,
+      "omegaLittle": 128,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:8:11",
+      "from": "SGT:k8",
+      "to": "SGT:k11",
+      "operator": "H16",
+      "inverseOperator": "H22",
+      "delta": 3,
+      "aspect": 3,
+      "atlasRowMajor": 107,
+      "omegaLittle": 140,
+      "sameScope": true,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:9:0",
+      "from": "SGT:k9",
+      "to": "SGT:k0",
+      "operator": "H16",
+      "inverseOperator": "H22",
+      "delta": 3,
+      "aspect": 3,
+      "atlasRowMajor": 108,
+      "omegaLittle": 9,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:9:1",
+      "from": "SGT:k9",
+      "to": "SGT:k1",
+      "operator": "H17",
+      "inverseOperator": "H21",
+      "delta": 4,
+      "aspect": 4,
+      "atlasRowMajor": 109,
+      "omegaLittle": 21,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:9:2",
+      "from": "SGT:k9",
+      "to": "SGT:k2",
+      "operator": "H18",
+      "inverseOperator": "H20",
+      "delta": 5,
+      "aspect": 5,
+      "atlasRowMajor": 110,
+      "omegaLittle": 33,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:9:3",
+      "from": "SGT:k9",
+      "to": "SGT:k3",
+      "operator": "H19",
+      "inverseOperator": "H19",
+      "delta": 6,
+      "aspect": 6,
+      "atlasRowMajor": 111,
+      "omegaLittle": 45,
+      "sameScope": true,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:9:4",
+      "from": "SGT:k9",
+      "to": "SGT:k4",
+      "operator": "H20",
+      "inverseOperator": "H18",
+      "delta": 7,
+      "aspect": 5,
+      "atlasRowMajor": 112,
+      "omegaLittle": 57,
+      "sameScope": true,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:9:5",
+      "from": "SGT:k9",
+      "to": "SGT:k5",
+      "operator": "H21",
+      "inverseOperator": "H17",
+      "delta": 8,
+      "aspect": 4,
+      "atlasRowMajor": 113,
+      "omegaLittle": 69,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:9:6",
+      "from": "SGT:k9",
+      "to": "SGT:k6",
+      "operator": "H22",
+      "inverseOperator": "H16",
+      "delta": 9,
+      "aspect": 3,
+      "atlasRowMajor": 114,
+      "omegaLittle": 81,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:9:7",
+      "from": "SGT:k9",
+      "to": "SGT:k7",
+      "operator": "H23",
+      "inverseOperator": "H15",
+      "delta": 10,
+      "aspect": 2,
+      "atlasRowMajor": 115,
+      "omegaLittle": 93,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:9:8",
+      "from": "SGT:k9",
+      "to": "SGT:k8",
+      "operator": "H24",
+      "inverseOperator": "H14",
+      "delta": 11,
+      "aspect": 1,
+      "atlasRowMajor": 116,
+      "omegaLittle": 105,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:9:9",
+      "from": "SGT:k9",
+      "to": "SGT:k9",
+      "operator": "H13",
+      "inverseOperator": "H13",
+      "delta": 0,
+      "aspect": 0,
+      "atlasRowMajor": 117,
+      "omegaLittle": 117,
+      "sameScope": true,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:9:10",
+      "from": "SGT:k9",
+      "to": "SGT:k10",
+      "operator": "H14",
+      "inverseOperator": "H24",
+      "delta": 1,
+      "aspect": 1,
+      "atlasRowMajor": 118,
+      "omegaLittle": 129,
+      "sameScope": true,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:9:11",
+      "from": "SGT:k9",
+      "to": "SGT:k11",
+      "operator": "H15",
+      "inverseOperator": "H23",
+      "delta": 2,
+      "aspect": 2,
+      "atlasRowMajor": 119,
+      "omegaLittle": 141,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:10:0",
+      "from": "SGT:k10",
+      "to": "SGT:k0",
+      "operator": "H15",
+      "inverseOperator": "H23",
+      "delta": 2,
+      "aspect": 2,
+      "atlasRowMajor": 120,
+      "omegaLittle": 10,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:10:1",
+      "from": "SGT:k10",
+      "to": "SGT:k1",
+      "operator": "H16",
+      "inverseOperator": "H22",
+      "delta": 3,
+      "aspect": 3,
+      "atlasRowMajor": 121,
+      "omegaLittle": 22,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:10:2",
+      "from": "SGT:k10",
+      "to": "SGT:k2",
+      "operator": "H17",
+      "inverseOperator": "H21",
+      "delta": 4,
+      "aspect": 4,
+      "atlasRowMajor": 122,
+      "omegaLittle": 34,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:10:3",
+      "from": "SGT:k10",
+      "to": "SGT:k3",
+      "operator": "H18",
+      "inverseOperator": "H20",
+      "delta": 5,
+      "aspect": 5,
+      "atlasRowMajor": 123,
+      "omegaLittle": 46,
+      "sameScope": true,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:10:4",
+      "from": "SGT:k10",
+      "to": "SGT:k4",
+      "operator": "H19",
+      "inverseOperator": "H19",
+      "delta": 6,
+      "aspect": 6,
+      "atlasRowMajor": 124,
+      "omegaLittle": 58,
+      "sameScope": true,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:10:5",
+      "from": "SGT:k10",
+      "to": "SGT:k5",
+      "operator": "H20",
+      "inverseOperator": "H18",
+      "delta": 7,
+      "aspect": 5,
+      "atlasRowMajor": 125,
+      "omegaLittle": 70,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:10:6",
+      "from": "SGT:k10",
+      "to": "SGT:k6",
+      "operator": "H21",
+      "inverseOperator": "H17",
+      "delta": 8,
+      "aspect": 4,
+      "atlasRowMajor": 126,
+      "omegaLittle": 82,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:10:7",
+      "from": "SGT:k10",
+      "to": "SGT:k7",
+      "operator": "H22",
+      "inverseOperator": "H16",
+      "delta": 9,
+      "aspect": 3,
+      "atlasRowMajor": 127,
+      "omegaLittle": 94,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:10:8",
+      "from": "SGT:k10",
+      "to": "SGT:k8",
+      "operator": "H23",
+      "inverseOperator": "H15",
+      "delta": 10,
+      "aspect": 2,
+      "atlasRowMajor": 128,
+      "omegaLittle": 106,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:10:9",
+      "from": "SGT:k10",
+      "to": "SGT:k9",
+      "operator": "H24",
+      "inverseOperator": "H14",
+      "delta": 11,
+      "aspect": 1,
+      "atlasRowMajor": 129,
+      "omegaLittle": 118,
+      "sameScope": true,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:10:10",
+      "from": "SGT:k10",
+      "to": "SGT:k10",
+      "operator": "H13",
+      "inverseOperator": "H13",
+      "delta": 0,
+      "aspect": 0,
+      "atlasRowMajor": 130,
+      "omegaLittle": 130,
+      "sameScope": true,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:10:11",
+      "from": "SGT:k10",
+      "to": "SGT:k11",
+      "operator": "H14",
+      "inverseOperator": "H24",
+      "delta": 1,
+      "aspect": 1,
+      "atlasRowMajor": 131,
+      "omegaLittle": 142,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:11:0",
+      "from": "SGT:k11",
+      "to": "SGT:k0",
+      "operator": "H14",
+      "inverseOperator": "H24",
+      "delta": 1,
+      "aspect": 1,
+      "atlasRowMajor": 132,
+      "omegaLittle": 11,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:11:1",
+      "from": "SGT:k11",
+      "to": "SGT:k1",
+      "operator": "H15",
+      "inverseOperator": "H23",
+      "delta": 2,
+      "aspect": 2,
+      "atlasRowMajor": 133,
+      "omegaLittle": 23,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:11:2",
+      "from": "SGT:k11",
+      "to": "SGT:k2",
+      "operator": "H16",
+      "inverseOperator": "H22",
+      "delta": 3,
+      "aspect": 3,
+      "atlasRowMajor": 134,
+      "omegaLittle": 35,
+      "sameScope": true,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:11:3",
+      "from": "SGT:k11",
+      "to": "SGT:k3",
+      "operator": "H17",
+      "inverseOperator": "H21",
+      "delta": 4,
+      "aspect": 4,
+      "atlasRowMajor": 135,
+      "omegaLittle": 47,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:11:4",
+      "from": "SGT:k11",
+      "to": "SGT:k4",
+      "operator": "H18",
+      "inverseOperator": "H20",
+      "delta": 5,
+      "aspect": 5,
+      "atlasRowMajor": 136,
+      "omegaLittle": 59,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:11:5",
+      "from": "SGT:k11",
+      "to": "SGT:k5",
+      "operator": "H19",
+      "inverseOperator": "H19",
+      "delta": 6,
+      "aspect": 6,
+      "atlasRowMajor": 137,
+      "omegaLittle": 71,
+      "sameScope": true,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:11:6",
+      "from": "SGT:k11",
+      "to": "SGT:k6",
+      "operator": "H20",
+      "inverseOperator": "H18",
+      "delta": 7,
+      "aspect": 5,
+      "atlasRowMajor": 138,
+      "omegaLittle": 83,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:11:7",
+      "from": "SGT:k11",
+      "to": "SGT:k7",
+      "operator": "H21",
+      "inverseOperator": "H17",
+      "delta": 8,
+      "aspect": 4,
+      "atlasRowMajor": 139,
+      "omegaLittle": 95,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:11:8",
+      "from": "SGT:k11",
+      "to": "SGT:k8",
+      "operator": "H22",
+      "inverseOperator": "H16",
+      "delta": 9,
+      "aspect": 3,
+      "atlasRowMajor": 140,
+      "omegaLittle": 107,
+      "sameScope": true,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:11:9",
+      "from": "SGT:k11",
+      "to": "SGT:k9",
+      "operator": "H23",
+      "inverseOperator": "H15",
+      "delta": 10,
+      "aspect": 2,
+      "atlasRowMajor": 141,
+      "omegaLittle": 119,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:11:10",
+      "from": "SGT:k11",
+      "to": "SGT:k10",
+      "operator": "H24",
+      "inverseOperator": "H14",
+      "delta": 11,
+      "aspect": 1,
+      "atlasRowMajor": 142,
+      "omegaLittle": 131,
+      "sameScope": false,
+      "authority": "Open"
+    },
+    {
+      "tag": "Inference",
+      "id": "SGT:edge:11:11",
+      "from": "SGT:k11",
+      "to": "SGT:k11",
+      "operator": "H13",
+      "inverseOperator": "H13",
+      "delta": 0,
+      "aspect": 0,
+      "atlasRowMajor": 143,
+      "omegaLittle": 143,
+      "sameScope": true,
+      "authority": "Open"
+    }
+  ],
+  "liftFamilies": [
+    {
+      "tag": "Inference",
+      "base": {
+        "a": 1,
+        "b": 0
+      },
+      "lifts": [
+        {
+          "u": 1,
+          "v": 0
+        },
+        {
+          "u": 13,
+          "v": 0
+        }
+      ],
+      "isometry": {
+        "u": 1,
+        "v": 0
+      },
+      "oddTickWitness": [
+        1,
+        13
+      ]
+    },
+    {
+      "tag": "Inference",
+      "base": {
+        "a": 1,
+        "b": 6
+      },
+      "lifts": [
+        {
+          "u": 1,
+          "v": 12
+        },
+        {
+          "u": 13,
+          "v": 12
+        }
+      ],
+      "isometry": {
+        "u": 1,
+        "v": 12
+      },
+      "oddTickWitness": [
+        13,
+        1
+      ]
+    },
+    {
+      "tag": "Inference",
+      "base": {
+        "a": -1,
+        "b": 7
+      },
+      "lifts": [
+        {
+          "u": 11,
+          "v": 14
+        },
+        {
+          "u": 23,
+          "v": 14
+        }
+      ],
+      "isometry": {
+        "u": 23,
+        "v": 14
+      },
+      "oddTickWitness": [
+        1,
+        13
+      ]
+    },
+    {
+      "tag": "Inference",
+      "base": {
+        "a": -1,
+        "b": 1
+      },
+      "lifts": [
+        {
+          "u": 11,
+          "v": 2
+        },
+        {
+          "u": 23,
+          "v": 2
+        }
+      ],
+      "isometry": {
+        "u": 23,
+        "v": 2
+      },
+      "oddTickWitness": [
+        13,
+        1
+      ]
+    }
+  ]
+}
