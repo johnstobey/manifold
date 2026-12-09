@@ -1,0 +1,35 @@
+SELF-TEST: Z/12Z invariants
+  ✓ CRT bijection Z/12Z ≅ Z/4Z × Z/3Z  (k = 9e + 4m mod 12)
+  ✓ Antipode involution J(k) = k+6
+  ✓ Element triangles {0,4,8} {1,5,9} {2,6,10} {3,7,11}
+  ✓ Steps 3/6/9 (square, opposition) preserve modality; step 4 (trine) does not
+
+ENGINE: codex-native ATP ledger vs source table (CODEX_V12 §3.1)
+  ✓ step 0 conjunction  ATP +0 (table +0) → k0 anchor=True
+  ✓ step 1 semi-sextile ATP +1 (table +1) → k1 anchor=True
+  ✓ step 2 sextile      ATP -1 (table -1) → k2 anchor=True
+  ✓ step 3 square       ATP +7 (table +7) → k3 anchor=True
+  ✓ step 4 trine        ATP -3 (table -3) → k4 anchor=True
+  ✓ step 5 quincunx     ATP +5 (table +5) → k5 anchor=True
+  ✓ step 6 opposition   ATP -5 (table -5) → k6 anchor=True
+  ✓ Mutable square ATP +7 (aspect-keyed, not modality-keyed)
+  ✓ Mislabelled square (Taurus→Virgo, true trine) flagged: anchor_matches=False
+
+BB-GEO/0 (vendored, SHA-256 pinned)
+  ✓ pinned self-test PASS (864 cases, 34452 obligations)
+  ✓ rotation step 3: BB=99 admissible=True
+  ✓ rotation step 4: BB=99 admissible=True
+  ✓ rotation step 6: BB=99 admissible=True
+
+.z12x (GI-DR-01 baseline + PV/1 trajectory overlay)
+  ✓ artifact reader conformance: 24/24 GIR vectors via convert
+  ✓ opposition: 1 step(s), 3 envelope(s) valid
+  ✓ square chain: 4 step(s), 4 envelope(s) valid
+  ✓ trine chain: 3 step(s), 3 envelope(s) valid
+  ✓ conjunction: 1 step(s), 1 envelope(s) valid
+  ✓ tampered overlay (wrong directed-delta) rejected
+
+BAN CHECK
+  ✓ no corpus lattice file in the runtime directory
+
+✓ All self-tests passed.

@@ -1,0 +1,7 @@
+{
+  "schema": "PV/1-claims",
+  "id": "gi-rrjm-03-turn-5-negative",
+  "sources": [{"id":"S","file":"text.txt"}],
+  "spans": [{"id":"X","source":"S","start":"One two","end":"thirteen."}],
+  "claims": [{"id":"wrong","kind":"ring_relation","ka":4,"kb":8,"expect_aspect":"Square","witness":true}]
+}

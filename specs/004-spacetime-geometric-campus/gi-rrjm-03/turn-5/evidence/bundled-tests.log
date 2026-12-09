@@ -1,0 +1,38 @@
+test_pin_matches_and_rotations_pass (test_prose_verifier.TestBBGeo.test_pin_matches_and_rotations_pass) ... ok
+test_tampered_pin_is_refused (test_prose_verifier.TestBBGeo.test_tampered_pin_is_refused) ... ok
+test_wrong_step_candidate_is_rejected (test_prose_verifier.TestBBGeo.test_wrong_step_candidate_is_rejected) ... ok
+test_no_lattice_or_word_picking_code_in_runtime (test_prose_verifier.TestBanAndAdapter.test_no_lattice_or_word_picking_code_in_runtime) ... ok
+test_removed_commands_hard_fail (test_prose_verifier.TestBanAndAdapter.test_removed_commands_hard_fail) ... ok
+test_role_labels_follow_source (test_prose_verifier.TestBanAndAdapter.test_role_labels_follow_source) ... ok
+test_chains_agree_and_close (test_prose_verifier.TestEngineAgreement.test_chains_agree_and_close) ... ok
+test_engine_flags_a_mislabelled_aspect (test_prose_verifier.TestEngineAgreement.test_engine_flags_a_mislabelled_aspect) ... ok
+test_witness_agrees_for_each_aspect (test_prose_verifier.TestEngineAgreement.test_witness_agrees_for_each_aspect) ... ok
+test_atp_table_is_aspect_keyed (test_prose_verifier.TestRing.test_atp_table_is_aspect_keyed) ... ok
+test_midpoint_exact_only_for_even_arcs (test_prose_verifier.TestRing.test_midpoint_exact_only_for_even_arcs) ... ok
+test_relation_square_and_trine (test_prose_verifier.TestRing.test_relation_square_and_trine) ... ok
+test_square_never_joins_fixed_to_mutable (test_prose_verifier.TestRing.test_square_never_joins_fixed_to_mutable) ... ok
+test_ambiguous_or_missing_span_is_an_error_not_a_pass (test_prose_verifier.TestTobeyBenchmark.test_ambiguous_or_missing_span_is_an_error_not_a_pass) ... ok
+test_benchmark_claims_pass (test_prose_verifier.TestTobeyBenchmark.test_benchmark_claims_pass) ... ok
+test_negative_controls_fail (test_prose_verifier.TestTobeyBenchmark.test_negative_controls_fail) ... ok
+test_source_hash_mismatch_is_refused (test_prose_verifier.TestTobeyBenchmark.test_source_hash_mismatch_is_refused) ... ok
+test_artifact_reader_reproduces_24_gir_vectors (test_z12x_bridge.TestConformance.test_artifact_reader_reproduces_24_gir_vectors) ... ok
+test_artifacts_are_unmodified (test_z12x_bridge.TestConformance.test_artifacts_are_unmodified) ... ok
+test_bad_positions_refused (test_z12x_bridge.TestEmitAndValidate.test_bad_positions_refused) ... ok
+test_baseline_is_the_vendored_fixture (test_z12x_bridge.TestEmitAndValidate.test_baseline_is_the_vendored_fixture) ... ok
+test_chains_and_closure (test_z12x_bridge.TestEmitAndValidate.test_chains_and_closure) ... ok
+test_every_aspect_step_validates (test_z12x_bridge.TestEmitAndValidate.test_every_aspect_step_validates) ... ok
+test_opposition_carries_the_baseline_antipode (test_z12x_bridge.TestEmitAndValidate.test_opposition_carries_the_baseline_antipode) ... ok
+test_round_trip_through_disk (test_z12x_bridge.TestEmitAndValidate.test_round_trip_through_disk) ... ok
+test_baseline_tampering_is_rejected (test_z12x_bridge.TestNegativeControls.test_baseline_tampering_is_rejected) ... ok
+test_missing_envelope_is_rejected (test_z12x_bridge.TestNegativeControls.test_missing_envelope_is_rejected) ... ok
+test_overlay_tampering_is_rejected (test_z12x_bridge.TestNegativeControls.test_overlay_tampering_is_rejected) ... ok
+test_unterminated_or_duplicate_overlay_is_rejected (test_z12x_bridge.TestNegativeControls.test_unterminated_or_duplicate_overlay_is_rejected) ... ok
+test_engine_agreement_links_rk3_digest_into_z12x (test_z12x_bridge.TestPipeline.test_engine_agreement_links_rk3_digest_into_z12x) ... ok
+test_failing_claim_emits_nothing (test_z12x_bridge.TestPipeline.test_failing_claim_emits_nothing) ... ok
+test_no_z12x_dir_means_no_emission (test_z12x_bridge.TestPipeline.test_no_z12x_dir_means_no_emission) ... ok
+test_passing_trajectories_emit_valid_z12x_without_engine (test_z12x_bridge.TestPipeline.test_passing_trajectories_emit_valid_z12x_without_engine) ... ok
+
+----------------------------------------------------------------------
+Ran 33 tests in 1.088s
+
+OK

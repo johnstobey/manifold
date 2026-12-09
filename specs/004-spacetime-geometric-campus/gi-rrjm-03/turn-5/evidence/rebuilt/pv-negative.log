@@ -1,0 +1,2 @@
+PV/1 gi-rrjm-03-turn-5-negative  PASS=0 FAIL=1 ERROR=0
+  FAIL  wrong    ring_relation    aspect: observed 'Trine' expected 'Square' [engine AGREE]

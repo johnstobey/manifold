@@ -1,0 +1,10 @@
+{
+  "schema": "PV/1-claims",
+  "id": "gi-rrjm-03-turn-5-native",
+  "sources": [{"id":"S","file":"text.txt"}],
+  "spans": [{"id":"X","source":"S","start":"One two","end":"thirteen."}],
+  "claims": [
+    {"id":"opp","kind":"displacement","a":{"span":"X","word":1},"b":{"span":"X","word":7},"expect_delta":6,"witness":true},
+    {"id":"sq","kind":"ring_chain","positions":[1,4,7,10,1],"expect_aspect":"Square","witness":true}
+  ]
+}

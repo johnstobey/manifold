@@ -1,0 +1,15 @@
+Phi12 exhaustive commutativity and associativity: 3006720
+✔ complete declared operation carrier and exact witness replay (308.326782ms)
+✔ exact finite algebra hardening; no source-sampled or mocked residue vectors (225.628513ms)
+✔ typed ring closure, CRT, Phi12 signed inverse and product (99.53168ms)
+✔ course roles and native recursive geometry, reversal witnesses (2053.984053ms)
+✔ actual historical cipher exhaustive aggregate and inverse; nonfixed cycles preserved (1065.165876ms)
+✔ Clearing/Alignment mathematical state, source CAP constraints, authorized minimal revision and replay (21.057752ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4295.972308

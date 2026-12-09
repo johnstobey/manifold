@@ -1,0 +1,257 @@
+{
+  "schema": "PV/1-report",
+  "spec": "gi-rrjm-03-turn-5-native",
+  "spec_sha256": "c4ad4478a5c8eff4f270fb83ae1c59c95c32585a229ceae54485cb9f8834eef6",
+  "rules": {
+    "tokenizer": "tokenizer/1",
+    "segmenter": "segmenter/1",
+    "position": "word i or sentence n sits at k=(i-1) mod 12; origin is a convention, relations use differences only",
+    "semantic_sector_assignment": "none (no lexicon, no word-to-sector lookup)",
+    "carrier_planet": "Sun (placeholder operand, no semantics)",
+    "atp_table": {
+      "Conjunction": 0,
+      "Semisextile": 1,
+      "Sextile": -1,
+      "Square": 7,
+      "Trine": -3,
+      "Quincunx": 5,
+      "Opposition": -5
+    },
+    "atp_note": "symbolic accounting keyed to aspect, not to modality/element; not energy"
+  },
+  "engine": {
+    "binary_sha256": "55252a141959da26f5148e0386b0643f3b28f48a0b8d2c97ea6f3df511e35a22",
+    "used": true
+  },
+  "z12x": {
+    "emitted": true,
+    "overlay_schema": "PV/1/TrajectoryOverlay/v1",
+    "baseline_schema": "GI-DR-01/GeometryIR/v1"
+  },
+  "bbgeo_pin": "7ce8abc53bee994d459fcdb80e396e732fe80ffcd2d58addf299880fe900cc58",
+  "sources": {
+    "S": {
+      "file": "text.txt",
+      "sha256": "bec1634feac145c73c47ad2ba896f48798ab88928f06fdc73c0ee1a7450b7534",
+      "bytes": 74
+    }
+  },
+  "spans": {
+    "X": {
+      "source": "S",
+      "words": 13,
+      "sentences": 2,
+      "sha256": "8da73fab22236ad2eb4c7bf52b6b682871b3b9ba862f28e6bc5b1288ac7bdffb",
+      "sentence_heads": [
+        "One two three four five six seven.",
+        "Eight nine ten eleven twelve thirteen."
+      ]
+    }
+  },
+  "summary": {
+    "PASS": 2,
+    "FAIL": 0,
+    "ERROR": 0
+  },
+  "claims": [
+    {
+      "id": "opp",
+      "kind": "displacement",
+      "status": "PASS",
+      "observed": {
+        "unit": "word",
+        "index_a": 1,
+        "index_b": 7,
+        "raw_displacement": 6,
+        "k_a": 0,
+        "k_b": 6,
+        "directed_delta": 6,
+        "aspect_step": 6,
+        "aspect": "Opposition",
+        "atp_delta_table": -5,
+        "element_a": "Fire",
+        "element_b": "Air",
+        "modality_a": "Cardinal",
+        "modality_b": "Cardinal",
+        "same_element": false,
+        "same_modality": true,
+        "antipodal": true,
+        "ring_positions": [
+          0,
+          6
+        ]
+      },
+      "checks": [
+        {
+          "check": "directed_delta",
+          "observed": 6,
+          "expected": 6,
+          "ok": true
+        }
+      ],
+      "witness": {
+        "status": "AGREE",
+        "obsidian": "Sun in Aries opposition Sun in Libra",
+        "canonical": "☉♈☍☉♎",
+        "engine_steps": [
+          {
+            "before": 0,
+            "after": 6,
+            "delta": 6,
+            "atp_delta": -5,
+            "anchor_matches": true,
+            "element": "Air",
+            "quality": "Cardinal"
+          }
+        ],
+        "problems": [],
+        "rk3_path": "/tmp/rrjm5/rebuilt/rk3/opp.rk3",
+        "rk3_sha256": "80157445b5f672b15779934b7829bf788a61e180f39561eb565d212d09e1f319"
+      },
+      "note": null,
+      "z12x": {
+        "path": "/tmp/rrjm5/rebuilt/z12x/opp.z12x",
+        "sha256": "9af895ad423d2ee2f38aa819f758bd82b74374fec18a42628ddae9113c5c2fd1",
+        "validation": {
+          "schema": "PV/1/TrajectoryOverlay/v1",
+          "claim_id": "opp",
+          "claim_kind": "displacement",
+          "steps": 1,
+          "nodes": [
+            0,
+            6
+          ],
+          "antipode_relations": [
+            "J0"
+          ],
+          "envelopes_checked": 3,
+          "baseline": "identical to vendored GI-DR-01 fixture",
+          "engine_status": "AGREE",
+          "rk3_sha256": "80157445b5f672b15779934b7829bf788a61e180f39561eb565d212d09e1f319"
+        }
+      }
+    },
+    {
+      "id": "sq",
+      "kind": "ring_chain",
+      "status": "PASS",
+      "observed": {
+        "ring_positions": [
+          1,
+          4,
+          7,
+          10,
+          1
+        ],
+        "positions": [
+          1,
+          4,
+          7,
+          10,
+          1
+        ],
+        "steps": [
+          "Square",
+          "Square",
+          "Square",
+          "Square"
+        ],
+        "modalities": [
+          "Fixed",
+          "Fixed",
+          "Fixed",
+          "Fixed",
+          "Fixed"
+        ],
+        "elements": [
+          "Earth",
+          "Fire",
+          "Water",
+          "Air",
+          "Earth"
+        ],
+        "atp_total_table": 28
+      },
+      "checks": [
+        {
+          "check": "all_aspects",
+          "observed": [
+            "Square"
+          ],
+          "expected": [
+            "Square"
+          ],
+          "ok": true
+        }
+      ],
+      "witness": {
+        "status": "AGREE",
+        "obsidian": "Sun in Taurus square Sun in Leo square Sun in Scorpio square Sun in Aquarius square Sun in Taurus",
+        "canonical": "☉♉[]☉♌[]☉♏[]☉♒[]☉♉",
+        "engine_steps": [
+          {
+            "before": 1,
+            "after": 4,
+            "delta": 3,
+            "atp_delta": 7,
+            "anchor_matches": true,
+            "element": "Fire",
+            "quality": "Fixed"
+          },
+          {
+            "before": 4,
+            "after": 7,
+            "delta": 3,
+            "atp_delta": 7,
+            "anchor_matches": true,
+            "element": "Water",
+            "quality": "Fixed"
+          },
+          {
+            "before": 7,
+            "after": 10,
+            "delta": 3,
+            "atp_delta": 7,
+            "anchor_matches": true,
+            "element": "Air",
+            "quality": "Fixed"
+          },
+          {
+            "before": 10,
+            "after": 1,
+            "delta": 3,
+            "atp_delta": 7,
+            "anchor_matches": true,
+            "element": "Earth",
+            "quality": "Fixed"
+          }
+        ],
+        "problems": [],
+        "rk3_path": "/tmp/rrjm5/rebuilt/rk3/sq.rk3",
+        "rk3_sha256": "bdc02110ed52409e6929830e26d9cc95e8e30fac19d02e45a9282e3e238ad9b8"
+      },
+      "note": null,
+      "z12x": {
+        "path": "/tmp/rrjm5/rebuilt/z12x/sq.z12x",
+        "sha256": "7d524765145b9d1fb68684fb2c20226d5365721b7285f4ec66bcac3bc0ded0e4",
+        "validation": {
+          "schema": "PV/1/TrajectoryOverlay/v1",
+          "claim_id": "sq",
+          "claim_kind": "ring_chain",
+          "steps": 4,
+          "nodes": [
+            1,
+            4,
+            7,
+            10
+          ],
+          "antipode_relations": [],
+          "envelopes_checked": 4,
+          "baseline": "identical to vendored GI-DR-01 fixture",
+          "engine_status": "AGREE",
+          "rk3_sha256": "bdc02110ed52409e6929830e26d9cc95e8e30fac19d02e45a9282e3e238ad9b8"
+        }
+      }
+    }
+  ]
+}

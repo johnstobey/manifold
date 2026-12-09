@@ -1,0 +1,85 @@
+{
+  "schema": "RUK-CONFORMANCE/1",
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "original-regression",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "batch_verify.py",
+        "--run-regression"
+      ],
+      "cwd": "/tmp/ruk-conformance-0piq_8ny/rvc",
+      "started_at": "2026-12-09T07:09:41.448440+00:00",
+      "exit_code": 0,
+      "log": "original-regression.log",
+      "sha256": "26d9466d7a147d59438f8ceeb8908ed68f630e69e505eee73b3e90684f878ab4"
+    },
+    {
+      "name": "kernel-v1",
+      "command": [
+        "node",
+        "--test",
+        "--test-reporter=tap",
+        "native/rk3/tests/universal_kernel_v1.test.mjs",
+        "native/rk3/tests/reconciliation_v1.test.mjs",
+        "native/rk3/tests/completion_v1.test.mjs",
+        "native/rk3/tests/source_profiles_v1.test.mjs",
+        "native/rk3/tests/omega_validation_regressions.test.mjs",
+        "native/rk3/tests/jigsaw_lesson18.test.mjs"
+      ],
+      "cwd": "/tmp/rrjm5/suite-landed/integrations/rvc_master_20261029",
+      "started_at": "2026-12-09T07:09:46.997952+00:00",
+      "exit_code": 0,
+      "log": "kernel-v1.log",
+      "sha256": "c7564a29291477626c8e86432159e4009804cbddba727b20ea8b17a934e8d4f1"
+    },
+    {
+      "name": "adversarial-review",
+      "command": [
+        "node",
+        "/tmp/rrjm5/suite-landed/research/universal_kernel/2026-11-15/handoffs/RUK-SOURCE-PROFILES/verify_owner.mjs",
+        "/tmp/rrjm5/suite-landed",
+        "/tmp/rrjm5/rk3-conformance/ADVERSARIAL_REVIEW.json",
+        "reviewed-kernel-working-tree"
+      ],
+      "cwd": "/tmp/rrjm5/suite-landed",
+      "started_at": "2026-12-09T07:09:49.968082+00:00",
+      "exit_code": 0,
+      "log": "adversarial-review.log",
+      "sha256": "2a8478c657c3c24f8e7dd6ba23884bbefab239b48160ff3c94aebb95bcbdf400"
+    },
+    {
+      "name": "signed-demo",
+      "command": [
+        "node",
+        "native/rk3/tests/signed_transaction_demo.mjs",
+        "/tmp/rrjm5/rk3-conformance/signed-demo"
+      ],
+      "cwd": "/tmp/rrjm5/suite-landed/integrations/rvc_master_20261029",
+      "started_at": "2026-12-09T07:09:50.154258+00:00",
+      "exit_code": 0,
+      "log": "signed-demo.log",
+      "sha256": "c44ba32dbc6c67e61d15762770bb569595a6af33d656e33ba766004197c648e4"
+    },
+    {
+      "name": "separate-process-replay",
+      "command": [
+        "node",
+        "native/rk3/src/verify_transaction_cli_v1.mjs",
+        "/tmp/rrjm5/rk3-conformance/signed-demo/kernel.wire",
+        "/tmp/rrjm5/rk3-conformance/signed-demo/signed-transaction.json",
+        "/tmp/rrjm5/rk3-conformance/signed-demo/external-trust-fixture.json",
+        "1001"
+      ],
+      "cwd": "/tmp/rrjm5/suite-landed/integrations/rvc_master_20261029",
+      "started_at": "2026-12-09T07:09:50.268717+00:00",
+      "exit_code": 0,
+      "log": "separate-process-replay.log",
+      "sha256": "145f17e05924eccafd7aab753477ea742c01f545176005cfdf77011b7d894f5a"
+    }
+  ],
+  "preserved_files": 219,
+  "independent_verification": "PENDING",
+  "scope": "bounded implementation self-tests; no external integration acceptance"
+}

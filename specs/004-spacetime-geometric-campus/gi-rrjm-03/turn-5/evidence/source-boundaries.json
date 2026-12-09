@@ -1,0 +1,34 @@
+{
+  "tag": "Source-stated",
+  "suite_landed": "86c76f33a35adb092dc26373126a66f3502105c0",
+  "suite_candidate": "3b730a9de6c0e942deb1d5f685ddcb9789ff18ac",
+  "suite_candidate_delta": [
+    "contracts/GK-RMS-INTEG-01/CAMPUS_CONFORMANCE.md",
+    "contracts/GK-RMS-INTEG-01/campus-conformance-results.json",
+    "contracts/GK-RMS-INTEG-01/campus-conformance.mjs",
+    "contracts/GK-RMS-INTEG-01/plan.md",
+    "contracts/GK-RMS-INTEG-01/spec.md",
+    "contracts/GK-RMS-INTEG-01/tasks.md"
+  ],
+  "manifold_turn_4_delta": [
+    "specs/004-spacetime-geometric-campus/gi-rrjm-03/turn-4/CAMPUS_AMENDMENT.md",
+    "specs/004-spacetime-geometric-campus/gi-rrjm-03/turn-4/EXECUTION_RECEIPT.md",
+    "specs/004-spacetime-geometric-campus/gi-rrjm-03/turn-4/EXTENSION-05.md",
+    "specs/004-spacetime-geometric-campus/gi-rrjm-03/turn-4/SHA256SUMS",
+    "specs/004-spacetime-geometric-campus/gi-rrjm-03/turn-4/suite-seals-test.log"
+  ],
+  "rms_direct_imports": {
+    "Audit": [
+      "RMSProof"
+    ],
+    "ClosedRingZ12": [],
+    "HarmonicBaseline": [],
+    "RMSBackward": [
+      "RMSProof"
+    ],
+    "RMSProof": [
+      "ClosedRingZ12",
+      "HarmonicBaseline"
+    ]
+  }
+}

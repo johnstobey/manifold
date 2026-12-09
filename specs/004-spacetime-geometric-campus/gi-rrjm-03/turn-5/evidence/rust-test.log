@@ -1,0 +1,20 @@
+    Finished `release` profile [optimized] target(s) in 0.02s
+     Running unittests src/main.rs (target/release/deps/codex_native-11ba3b78eddafdeb)
+
+running 13 tests
+test machine::tests::budget_returns_unknown ... ok
+test machine::tests::contexts_do_not_alias ... ok
+test numeric::tests::all_cells ... ok
+test machine::tests::unknown_operations_rejected ... ok
+test numeric::tests::non_rounding_cipher ... ok
+test numeric::tests::bounds ... ok
+test numeric::tests::product_bounds ... ok
+test numeric::tests::product_roundtrip ... ok
+test numeric::tests::triples ... ok
+test tests::all_transitions ... ok
+test tests::native_forms_agree ... ok
+test tests::period_and_chain ... ok
+test tests::rejection ... ok
+
+test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

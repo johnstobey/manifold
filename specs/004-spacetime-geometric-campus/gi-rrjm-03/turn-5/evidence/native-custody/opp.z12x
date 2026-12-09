@@ -1,0 +1,56 @@
+; tier: T2 -- vendored fixture; s-expr payload byte-identical to jjcav84/tobey-three-language z12mem/natal/fixtures/geometry_ir_baseline.z12x
+(z12x 1 geometry-ir (:document
+(geometry-ir
+(schema (value "GI-DR-01/GeometryIR/v1"))
+(coordinate-convention (value "origin center; +x right; +y down; 0 at top; clockwise"))
+(source-image-sha256 (value "f7d698393301dc4cb92648113f586aee5e2b182ed9d6f7e653fa2e2feec475e6"))
+(source-image-bytes-used (value false))
+(interior-strokes-inferred (value false))
+(layer (id "perimeter") (kind "perimeter") (provenance "computed_from_Z12Z"))
+(layer (id "antipodes") (kind "antipodal_relations") (provenance "computed_from_Z12Z"))
+(nodes
+(node (id "k0") (sector 0) (x 0.0) (y -200.0) (angle-degrees-clockwise-from-top 0) (layer-id "perimeter"))
+(node (id "k1") (sector 1) (x 100.0) (y -173.205080756888) (angle-degrees-clockwise-from-top 30) (layer-id "perimeter"))
+(node (id "k2") (sector 2) (x 173.205080756888) (y -100.0) (angle-degrees-clockwise-from-top 60) (layer-id "perimeter"))
+(node (id "k3") (sector 3) (x 200.0) (y -0.0) (angle-degrees-clockwise-from-top 90) (layer-id "perimeter"))
+(node (id "k4") (sector 4) (x 173.205080756888) (y 100.0) (angle-degrees-clockwise-from-top 120) (layer-id "perimeter"))
+(node (id "k5") (sector 5) (x 100.0) (y 173.205080756888) (angle-degrees-clockwise-from-top 150) (layer-id "perimeter"))
+(node (id "k6") (sector 6) (x 0.0) (y 200.0) (angle-degrees-clockwise-from-top 180) (layer-id "perimeter"))
+(node (id "k7") (sector 7) (x -100.0) (y 173.205080756888) (angle-degrees-clockwise-from-top 210) (layer-id "perimeter"))
+(node (id "k8") (sector 8) (x -173.205080756888) (y 100.0) (angle-degrees-clockwise-from-top 240) (layer-id "perimeter"))
+(node (id "k9") (sector 9) (x -200.0) (y 0.0) (angle-degrees-clockwise-from-top 270) (layer-id "perimeter"))
+(node (id "k10") (sector 10) (x -173.205080756888) (y -100.0) (angle-degrees-clockwise-from-top 300) (layer-id "perimeter"))
+(node (id "k11") (sector 11) (x -100.0) (y -173.205080756888) (angle-degrees-clockwise-from-top 330) (layer-id "perimeter"))
+)
+(relations
+(relation (kind "antipode") (id "J0") (source-id "k0") (target-id "k6") (directed true) (layer-id "antipodes"))
+(relation (kind "antipode") (id "J1") (source-id "k1") (target-id "k7") (directed true) (layer-id "antipodes"))
+(relation (kind "antipode") (id "J2") (source-id "k2") (target-id "k8") (directed true) (layer-id "antipodes"))
+(relation (kind "antipode") (id "J3") (source-id "k3") (target-id "k9") (directed true) (layer-id "antipodes"))
+(relation (kind "antipode") (id "J4") (source-id "k4") (target-id "k10") (directed true) (layer-id "antipodes"))
+(relation (kind "antipode") (id "J5") (source-id "k5") (target-id "k11") (directed true) (layer-id "antipodes"))
+(relation (kind "antipode") (id "J6") (source-id "k6") (target-id "k0") (directed true) (layer-id "antipodes"))
+(relation (kind "antipode") (id "J7") (source-id "k7") (target-id "k1") (directed true) (layer-id "antipodes"))
+(relation (kind "antipode") (id "J8") (source-id "k8") (target-id "k2") (directed true) (layer-id "antipodes"))
+(relation (kind "antipode") (id "J9") (source-id "k9") (target-id "k3") (directed true) (layer-id "antipodes"))
+(relation (kind "antipode") (id "J10") (source-id "k10") (target-id "k4") (directed true) (layer-id "antipodes"))
+(relation (kind "antipode") (id "J11") (source-id "k11") (target-id "k5") (directed true) (layer-id "antipodes"))
+))
+)
+(:trajectory
+(pv1-trajectory
+(schema (value "PV/1/TrajectoryOverlay/v1"))
+(baseline-schema (value "GI-DR-01/GeometryIR/v1"))
+(claim (id "opp") (kind "displacement"))
+(provenance (spec-sha256 "c4ad4478a5c8eff4f270fb83ae1c59c95c32585a229ceae54485cb9f8834eef6") (rk3-sha256 "80157445b5f672b15779934b7829bf788a61e180f39561eb565d212d09e1f319") (engine-status "AGREE"))
+(steps
+(step (index 0) (from-id "k0") (to-id "k6") (directed-delta 6) (aspect "Opposition") (atp-delta -5) (antipode-relation "J0"))
+)
+(envelopes
+(envelope (node "k0") (anchor "aries_zero") (frame "canonical_sector") (value 0))
+(envelope (node "k6") (anchor "aries_zero") (frame "canonical_sector") (value 6))
+(envelope (relation "J0") (anchor "aries_zero") (frame "fine_144") (value 72))
+)
+(non-claims (value "typed carriage of ring relations already verified by PV/1; no semantic content; not part of GI-DR-01; no word-to-sector assignment"))
+))
+).
