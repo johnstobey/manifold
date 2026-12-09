@@ -1,0 +1,2833 @@
+{
+  "tag": "Inference",
+  "positionWitnesses": [
+    {
+      "id": "H01",
+      "position": {
+        "type": "Position12/1",
+        "sector": 0,
+        "element": 0,
+        "modality": 0,
+        "antipode": 6,
+        "counterpart": 7
+      }
+    },
+    {
+      "id": "H02",
+      "position": {
+        "type": "Position12/1",
+        "sector": 1,
+        "element": 1,
+        "modality": 1,
+        "antipode": 7,
+        "counterpart": 6
+      }
+    },
+    {
+      "id": "H03",
+      "position": {
+        "type": "Position12/1",
+        "sector": 2,
+        "element": 2,
+        "modality": 2,
+        "antipode": 8,
+        "counterpart": 5
+      }
+    },
+    {
+      "id": "H04",
+      "position": {
+        "type": "Position12/1",
+        "sector": 3,
+        "element": 3,
+        "modality": 0,
+        "antipode": 9,
+        "counterpart": 4
+      }
+    },
+    {
+      "id": "H05",
+      "position": {
+        "type": "Position12/1",
+        "sector": 4,
+        "element": 0,
+        "modality": 1,
+        "antipode": 10,
+        "counterpart": 3
+      }
+    },
+    {
+      "id": "H06",
+      "position": {
+        "type": "Position12/1",
+        "sector": 5,
+        "element": 1,
+        "modality": 2,
+        "antipode": 11,
+        "counterpart": 2
+      }
+    },
+    {
+      "id": "H07",
+      "position": {
+        "type": "Position12/1",
+        "sector": 6,
+        "element": 2,
+        "modality": 0,
+        "antipode": 0,
+        "counterpart": 1
+      }
+    },
+    {
+      "id": "H08",
+      "position": {
+        "type": "Position12/1",
+        "sector": 7,
+        "element": 3,
+        "modality": 1,
+        "antipode": 1,
+        "counterpart": 0
+      }
+    },
+    {
+      "id": "H09",
+      "position": {
+        "type": "Position12/1",
+        "sector": 8,
+        "element": 0,
+        "modality": 2,
+        "antipode": 2,
+        "counterpart": 11
+      }
+    },
+    {
+      "id": "H10",
+      "position": {
+        "type": "Position12/1",
+        "sector": 9,
+        "element": 1,
+        "modality": 0,
+        "antipode": 3,
+        "counterpart": 10
+      }
+    },
+    {
+      "id": "H11",
+      "position": {
+        "type": "Position12/1",
+        "sector": 10,
+        "element": 2,
+        "modality": 1,
+        "antipode": 4,
+        "counterpart": 9
+      }
+    },
+    {
+      "id": "H12",
+      "position": {
+        "type": "Position12/1",
+        "sector": 11,
+        "element": 3,
+        "modality": 2,
+        "antipode": 5,
+        "counterpart": 8
+      }
+    }
+  ],
+  "translations": [
+    {
+      "id": "H13",
+      "images": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "id": "H14",
+      "images": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        0
+      ]
+    },
+    {
+      "id": "H15",
+      "images": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "H16",
+      "images": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "H17",
+      "images": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "H18",
+      "images": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "H19",
+      "images": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "H20",
+      "images": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "H21",
+      "images": [
+        8,
+        9,
+        10,
+        11,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "H22",
+      "images": [
+        9,
+        10,
+        11,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "H23",
+      "images": [
+        10,
+        11,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "H24",
+      "images": [
+        11,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    }
+  ],
+  "incidence": [
+    {
+      "id": "M01",
+      "step": 4,
+      "origin": 0,
+      "support": "0,4,8",
+      "order": [
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "id": "M02",
+      "step": 4,
+      "origin": 1,
+      "support": "1,5,9",
+      "order": [
+        1,
+        5,
+        9
+      ]
+    },
+    {
+      "id": "M03",
+      "step": 4,
+      "origin": 2,
+      "support": "2,6,10",
+      "order": [
+        2,
+        6,
+        10
+      ]
+    },
+    {
+      "id": "M04",
+      "step": 4,
+      "origin": 3,
+      "support": "3,7,11",
+      "order": [
+        3,
+        7,
+        11
+      ]
+    },
+    {
+      "id": "M05",
+      "step": 4,
+      "origin": 4,
+      "support": "0,4,8",
+      "order": [
+        4,
+        8,
+        0
+      ]
+    },
+    {
+      "id": "M06",
+      "step": 4,
+      "origin": 5,
+      "support": "1,5,9",
+      "order": [
+        5,
+        9,
+        1
+      ]
+    },
+    {
+      "id": "M07",
+      "step": 4,
+      "origin": 6,
+      "support": "2,6,10",
+      "order": [
+        6,
+        10,
+        2
+      ]
+    },
+    {
+      "id": "M08",
+      "step": 4,
+      "origin": 7,
+      "support": "3,7,11",
+      "order": [
+        7,
+        11,
+        3
+      ]
+    },
+    {
+      "id": "M09",
+      "step": 4,
+      "origin": 8,
+      "support": "0,4,8",
+      "order": [
+        8,
+        0,
+        4
+      ]
+    },
+    {
+      "id": "M10",
+      "step": 4,
+      "origin": 9,
+      "support": "1,5,9",
+      "order": [
+        9,
+        1,
+        5
+      ]
+    },
+    {
+      "id": "M11",
+      "step": 4,
+      "origin": 10,
+      "support": "2,6,10",
+      "order": [
+        10,
+        2,
+        6
+      ]
+    },
+    {
+      "id": "M12",
+      "step": 4,
+      "origin": 11,
+      "support": "3,7,11",
+      "order": [
+        11,
+        3,
+        7
+      ]
+    },
+    {
+      "id": "M13",
+      "step": 3,
+      "origin": 0,
+      "support": "0,3,6,9",
+      "order": [
+        0,
+        3,
+        6,
+        9
+      ]
+    },
+    {
+      "id": "M14",
+      "step": 3,
+      "origin": 1,
+      "support": "1,4,7,10",
+      "order": [
+        1,
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "id": "M15",
+      "step": 3,
+      "origin": 2,
+      "support": "2,5,8,11",
+      "order": [
+        2,
+        5,
+        8,
+        11
+      ]
+    },
+    {
+      "id": "M16",
+      "step": 3,
+      "origin": 3,
+      "support": "0,3,6,9",
+      "order": [
+        3,
+        6,
+        9,
+        0
+      ]
+    },
+    {
+      "id": "M17",
+      "step": 3,
+      "origin": 4,
+      "support": "1,4,7,10",
+      "order": [
+        4,
+        7,
+        10,
+        1
+      ]
+    },
+    {
+      "id": "M18",
+      "step": 3,
+      "origin": 5,
+      "support": "2,5,8,11",
+      "order": [
+        5,
+        8,
+        11,
+        2
+      ]
+    },
+    {
+      "id": "M19",
+      "step": 3,
+      "origin": 6,
+      "support": "0,3,6,9",
+      "order": [
+        6,
+        9,
+        0,
+        3
+      ]
+    },
+    {
+      "id": "M20",
+      "step": 3,
+      "origin": 7,
+      "support": "1,4,7,10",
+      "order": [
+        7,
+        10,
+        1,
+        4
+      ]
+    },
+    {
+      "id": "M21",
+      "step": 3,
+      "origin": 8,
+      "support": "2,5,8,11",
+      "order": [
+        8,
+        11,
+        2,
+        5
+      ]
+    },
+    {
+      "id": "M22",
+      "step": 3,
+      "origin": 9,
+      "support": "0,3,6,9",
+      "order": [
+        9,
+        0,
+        3,
+        6
+      ]
+    },
+    {
+      "id": "M23",
+      "step": 3,
+      "origin": 10,
+      "support": "1,4,7,10",
+      "order": [
+        10,
+        1,
+        4,
+        7
+      ]
+    },
+    {
+      "id": "M24",
+      "step": 3,
+      "origin": 11,
+      "support": "2,5,8,11",
+      "order": [
+        11,
+        2,
+        5,
+        8
+      ]
+    }
+  ],
+  "supports": [
+    {
+      "signature": "0,4,8",
+      "members": [
+        "M01",
+        "M05",
+        "M09"
+      ]
+    },
+    {
+      "signature": "1,5,9",
+      "members": [
+        "M02",
+        "M06",
+        "M10"
+      ]
+    },
+    {
+      "signature": "2,6,10",
+      "members": [
+        "M03",
+        "M07",
+        "M11"
+      ]
+    },
+    {
+      "signature": "3,7,11",
+      "members": [
+        "M04",
+        "M08",
+        "M12"
+      ]
+    },
+    {
+      "signature": "0,3,6,9",
+      "members": [
+        "M13",
+        "M16",
+        "M19",
+        "M22"
+      ]
+    },
+    {
+      "signature": "1,4,7,10",
+      "members": [
+        "M14",
+        "M17",
+        "M20",
+        "M23"
+      ]
+    },
+    {
+      "signature": "2,5,8,11",
+      "members": [
+        "M15",
+        "M18",
+        "M21",
+        "M24"
+      ]
+    }
+  ],
+  "affineRestriction": {
+    "baseActions": 48,
+    "lifts": [
+      {
+        "u": 1,
+        "v": 0,
+        "a": 1,
+        "b": 0
+      },
+      {
+        "u": 13,
+        "v": 0,
+        "a": 1,
+        "b": 0
+      },
+      {
+        "u": 1,
+        "v": 2,
+        "a": 1,
+        "b": 1
+      },
+      {
+        "u": 13,
+        "v": 2,
+        "a": 1,
+        "b": 1
+      },
+      {
+        "u": 1,
+        "v": 4,
+        "a": 1,
+        "b": 2
+      },
+      {
+        "u": 13,
+        "v": 4,
+        "a": 1,
+        "b": 2
+      },
+      {
+        "u": 1,
+        "v": 6,
+        "a": 1,
+        "b": 3
+      },
+      {
+        "u": 13,
+        "v": 6,
+        "a": 1,
+        "b": 3
+      },
+      {
+        "u": 1,
+        "v": 8,
+        "a": 1,
+        "b": 4
+      },
+      {
+        "u": 13,
+        "v": 8,
+        "a": 1,
+        "b": 4
+      },
+      {
+        "u": 1,
+        "v": 10,
+        "a": 1,
+        "b": 5
+      },
+      {
+        "u": 13,
+        "v": 10,
+        "a": 1,
+        "b": 5
+      },
+      {
+        "u": 1,
+        "v": 12,
+        "a": 1,
+        "b": 6
+      },
+      {
+        "u": 13,
+        "v": 12,
+        "a": 1,
+        "b": 6
+      },
+      {
+        "u": 1,
+        "v": 14,
+        "a": 1,
+        "b": 7
+      },
+      {
+        "u": 13,
+        "v": 14,
+        "a": 1,
+        "b": 7
+      },
+      {
+        "u": 1,
+        "v": 16,
+        "a": 1,
+        "b": 8
+      },
+      {
+        "u": 13,
+        "v": 16,
+        "a": 1,
+        "b": 8
+      },
+      {
+        "u": 1,
+        "v": 18,
+        "a": 1,
+        "b": 9
+      },
+      {
+        "u": 13,
+        "v": 18,
+        "a": 1,
+        "b": 9
+      },
+      {
+        "u": 1,
+        "v": 20,
+        "a": 1,
+        "b": 10
+      },
+      {
+        "u": 13,
+        "v": 20,
+        "a": 1,
+        "b": 10
+      },
+      {
+        "u": 1,
+        "v": 22,
+        "a": 1,
+        "b": 11
+      },
+      {
+        "u": 13,
+        "v": 22,
+        "a": 1,
+        "b": 11
+      },
+      {
+        "u": 5,
+        "v": 0,
+        "a": 5,
+        "b": 0
+      },
+      {
+        "u": 17,
+        "v": 0,
+        "a": 5,
+        "b": 0
+      },
+      {
+        "u": 5,
+        "v": 2,
+        "a": 5,
+        "b": 1
+      },
+      {
+        "u": 17,
+        "v": 2,
+        "a": 5,
+        "b": 1
+      },
+      {
+        "u": 5,
+        "v": 4,
+        "a": 5,
+        "b": 2
+      },
+      {
+        "u": 17,
+        "v": 4,
+        "a": 5,
+        "b": 2
+      },
+      {
+        "u": 5,
+        "v": 6,
+        "a": 5,
+        "b": 3
+      },
+      {
+        "u": 17,
+        "v": 6,
+        "a": 5,
+        "b": 3
+      },
+      {
+        "u": 5,
+        "v": 8,
+        "a": 5,
+        "b": 4
+      },
+      {
+        "u": 17,
+        "v": 8,
+        "a": 5,
+        "b": 4
+      },
+      {
+        "u": 5,
+        "v": 10,
+        "a": 5,
+        "b": 5
+      },
+      {
+        "u": 17,
+        "v": 10,
+        "a": 5,
+        "b": 5
+      },
+      {
+        "u": 5,
+        "v": 12,
+        "a": 5,
+        "b": 6
+      },
+      {
+        "u": 17,
+        "v": 12,
+        "a": 5,
+        "b": 6
+      },
+      {
+        "u": 5,
+        "v": 14,
+        "a": 5,
+        "b": 7
+      },
+      {
+        "u": 17,
+        "v": 14,
+        "a": 5,
+        "b": 7
+      },
+      {
+        "u": 5,
+        "v": 16,
+        "a": 5,
+        "b": 8
+      },
+      {
+        "u": 17,
+        "v": 16,
+        "a": 5,
+        "b": 8
+      },
+      {
+        "u": 5,
+        "v": 18,
+        "a": 5,
+        "b": 9
+      },
+      {
+        "u": 17,
+        "v": 18,
+        "a": 5,
+        "b": 9
+      },
+      {
+        "u": 5,
+        "v": 20,
+        "a": 5,
+        "b": 10
+      },
+      {
+        "u": 17,
+        "v": 20,
+        "a": 5,
+        "b": 10
+      },
+      {
+        "u": 5,
+        "v": 22,
+        "a": 5,
+        "b": 11
+      },
+      {
+        "u": 17,
+        "v": 22,
+        "a": 5,
+        "b": 11
+      },
+      {
+        "u": 7,
+        "v": 0,
+        "a": 7,
+        "b": 0
+      },
+      {
+        "u": 19,
+        "v": 0,
+        "a": 7,
+        "b": 0
+      },
+      {
+        "u": 7,
+        "v": 2,
+        "a": 7,
+        "b": 1
+      },
+      {
+        "u": 19,
+        "v": 2,
+        "a": 7,
+        "b": 1
+      },
+      {
+        "u": 7,
+        "v": 4,
+        "a": 7,
+        "b": 2
+      },
+      {
+        "u": 19,
+        "v": 4,
+        "a": 7,
+        "b": 2
+      },
+      {
+        "u": 7,
+        "v": 6,
+        "a": 7,
+        "b": 3
+      },
+      {
+        "u": 19,
+        "v": 6,
+        "a": 7,
+        "b": 3
+      },
+      {
+        "u": 7,
+        "v": 8,
+        "a": 7,
+        "b": 4
+      },
+      {
+        "u": 19,
+        "v": 8,
+        "a": 7,
+        "b": 4
+      },
+      {
+        "u": 7,
+        "v": 10,
+        "a": 7,
+        "b": 5
+      },
+      {
+        "u": 19,
+        "v": 10,
+        "a": 7,
+        "b": 5
+      },
+      {
+        "u": 7,
+        "v": 12,
+        "a": 7,
+        "b": 6
+      },
+      {
+        "u": 19,
+        "v": 12,
+        "a": 7,
+        "b": 6
+      },
+      {
+        "u": 7,
+        "v": 14,
+        "a": 7,
+        "b": 7
+      },
+      {
+        "u": 19,
+        "v": 14,
+        "a": 7,
+        "b": 7
+      },
+      {
+        "u": 7,
+        "v": 16,
+        "a": 7,
+        "b": 8
+      },
+      {
+        "u": 19,
+        "v": 16,
+        "a": 7,
+        "b": 8
+      },
+      {
+        "u": 7,
+        "v": 18,
+        "a": 7,
+        "b": 9
+      },
+      {
+        "u": 19,
+        "v": 18,
+        "a": 7,
+        "b": 9
+      },
+      {
+        "u": 7,
+        "v": 20,
+        "a": 7,
+        "b": 10
+      },
+      {
+        "u": 19,
+        "v": 20,
+        "a": 7,
+        "b": 10
+      },
+      {
+        "u": 7,
+        "v": 22,
+        "a": 7,
+        "b": 11
+      },
+      {
+        "u": 19,
+        "v": 22,
+        "a": 7,
+        "b": 11
+      },
+      {
+        "u": 11,
+        "v": 0,
+        "a": 11,
+        "b": 0
+      },
+      {
+        "u": 23,
+        "v": 0,
+        "a": 11,
+        "b": 0
+      },
+      {
+        "u": 11,
+        "v": 2,
+        "a": 11,
+        "b": 1
+      },
+      {
+        "u": 23,
+        "v": 2,
+        "a": 11,
+        "b": 1
+      },
+      {
+        "u": 11,
+        "v": 4,
+        "a": 11,
+        "b": 2
+      },
+      {
+        "u": 23,
+        "v": 4,
+        "a": 11,
+        "b": 2
+      },
+      {
+        "u": 11,
+        "v": 6,
+        "a": 11,
+        "b": 3
+      },
+      {
+        "u": 23,
+        "v": 6,
+        "a": 11,
+        "b": 3
+      },
+      {
+        "u": 11,
+        "v": 8,
+        "a": 11,
+        "b": 4
+      },
+      {
+        "u": 23,
+        "v": 8,
+        "a": 11,
+        "b": 4
+      },
+      {
+        "u": 11,
+        "v": 10,
+        "a": 11,
+        "b": 5
+      },
+      {
+        "u": 23,
+        "v": 10,
+        "a": 11,
+        "b": 5
+      },
+      {
+        "u": 11,
+        "v": 12,
+        "a": 11,
+        "b": 6
+      },
+      {
+        "u": 23,
+        "v": 12,
+        "a": 11,
+        "b": 6
+      },
+      {
+        "u": 11,
+        "v": 14,
+        "a": 11,
+        "b": 7
+      },
+      {
+        "u": 23,
+        "v": 14,
+        "a": 11,
+        "b": 7
+      },
+      {
+        "u": 11,
+        "v": 16,
+        "a": 11,
+        "b": 8
+      },
+      {
+        "u": 23,
+        "v": 16,
+        "a": 11,
+        "b": 8
+      },
+      {
+        "u": 11,
+        "v": 18,
+        "a": 11,
+        "b": 9
+      },
+      {
+        "u": 23,
+        "v": 18,
+        "a": 11,
+        "b": 9
+      },
+      {
+        "u": 11,
+        "v": 20,
+        "a": 11,
+        "b": 10
+      },
+      {
+        "u": 23,
+        "v": 20,
+        "a": 11,
+        "b": 10
+      },
+      {
+        "u": 11,
+        "v": 22,
+        "a": 11,
+        "b": 11
+      },
+      {
+        "u": 23,
+        "v": 22,
+        "a": 11,
+        "b": 11
+      }
+    ],
+    "kernel": [
+      {
+        "u": 1,
+        "v": 0,
+        "a": 1,
+        "b": 0
+      },
+      {
+        "u": 13,
+        "v": 0,
+        "a": 1,
+        "b": 0
+      }
+    ],
+    "oddTickWitnesses": [
+      {
+        "u": 1,
+        "imageOdd": 1,
+        "distance": 1
+      },
+      {
+        "u": 5,
+        "imageOdd": 5,
+        "distance": 5
+      },
+      {
+        "u": 7,
+        "imageOdd": 7,
+        "distance": 7
+      },
+      {
+        "u": 11,
+        "imageOdd": 11,
+        "distance": 11
+      },
+      {
+        "u": 13,
+        "imageOdd": 13,
+        "distance": 11
+      },
+      {
+        "u": 17,
+        "imageOdd": 17,
+        "distance": 7
+      },
+      {
+        "u": 19,
+        "imageOdd": 19,
+        "distance": 5
+      },
+      {
+        "u": 23,
+        "imageOdd": 23,
+        "distance": 1
+      }
+    ]
+  },
+  "provenance": [
+    {
+      "id": "H01",
+      "geometricBody": {
+        "namespace": "OCT2025-GEOMETRIC/1",
+        "family": "position",
+        "k": 0,
+        "operator": "position",
+        "output": {
+          "sector": 0,
+          "element": 0,
+          "modality": 0,
+          "antipode": 6,
+          "counterpart": 7
+        },
+        "historicalBlueprintEquivalence": "NOT_ASSERTED"
+      },
+      "inheritedStatus": "NATIVE_VERIFIED",
+      "historicalIdentity": {
+        "status": "SOURCE-UNSPECIFIED",
+        "reason": "No distinct lesson-indexed H or M executable body authenticated in reviewed sources; shared fragment binding is not proof of identity or distinctness.",
+        "blueprintLabel": {
+          "id": "H01",
+          "group": "harmonic",
+          "sign": "Aries",
+          "name": "Individual Action Reform",
+          "direction": "ccw",
+          "base": "",
+          "sourceTier": "user-blueprint SOURCE label, not verified against original course",
+          "status": "DECLARED_SIGNATURE_ONLY"
+        },
+        "blueprintRelation": "SAME_LABEL_ONLY_NO_AUTHENTICATED_EQUIVALENCE"
+      }
+    },
+    {
+      "id": "H02",
+      "geometricBody": {
+        "namespace": "OCT2025-GEOMETRIC/1",
+        "family": "position",
+        "k": 1,
+        "operator": "position",
+        "output": {
+          "sector": 1,
+          "element": 1,
+          "modality": 1,
+          "antipode": 7,
+          "counterpart": 6
+        },
+        "historicalBlueprintEquivalence": "NOT_ASSERTED"
+      },
+      "inheritedStatus": "NON_OPERATIONAL_PROSE",
+      "historicalIdentity": {
+        "status": "SOURCE-UNSPECIFIED",
+        "reason": "No distinct lesson-indexed H or M executable body authenticated in reviewed sources; shared fragment binding is not proof of identity or distinctness.",
+        "blueprintLabel": {
+          "id": "H02",
+          "group": "harmonic",
+          "sign": "Taurus",
+          "name": "Material Survival",
+          "direction": "ccw",
+          "base": "",
+          "sourceTier": "user-blueprint SOURCE label, not verified against original course",
+          "status": "DECLARED_SIGNATURE_ONLY"
+        },
+        "blueprintRelation": "SAME_LABEL_ONLY_NO_AUTHENTICATED_EQUIVALENCE"
+      }
+    },
+    {
+      "id": "H03",
+      "geometricBody": {
+        "namespace": "OCT2025-GEOMETRIC/1",
+        "family": "position",
+        "k": 2,
+        "operator": "position",
+        "output": {
+          "sector": 2,
+          "element": 2,
+          "modality": 2,
+          "antipode": 8,
+          "counterpart": 5
+        },
+        "historicalBlueprintEquivalence": "NOT_ASSERTED"
+      },
+      "inheritedStatus": "NATIVE_VERIFIED",
+      "historicalIdentity": {
+        "status": "SOURCE-UNSPECIFIED",
+        "reason": "No distinct lesson-indexed H or M executable body authenticated in reviewed sources; shared fragment binding is not proof of identity or distinctness.",
+        "blueprintLabel": {
+          "id": "H03",
+          "group": "harmonic",
+          "sign": "Gemini",
+          "name": "Social Communication Reform",
+          "direction": "ccw",
+          "base": "",
+          "sourceTier": "user-blueprint SOURCE label, not verified against original course",
+          "status": "DECLARED_SIGNATURE_ONLY"
+        },
+        "blueprintRelation": "SAME_LABEL_ONLY_NO_AUTHENTICATED_EQUIVALENCE"
+      }
+    },
+    {
+      "id": "H04",
+      "geometricBody": {
+        "namespace": "OCT2025-GEOMETRIC/1",
+        "family": "position",
+        "k": 3,
+        "operator": "position",
+        "output": {
+          "sector": 3,
+          "element": 3,
+          "modality": 0,
+          "antipode": 9,
+          "counterpart": 4
+        },
+        "historicalBlueprintEquivalence": "NOT_ASSERTED"
+      },
+      "inheritedStatus": "AXIOM_COMPOSITION",
+      "historicalIdentity": {
+        "status": "SOURCE-UNSPECIFIED",
+        "reason": "No distinct lesson-indexed H or M executable body authenticated in reviewed sources; shared fragment binding is not proof of identity or distinctness.",
+        "blueprintLabel": {
+          "id": "H04",
+          "group": "harmonic",
+          "sign": "Cancer",
+          "name": "Family Survival",
+          "direction": "ccw",
+          "base": "",
+          "sourceTier": "user-blueprint SOURCE label, not verified against original course",
+          "status": "DECLARED_SIGNATURE_ONLY"
+        },
+        "blueprintRelation": "SAME_LABEL_ONLY_NO_AUTHENTICATED_EQUIVALENCE"
+      }
+    },
+    {
+      "id": "H05",
+      "geometricBody": {
+        "namespace": "OCT2025-GEOMETRIC/1",
+        "family": "position",
+        "k": 4,
+        "operator": "position",
+        "output": {
+          "sector": 4,
+          "element": 0,
+          "modality": 1,
+          "antipode": 10,
+          "counterpart": 3
+        },
+        "historicalBlueprintEquivalence": "NOT_ASSERTED"
+      },
+      "inheritedStatus": "NON_OPERATIONAL_PROSE",
+      "historicalIdentity": {
+        "status": "SOURCE-UNSPECIFIED",
+        "reason": "No distinct lesson-indexed H or M executable body authenticated in reviewed sources; shared fragment binding is not proof of identity or distinctness.",
+        "blueprintLabel": {
+          "id": "H05",
+          "group": "harmonic",
+          "sign": "Leo",
+          "name": "Personal Power Reform",
+          "direction": "ccw",
+          "base": "",
+          "sourceTier": "user-blueprint SOURCE label, not verified against original course",
+          "status": "DECLARED_SIGNATURE_ONLY"
+        },
+        "blueprintRelation": "SAME_LABEL_ONLY_NO_AUTHENTICATED_EQUIVALENCE"
+      }
+    },
+    {
+      "id": "H06",
+      "geometricBody": {
+        "namespace": "OCT2025-GEOMETRIC/1",
+        "family": "position",
+        "k": 5,
+        "operator": "position",
+        "output": {
+          "sector": 5,
+          "element": 1,
+          "modality": 2,
+          "antipode": 11,
+          "counterpart": 2
+        },
+        "historicalBlueprintEquivalence": "NOT_ASSERTED"
+      },
+      "inheritedStatus": "NATIVE_VERIFIED",
+      "historicalIdentity": {
+        "status": "SOURCE-UNSPECIFIED",
+        "reason": "No distinct lesson-indexed H or M executable body authenticated in reviewed sources; shared fragment binding is not proof of identity or distinctness.",
+        "blueprintLabel": {
+          "id": "H06",
+          "group": "harmonic",
+          "sign": "Virgo",
+          "name": "Practical Work",
+          "direction": "ccw",
+          "base": "",
+          "sourceTier": "user-blueprint SOURCE label, not verified against original course",
+          "status": "DECLARED_SIGNATURE_ONLY"
+        },
+        "blueprintRelation": "SAME_LABEL_ONLY_NO_AUTHENTICATED_EQUIVALENCE"
+      }
+    },
+    {
+      "id": "H07",
+      "geometricBody": {
+        "namespace": "OCT2025-GEOMETRIC/1",
+        "family": "position",
+        "k": 6,
+        "operator": "position",
+        "output": {
+          "sector": 6,
+          "element": 2,
+          "modality": 0,
+          "antipode": 0,
+          "counterpart": 1
+        },
+        "historicalBlueprintEquivalence": "NOT_ASSERTED"
+      },
+      "inheritedStatus": "NATIVE_VERIFIED",
+      "historicalIdentity": {
+        "status": "SOURCE-UNSPECIFIED",
+        "reason": "No distinct lesson-indexed H or M executable body authenticated in reviewed sources; shared fragment binding is not proof of identity or distinctness.",
+        "blueprintLabel": {
+          "id": "H07",
+          "group": "harmonic",
+          "sign": "Libra",
+          "name": "Social Partnership",
+          "direction": "ccw",
+          "base": "",
+          "sourceTier": "user-blueprint SOURCE label, not verified against original course",
+          "status": "DECLARED_SIGNATURE_ONLY"
+        },
+        "blueprintRelation": "SAME_LABEL_ONLY_NO_AUTHENTICATED_EQUIVALENCE"
+      }
+    },
+    {
+      "id": "H08",
+      "geometricBody": {
+        "namespace": "OCT2025-GEOMETRIC/1",
+        "family": "position",
+        "k": 7,
+        "operator": "position",
+        "output": {
+          "sector": 7,
+          "element": 3,
+          "modality": 1,
+          "antipode": 1,
+          "counterpart": 0
+        },
+        "historicalBlueprintEquivalence": "NOT_ASSERTED"
+      },
+      "inheritedStatus": "NATIVE_VERIFIED",
+      "historicalIdentity": {
+        "status": "SOURCE-UNSPECIFIED",
+        "reason": "No distinct lesson-indexed H or M executable body authenticated in reviewed sources; shared fragment binding is not proof of identity or distinctness.",
+        "blueprintLabel": {
+          "id": "H08",
+          "group": "harmonic",
+          "sign": "Scorpio",
+          "name": "Hidden Power",
+          "direction": "ccw",
+          "base": "",
+          "sourceTier": "user-blueprint SOURCE label, not verified against original course",
+          "status": "DECLARED_SIGNATURE_ONLY"
+        },
+        "blueprintRelation": "SAME_LABEL_ONLY_NO_AUTHENTICATED_EQUIVALENCE"
+      }
+    },
+    {
+      "id": "H09",
+      "geometricBody": {
+        "namespace": "OCT2025-GEOMETRIC/1",
+        "family": "position",
+        "k": 8,
+        "operator": "position",
+        "output": {
+          "sector": 8,
+          "element": 0,
+          "modality": 2,
+          "antipode": 2,
+          "counterpart": 11
+        },
+        "historicalBlueprintEquivalence": "NOT_ASSERTED"
+      },
+      "inheritedStatus": "NATIVE_VERIFIED",
+      "historicalIdentity": {
+        "status": "SOURCE-UNSPECIFIED",
+        "reason": "No distinct lesson-indexed H or M executable body authenticated in reviewed sources; shared fragment binding is not proof of identity or distinctness.",
+        "blueprintLabel": {
+          "id": "H09",
+          "group": "harmonic",
+          "sign": "Sagittarius",
+          "name": "Philosophy Reform",
+          "direction": "ccw",
+          "base": "",
+          "sourceTier": "user-blueprint SOURCE label, not verified against original course",
+          "status": "DECLARED_SIGNATURE_ONLY"
+        },
+        "blueprintRelation": "SAME_LABEL_ONLY_NO_AUTHENTICATED_EQUIVALENCE"
+      }
+    },
+    {
+      "id": "H10",
+      "geometricBody": {
+        "namespace": "OCT2025-GEOMETRIC/1",
+        "family": "position",
+        "k": 9,
+        "operator": "position",
+        "output": {
+          "sector": 9,
+          "element": 1,
+          "modality": 0,
+          "antipode": 3,
+          "counterpart": 10
+        },
+        "historicalBlueprintEquivalence": "NOT_ASSERTED"
+      },
+      "inheritedStatus": "NATIVE_VERIFIED",
+      "historicalIdentity": {
+        "status": "SOURCE-UNSPECIFIED",
+        "reason": "No distinct lesson-indexed H or M executable body authenticated in reviewed sources; shared fragment binding is not proof of identity or distinctness.",
+        "blueprintLabel": {
+          "id": "H10",
+          "group": "harmonic",
+          "sign": "Capricorn",
+          "name": "Authority Survival",
+          "direction": "ccw",
+          "base": "",
+          "sourceTier": "user-blueprint SOURCE label, not verified against original course",
+          "status": "DECLARED_SIGNATURE_ONLY"
+        },
+        "blueprintRelation": "SAME_LABEL_ONLY_NO_AUTHENTICATED_EQUIVALENCE"
+      }
+    },
+    {
+      "id": "H11",
+      "geometricBody": {
+        "namespace": "OCT2025-GEOMETRIC/1",
+        "family": "position",
+        "k": 10,
+        "operator": "position",
+        "output": {
+          "sector": 10,
+          "element": 2,
+          "modality": 1,
+          "antipode": 4,
+          "counterpart": 9
+        },
+        "historicalBlueprintEquivalence": "NOT_ASSERTED"
+      },
+      "inheritedStatus": "NATIVE_VERIFIED",
+      "historicalIdentity": {
+        "status": "SOURCE-UNSPECIFIED",
+        "reason": "No distinct lesson-indexed H or M executable body authenticated in reviewed sources; shared fragment binding is not proof of identity or distinctness.",
+        "blueprintLabel": {
+          "id": "H11",
+          "group": "harmonic",
+          "sign": "Aquarius",
+          "name": "Group Ideals",
+          "direction": "ccw",
+          "base": "",
+          "sourceTier": "user-blueprint SOURCE label, not verified against original course",
+          "status": "DECLARED_SIGNATURE_ONLY"
+        },
+        "blueprintRelation": "SAME_LABEL_ONLY_NO_AUTHENTICATED_EQUIVALENCE"
+      }
+    },
+    {
+      "id": "H12",
+      "geometricBody": {
+        "namespace": "OCT2025-GEOMETRIC/1",
+        "family": "position",
+        "k": 11,
+        "operator": "position",
+        "output": {
+          "sector": 11,
+          "element": 3,
+          "modality": 2,
+          "antipode": 5,
+          "counterpart": 8
+        },
+        "historicalBlueprintEquivalence": "NOT_ASSERTED"
+      },
+      "inheritedStatus": "NON_OPERATIONAL_PROSE",
+      "historicalIdentity": {
+        "status": "SOURCE-UNSPECIFIED",
+        "reason": "No distinct lesson-indexed H or M executable body authenticated in reviewed sources; shared fragment binding is not proof of identity or distinctness.",
+        "blueprintLabel": {
+          "id": "H12",
+          "group": "harmonic",
+          "sign": "Pisces",
+          "name": "Collective Consciousness",
+          "direction": "ccw",
+          "base": "",
+          "sourceTier": "user-blueprint SOURCE label, not verified against original course",
+          "status": "DECLARED_SIGNATURE_ONLY"
+        },
+        "blueprintRelation": "SAME_LABEL_ONLY_NO_AUTHENTICATED_EQUIVALENCE"
+      }
+    },
+    {
+      "id": "H13",
+      "geometricBody": {
+        "namespace": "OCT2025-GEOMETRIC/1",
+        "family": "angular",
+        "k": 0,
+        "operator": "translation",
+        "output": {
+          "offset": 0,
+          "aspect": "conjunction"
+        },
+        "historicalBlueprintEquivalence": "NOT_ASSERTED"
+      },
+      "inheritedStatus": "NATIVE_VERIFIED",
+      "historicalIdentity": {
+        "status": "SOURCE-UNSPECIFIED",
+        "reason": "No distinct lesson-indexed H or M executable body authenticated in reviewed sources; shared fragment binding is not proof of identity or distinctness.",
+        "blueprintLabel": {
+          "id": "H13",
+          "group": "harmonic",
+          "sign": "Leo",
+          "name": "Authentic Self",
+          "direction": "cw",
+          "base": "",
+          "sourceTier": "user-blueprint SOURCE label, not verified against original course",
+          "status": "DECLARED_SIGNATURE_ONLY"
+        },
+        "blueprintRelation": "SAME_LABEL_ONLY_NO_AUTHENTICATED_EQUIVALENCE"
+      }
+    },
+    {
+      "id": "H14",
+      "geometricBody": {
+        "namespace": "OCT2025-GEOMETRIC/1",
+        "family": "angular",
+        "k": 1,
+        "operator": "translation",
+        "output": {
+          "offset": 1,
+          "aspect": "semisextile"
+        },
+        "historicalBlueprintEquivalence": "NOT_ASSERTED"
+      },
+      "inheritedStatus": "NATIVE_VERIFIED",
+      "historicalIdentity": {
+        "status": "SOURCE-UNSPECIFIED",
+        "reason": "No distinct lesson-indexed H or M executable body authenticated in reviewed sources; shared fragment binding is not proof of identity or distinctness.",
+        "blueprintLabel": {
+          "id": "H14",
+          "group": "harmonic",
+          "sign": "Cancer",
+          "name": "Inner Emotional Depth",
+          "direction": "cw",
+          "base": "",
+          "sourceTier": "user-blueprint SOURCE label, not verified against original course",
+          "status": "DECLARED_SIGNATURE_ONLY"
+        },
+        "blueprintRelation": "SAME_LABEL_ONLY_NO_AUTHENTICATED_EQUIVALENCE"
+      }
+    },
+    {
+      "id": "H15",
+      "geometricBody": {
+        "namespace": "OCT2025-GEOMETRIC/1",
+        "family": "angular",
+        "k": 2,
+        "operator": "translation",
+        "output": {
+          "offset": 2,
+          "aspect": "sextile"
+        },
+        "historicalBlueprintEquivalence": "NOT_ASSERTED"
+      },
+      "inheritedStatus": "NON_OPERATIONAL_PROSE",
+      "historicalIdentity": {
+        "status": "SOURCE-UNSPECIFIED",
+        "reason": "No distinct lesson-indexed H or M executable body authenticated in reviewed sources; shared fragment binding is not proof of identity or distinctness.",
+        "blueprintLabel": {
+          "id": "H15",
+          "group": "harmonic",
+          "sign": "Gemini",
+          "name": "Mental Exchange",
+          "direction": "cw",
+          "base": "",
+          "sourceTier": "user-blueprint SOURCE label, not verified against original course",
+          "status": "DECLARED_SIGNATURE_ONLY"
+        },
+        "blueprintRelation": "SAME_LABEL_ONLY_NO_AUTHENTICATED_EQUIVALENCE"
+      }
+    },
+    {
+      "id": "H16",
+      "geometricBody": {
+        "namespace": "OCT2025-GEOMETRIC/1",
+        "family": "angular",
+        "k": 3,
+        "operator": "translation",
+        "output": {
+          "offset": 3,
+          "aspect": "square"
+        },
+        "historicalBlueprintEquivalence": "NOT_ASSERTED"
+      },
+      "inheritedStatus": "NON_OPERATIONAL_PROSE",
+      "historicalIdentity": {
+        "status": "SOURCE-UNSPECIFIED",
+        "reason": "No distinct lesson-indexed H or M executable body authenticated in reviewed sources; shared fragment binding is not proof of identity or distinctness.",
+        "blueprintLabel": {
+          "id": "H16",
+          "group": "harmonic",
+          "sign": "Taurus",
+          "name": "Material Values",
+          "direction": "cw",
+          "base": "",
+          "sourceTier": "user-blueprint SOURCE label, not verified against original course",
+          "status": "DECLARED_SIGNATURE_ONLY"
+        },
+        "blueprintRelation": "SAME_LABEL_ONLY_NO_AUTHENTICATED_EQUIVALENCE"
+      }
+    },
+    {
+      "id": "H17",
+      "geometricBody": {
+        "namespace": "OCT2025-GEOMETRIC/1",
+        "family": "angular",
+        "k": 4,
+        "operator": "translation",
+        "output": {
+          "offset": 4,
+          "aspect": "trine"
+        },
+        "historicalBlueprintEquivalence": "NOT_ASSERTED"
+      },
+      "inheritedStatus": "NON_OPERATIONAL_PROSE",
+      "historicalIdentity": {
+        "status": "SOURCE-UNSPECIFIED",
+        "reason": "No distinct lesson-indexed H or M executable body authenticated in reviewed sources; shared fragment binding is not proof of identity or distinctness.",
+        "blueprintLabel": {
+          "id": "H17",
+          "group": "harmonic",
+          "sign": "Aries",
+          "name": "Personal Will",
+          "direction": "cw",
+          "base": "",
+          "sourceTier": "user-blueprint SOURCE label, not verified against original course",
+          "status": "DECLARED_SIGNATURE_ONLY"
+        },
+        "blueprintRelation": "SAME_LABEL_ONLY_NO_AUTHENTICATED_EQUIVALENCE"
+      }
+    },
+    {
+      "id": "H18",
+      "geometricBody": {
+        "namespace": "OCT2025-GEOMETRIC/1",
+        "family": "angular",
+        "k": 5,
+        "operator": "translation",
+        "output": {
+          "offset": 5,
+          "aspect": "quincunx"
+        },
+        "historicalBlueprintEquivalence": "NOT_ASSERTED"
+      },
+      "inheritedStatus": "NATIVE_VERIFIED",
+      "historicalIdentity": {
+        "status": "SOURCE-UNSPECIFIED",
+        "reason": "No distinct lesson-indexed H or M executable body authenticated in reviewed sources; shared fragment binding is not proof of identity or distinctness.",
+        "blueprintLabel": {
+          "id": "H18",
+          "group": "harmonic",
+          "sign": "Pisces",
+          "name": "Spiritual Service",
+          "direction": "cw",
+          "base": "",
+          "sourceTier": "user-blueprint SOURCE label, not verified against original course",
+          "status": "DECLARED_SIGNATURE_ONLY"
+        },
+        "blueprintRelation": "SAME_LABEL_ONLY_NO_AUTHENTICATED_EQUIVALENCE"
+      }
+    },
+    {
+      "id": "H19",
+      "geometricBody": {
+        "namespace": "OCT2025-GEOMETRIC/1",
+        "family": "angular",
+        "k": 6,
+        "operator": "translation",
+        "output": {
+          "offset": 6,
+          "aspect": "opposition"
+        },
+        "historicalBlueprintEquivalence": "NOT_ASSERTED"
+      },
+      "inheritedStatus": "NATIVE_VERIFIED",
+      "historicalIdentity": {
+        "status": "SOURCE-UNSPECIFIED",
+        "reason": "No distinct lesson-indexed H or M executable body authenticated in reviewed sources; shared fragment binding is not proof of identity or distinctness.",
+        "blueprintLabel": {
+          "id": "H19",
+          "group": "harmonic",
+          "sign": "Aquarius",
+          "name": "Relational Ideals",
+          "direction": "cw",
+          "base": "",
+          "sourceTier": "user-blueprint SOURCE label, not verified against original course",
+          "status": "DECLARED_SIGNATURE_ONLY"
+        },
+        "blueprintRelation": "SAME_LABEL_ONLY_NO_AUTHENTICATED_EQUIVALENCE"
+      }
+    },
+    {
+      "id": "H20",
+      "geometricBody": {
+        "namespace": "OCT2025-GEOMETRIC/1",
+        "family": "angular",
+        "k": 7,
+        "operator": "translation",
+        "output": {
+          "offset": 7,
+          "aspect": "quincunx"
+        },
+        "historicalBlueprintEquivalence": "NOT_ASSERTED"
+      },
+      "inheritedStatus": "NATIVE_VERIFIED",
+      "historicalIdentity": {
+        "status": "SOURCE-UNSPECIFIED",
+        "reason": "No distinct lesson-indexed H or M executable body authenticated in reviewed sources; shared fragment binding is not proof of identity or distinctness.",
+        "blueprintLabel": {
+          "id": "H20",
+          "group": "harmonic",
+          "sign": "Capricorn",
+          "name": "Internal Discipline",
+          "direction": "cw",
+          "base": "",
+          "sourceTier": "user-blueprint SOURCE label, not verified against original course",
+          "status": "DECLARED_SIGNATURE_ONLY"
+        },
+        "blueprintRelation": "SAME_LABEL_ONLY_NO_AUTHENTICATED_EQUIVALENCE"
+      }
+    },
+    {
+      "id": "H21",
+      "geometricBody": {
+        "namespace": "OCT2025-GEOMETRIC/1",
+        "family": "angular",
+        "k": 8,
+        "operator": "translation",
+        "output": {
+          "offset": 8,
+          "aspect": "trine"
+        },
+        "historicalBlueprintEquivalence": "NOT_ASSERTED"
+      },
+      "inheritedStatus": "NATIVE_VERIFIED",
+      "historicalIdentity": {
+        "status": "SOURCE-UNSPECIFIED",
+        "reason": "No distinct lesson-indexed H or M executable body authenticated in reviewed sources; shared fragment binding is not proof of identity or distinctness.",
+        "blueprintLabel": {
+          "id": "H21",
+          "group": "harmonic",
+          "sign": "Sagittarius",
+          "name": "Spiritual Wisdom",
+          "direction": "cw",
+          "base": "",
+          "sourceTier": "user-blueprint SOURCE label, not verified against original course",
+          "status": "DECLARED_SIGNATURE_ONLY"
+        },
+        "blueprintRelation": "SAME_LABEL_ONLY_NO_AUTHENTICATED_EQUIVALENCE"
+      }
+    },
+    {
+      "id": "H22",
+      "geometricBody": {
+        "namespace": "OCT2025-GEOMETRIC/1",
+        "family": "angular",
+        "k": 9,
+        "operator": "translation",
+        "output": {
+          "offset": 9,
+          "aspect": "square"
+        },
+        "historicalBlueprintEquivalence": "NOT_ASSERTED"
+      },
+      "inheritedStatus": "NATIVE_VERIFIED",
+      "historicalIdentity": {
+        "status": "SOURCE-UNSPECIFIED",
+        "reason": "No distinct lesson-indexed H or M executable body authenticated in reviewed sources; shared fragment binding is not proof of identity or distinctness.",
+        "blueprintLabel": {
+          "id": "H22",
+          "group": "harmonic",
+          "sign": "Scorpio",
+          "name": "Transformation Work",
+          "direction": "cw",
+          "base": "",
+          "sourceTier": "user-blueprint SOURCE label, not verified against original course",
+          "status": "DECLARED_SIGNATURE_ONLY"
+        },
+        "blueprintRelation": "SAME_LABEL_ONLY_NO_AUTHENTICATED_EQUIVALENCE"
+      }
+    },
+    {
+      "id": "H23",
+      "geometricBody": {
+        "namespace": "OCT2025-GEOMETRIC/1",
+        "family": "angular",
+        "k": 10,
+        "operator": "translation",
+        "output": {
+          "offset": 10,
+          "aspect": "sextile"
+        },
+        "historicalBlueprintEquivalence": "NOT_ASSERTED"
+      },
+      "inheritedStatus": "NON_OPERATIONAL_PROSE",
+      "historicalIdentity": {
+        "status": "SOURCE-UNSPECIFIED",
+        "reason": "No distinct lesson-indexed H or M executable body authenticated in reviewed sources; shared fragment binding is not proof of identity or distinctness.",
+        "blueprintLabel": {
+          "id": "H23",
+          "group": "harmonic",
+          "sign": "Libra",
+          "name": "Group Justice",
+          "direction": "cw",
+          "base": "",
+          "sourceTier": "user-blueprint SOURCE label, not verified against original course",
+          "status": "DECLARED_SIGNATURE_ONLY"
+        },
+        "blueprintRelation": "SAME_LABEL_ONLY_NO_AUTHENTICATED_EQUIVALENCE"
+      }
+    },
+    {
+      "id": "H24",
+      "geometricBody": {
+        "namespace": "OCT2025-GEOMETRIC/1",
+        "family": "angular",
+        "k": 11,
+        "operator": "translation",
+        "output": {
+          "offset": 11,
+          "aspect": "semisextile"
+        },
+        "historicalBlueprintEquivalence": "NOT_ASSERTED"
+      },
+      "inheritedStatus": "NATIVE_VERIFIED",
+      "historicalIdentity": {
+        "status": "SOURCE-UNSPECIFIED",
+        "reason": "No distinct lesson-indexed H or M executable body authenticated in reviewed sources; shared fragment binding is not proof of identity or distinctness.",
+        "blueprintLabel": {
+          "id": "H24",
+          "group": "harmonic",
+          "sign": "Virgo",
+          "name": "Mystical Service",
+          "direction": "cw",
+          "base": "",
+          "sourceTier": "user-blueprint SOURCE label, not verified against original course",
+          "status": "DECLARED_SIGNATURE_ONLY"
+        },
+        "blueprintRelation": "SAME_LABEL_ONLY_NO_AUTHENTICATED_EQUIVALENCE"
+      }
+    },
+    {
+      "id": "M01",
+      "geometricBody": {
+        "namespace": "OCT2025-GEOMETRIC/1",
+        "family": "triangle",
+        "k": 0,
+        "operator": "ordered-orbit-4",
+        "output": [
+          0,
+          4,
+          8
+        ],
+        "historicalBlueprintEquivalence": "NOT_ASSERTED"
+      },
+      "inheritedStatus": "NATIVE_VERIFIED",
+      "historicalIdentity": {
+        "status": "SOURCE-UNSPECIFIED",
+        "reason": "No distinct lesson-indexed H or M executable body authenticated in reviewed sources; shared fragment binding is not proof of identity or distinctness.",
+        "blueprintLabel": {
+          "id": "M01",
+          "group": "meta",
+          "sign": "",
+          "name": "Aries action-reflection",
+          "direction": "",
+          "base": "H01",
+          "sourceTier": "user-blueprint DERIVED",
+          "status": "DECLARED_SIGNATURE_ONLY"
+        },
+        "blueprintRelation": "SAME_LABEL_ONLY_NO_AUTHENTICATED_EQUIVALENCE"
+      }
+    },
+    {
+      "id": "M02",
+      "geometricBody": {
+        "namespace": "OCT2025-GEOMETRIC/1",
+        "family": "triangle",
+        "k": 1,
+        "operator": "ordered-orbit-4",
+        "output": [
+          1,
+          5,
+          9
+        ],
+        "historicalBlueprintEquivalence": "NOT_ASSERTED"
+      },
+      "inheritedStatus": "NON_OPERATIONAL_PROSE",
+      "historicalIdentity": {
+        "status": "SOURCE-UNSPECIFIED",
+        "reason": "No distinct lesson-indexed H or M executable body authenticated in reviewed sources; shared fragment binding is not proof of identity or distinctness.",
+        "blueprintLabel": {
+          "id": "M02",
+          "group": "meta",
+          "sign": "",
+          "name": "Taurus material mastery",
+          "direction": "",
+          "base": "H02",
+          "sourceTier": "user-blueprint DERIVED",
+          "status": "DECLARED_SIGNATURE_ONLY"
+        },
+        "blueprintRelation": "SAME_LABEL_ONLY_NO_AUTHENTICATED_EQUIVALENCE"
+      }
+    },
+    {
+      "id": "M03",
+      "geometricBody": {
+        "namespace": "OCT2025-GEOMETRIC/1",
+        "family": "triangle",
+        "k": 2,
+        "operator": "ordered-orbit-4",
+        "output": [
+          2,
+          6,
+          10
+        ],
+        "historicalBlueprintEquivalence": "NOT_ASSERTED"
+      },
+      "inheritedStatus": "NATIVE_VERIFIED",
+      "historicalIdentity": {
+        "status": "SOURCE-UNSPECIFIED",
+        "reason": "No distinct lesson-indexed H or M executable body authenticated in reviewed sources; shared fragment binding is not proof of identity or distinctness.",
+        "blueprintLabel": {
+          "id": "M03",
+          "group": "meta",
+          "sign": "",
+          "name": "Gemini communication-mastery",
+          "direction": "",
+          "base": "H03",
+          "sourceTier": "user-blueprint DERIVED",
+          "status": "DECLARED_SIGNATURE_ONLY"
+        },
+        "blueprintRelation": "SAME_LABEL_ONLY_NO_AUTHENTICATED_EQUIVALENCE"
+      }
+    },
+    {
+      "id": "M04",
+      "geometricBody": {
+        "namespace": "OCT2025-GEOMETRIC/1",
+        "family": "triangle",
+        "k": 3,
+        "operator": "ordered-orbit-4",
+        "output": [
+          3,
+          7,
+          11
+        ],
+        "historicalBlueprintEquivalence": "NOT_ASSERTED"
+      },
+      "inheritedStatus": "AXIOM_COMPOSITION",
+      "historicalIdentity": {
+        "status": "SOURCE-UNSPECIFIED",
+        "reason": "No distinct lesson-indexed H or M executable body authenticated in reviewed sources; shared fragment binding is not proof of identity or distinctness.",
+        "blueprintLabel": {
+          "id": "M04",
+          "group": "meta",
+          "sign": "",
+          "name": "Cancer family-wisdom",
+          "direction": "",
+          "base": "H04",
+          "sourceTier": "user-blueprint DERIVED",
+          "status": "DECLARED_SIGNATURE_ONLY"
+        },
+        "blueprintRelation": "SAME_LABEL_ONLY_NO_AUTHENTICATED_EQUIVALENCE"
+      }
+    },
+    {
+      "id": "M05",
+      "geometricBody": {
+        "namespace": "OCT2025-GEOMETRIC/1",
+        "family": "triangle",
+        "k": 4,
+        "operator": "ordered-orbit-4",
+        "output": [
+          4,
+          8,
+          0
+        ],
+        "historicalBlueprintEquivalence": "NOT_ASSERTED"
+      },
+      "inheritedStatus": "NON_OPERATIONAL_PROSE",
+      "historicalIdentity": {
+        "status": "SOURCE-UNSPECIFIED",
+        "reason": "No distinct lesson-indexed H or M executable body authenticated in reviewed sources; shared fragment binding is not proof of identity or distinctness.",
+        "blueprintLabel": {
+          "id": "M05",
+          "group": "meta",
+          "sign": "",
+          "name": "Leo power-consciousness",
+          "direction": "",
+          "base": "H05",
+          "sourceTier": "user-blueprint DERIVED",
+          "status": "DECLARED_SIGNATURE_ONLY"
+        },
+        "blueprintRelation": "SAME_LABEL_ONLY_NO_AUTHENTICATED_EQUIVALENCE"
+      }
+    },
+    {
+      "id": "M06",
+      "geometricBody": {
+        "namespace": "OCT2025-GEOMETRIC/1",
+        "family": "triangle",
+        "k": 5,
+        "operator": "ordered-orbit-4",
+        "output": [
+          5,
+          9,
+          1
+        ],
+        "historicalBlueprintEquivalence": "NOT_ASSERTED"
+      },
+      "inheritedStatus": "NATIVE_VERIFIED",
+      "historicalIdentity": {
+        "status": "SOURCE-UNSPECIFIED",
+        "reason": "No distinct lesson-indexed H or M executable body authenticated in reviewed sources; shared fragment binding is not proof of identity or distinctness.",
+        "blueprintLabel": {
+          "id": "M06",
+          "group": "meta",
+          "sign": "",
+          "name": "Virgo work-excellence",
+          "direction": "",
+          "base": "H06",
+          "sourceTier": "user-blueprint DERIVED",
+          "status": "DECLARED_SIGNATURE_ONLY"
+        },
+        "blueprintRelation": "SAME_LABEL_ONLY_NO_AUTHENTICATED_EQUIVALENCE"
+      }
+    },
+    {
+      "id": "M07",
+      "geometricBody": {
+        "namespace": "OCT2025-GEOMETRIC/1",
+        "family": "triangle",
+        "k": 6,
+        "operator": "ordered-orbit-4",
+        "output": [
+          6,
+          10,
+          2
+        ],
+        "historicalBlueprintEquivalence": "NOT_ASSERTED"
+      },
+      "inheritedStatus": "NATIVE_VERIFIED",
+      "historicalIdentity": {
+        "status": "SOURCE-UNSPECIFIED",
+        "reason": "No distinct lesson-indexed H or M executable body authenticated in reviewed sources; shared fragment binding is not proof of identity or distinctness.",
+        "blueprintLabel": {
+          "id": "M07",
+          "group": "meta",
+          "sign": "",
+          "name": "Libra partnership-wisdom",
+          "direction": "",
+          "base": "H07",
+          "sourceTier": "user-blueprint DERIVED",
+          "status": "DECLARED_SIGNATURE_ONLY"
+        },
+        "blueprintRelation": "SAME_LABEL_ONLY_NO_AUTHENTICATED_EQUIVALENCE"
+      }
+    },
+    {
+      "id": "M08",
+      "geometricBody": {
+        "namespace": "OCT2025-GEOMETRIC/1",
+        "family": "triangle",
+        "k": 7,
+        "operator": "ordered-orbit-4",
+        "output": [
+          7,
+          11,
+          3
+        ],
+        "historicalBlueprintEquivalence": "NOT_ASSERTED"
+      },
+      "inheritedStatus": "NATIVE_VERIFIED",
+      "historicalIdentity": {
+        "status": "SOURCE-UNSPECIFIED",
+        "reason": "No distinct lesson-indexed H or M executable body authenticated in reviewed sources; shared fragment binding is not proof of identity or distinctness.",
+        "blueprintLabel": {
+          "id": "M08",
+          "group": "meta",
+          "sign": "",
+          "name": "Scorpio power-wisdom",
+          "direction": "",
+          "base": "H08",
+          "sourceTier": "user-blueprint DERIVED",
+          "status": "DECLARED_SIGNATURE_ONLY"
+        },
+        "blueprintRelation": "SAME_LABEL_ONLY_NO_AUTHENTICATED_EQUIVALENCE"
+      }
+    },
+    {
+      "id": "M09",
+      "geometricBody": {
+        "namespace": "OCT2025-GEOMETRIC/1",
+        "family": "triangle",
+        "k": 8,
+        "operator": "ordered-orbit-4",
+        "output": [
+          8,
+          0,
+          4
+        ],
+        "historicalBlueprintEquivalence": "NOT_ASSERTED"
+      },
+      "inheritedStatus": "NATIVE_VERIFIED",
+      "historicalIdentity": {
+        "status": "SOURCE-UNSPECIFIED",
+        "reason": "No distinct lesson-indexed H or M executable body authenticated in reviewed sources; shared fragment binding is not proof of identity or distinctness.",
+        "blueprintLabel": {
+          "id": "M09",
+          "group": "meta",
+          "sign": "",
+          "name": "Sagittarius philosophical-teaching",
+          "direction": "",
+          "base": "H09",
+          "sourceTier": "user-blueprint DERIVED",
+          "status": "DECLARED_SIGNATURE_ONLY"
+        },
+        "blueprintRelation": "SAME_LABEL_ONLY_NO_AUTHENTICATED_EQUIVALENCE"
+      }
+    },
+    {
+      "id": "M10",
+      "geometricBody": {
+        "namespace": "OCT2025-GEOMETRIC/1",
+        "family": "triangle",
+        "k": 9,
+        "operator": "ordered-orbit-4",
+        "output": [
+          9,
+          1,
+          5
+        ],
+        "historicalBlueprintEquivalence": "NOT_ASSERTED"
+      },
+      "inheritedStatus": "NATIVE_VERIFIED",
+      "historicalIdentity": {
+        "status": "SOURCE-UNSPECIFIED",
+        "reason": "No distinct lesson-indexed H or M executable body authenticated in reviewed sources; shared fragment binding is not proof of identity or distinctness.",
+        "blueprintLabel": {
+          "id": "M10",
+          "group": "meta",
+          "sign": "",
+          "name": "Capricorn authority-wisdom",
+          "direction": "",
+          "base": "H10",
+          "sourceTier": "user-blueprint DERIVED",
+          "status": "DECLARED_SIGNATURE_ONLY"
+        },
+        "blueprintRelation": "SAME_LABEL_ONLY_NO_AUTHENTICATED_EQUIVALENCE"
+      }
+    },
+    {
+      "id": "M11",
+      "geometricBody": {
+        "namespace": "OCT2025-GEOMETRIC/1",
+        "family": "triangle",
+        "k": 10,
+        "operator": "ordered-orbit-4",
+        "output": [
+          10,
+          2,
+          6
+        ],
+        "historicalBlueprintEquivalence": "NOT_ASSERTED"
+      },
+      "inheritedStatus": "NATIVE_VERIFIED",
+      "historicalIdentity": {
+        "status": "SOURCE-UNSPECIFIED",
+        "reason": "No distinct lesson-indexed H or M executable body authenticated in reviewed sources; shared fragment binding is not proof of identity or distinctness.",
+        "blueprintLabel": {
+          "id": "M11",
+          "group": "meta",
+          "sign": "",
+          "name": "Aquarius ideal-manifestation",
+          "direction": "",
+          "base": "H11",
+          "sourceTier": "user-blueprint DERIVED",
+          "status": "DECLARED_SIGNATURE_ONLY"
+        },
+        "blueprintRelation": "SAME_LABEL_ONLY_NO_AUTHENTICATED_EQUIVALENCE"
+      }
+    },
+    {
+      "id": "M12",
+      "geometricBody": {
+        "namespace": "OCT2025-GEOMETRIC/1",
+        "family": "triangle",
+        "k": 11,
+        "operator": "ordered-orbit-4",
+        "output": [
+          11,
+          3,
+          7
+        ],
+        "historicalBlueprintEquivalence": "NOT_ASSERTED"
+      },
+      "inheritedStatus": "NON_OPERATIONAL_PROSE",
+      "historicalIdentity": {
+        "status": "SOURCE-UNSPECIFIED",
+        "reason": "No distinct lesson-indexed H or M executable body authenticated in reviewed sources; shared fragment binding is not proof of identity or distinctness.",
+        "blueprintLabel": {
+          "id": "M12",
+          "group": "meta",
+          "sign": "",
+          "name": "Pisces mystical-teaching",
+          "direction": "",
+          "base": "H12",
+          "sourceTier": "user-blueprint DERIVED",
+          "status": "DECLARED_SIGNATURE_ONLY"
+        },
+        "blueprintRelation": "SAME_LABEL_ONLY_NO_AUTHENTICATED_EQUIVALENCE"
+      }
+    },
+    {
+      "id": "M13",
+      "geometricBody": {
+        "namespace": "OCT2025-GEOMETRIC/1",
+        "family": "square",
+        "k": 0,
+        "operator": "ordered-orbit-3",
+        "output": [
+          0,
+          3,
+          6,
+          9
+        ],
+        "historicalBlueprintEquivalence": "NOT_ASSERTED"
+      },
+      "inheritedStatus": "NATIVE_VERIFIED",
+      "historicalIdentity": {
+        "status": "SOURCE-UNSPECIFIED",
+        "reason": "No distinct lesson-indexed H or M executable body authenticated in reviewed sources; shared fragment binding is not proof of identity or distinctness.",
+        "blueprintLabel": {
+          "id": "M13",
+          "group": "meta",
+          "sign": "",
+          "name": "Leo sovereignty-reflection",
+          "direction": "",
+          "base": "H13",
+          "sourceTier": "user-blueprint DERIVED",
+          "status": "DECLARED_SIGNATURE_ONLY"
+        },
+        "blueprintRelation": "SAME_LABEL_ONLY_NO_AUTHENTICATED_EQUIVALENCE"
+      }
+    },
+    {
+      "id": "M14",
+      "geometricBody": {
+        "namespace": "OCT2025-GEOMETRIC/1",
+        "family": "square",
+        "k": 1,
+        "operator": "ordered-orbit-3",
+        "output": [
+          1,
+          4,
+          7,
+          10
+        ],
+        "historicalBlueprintEquivalence": "NOT_ASSERTED"
+      },
+      "inheritedStatus": "NATIVE_VERIFIED",
+      "historicalIdentity": {
+        "status": "SOURCE-UNSPECIFIED",
+        "reason": "No distinct lesson-indexed H or M executable body authenticated in reviewed sources; shared fragment binding is not proof of identity or distinctness.",
+        "blueprintLabel": {
+          "id": "M14",
+          "group": "meta",
+          "sign": "",
+          "name": "Cancer inner-depth mastery",
+          "direction": "",
+          "base": "H14",
+          "sourceTier": "user-blueprint DERIVED",
+          "status": "DECLARED_SIGNATURE_ONLY"
+        },
+        "blueprintRelation": "SAME_LABEL_ONLY_NO_AUTHENTICATED_EQUIVALENCE"
+      }
+    },
+    {
+      "id": "M15",
+      "geometricBody": {
+        "namespace": "OCT2025-GEOMETRIC/1",
+        "family": "square",
+        "k": 2,
+        "operator": "ordered-orbit-3",
+        "output": [
+          2,
+          5,
+          8,
+          11
+        ],
+        "historicalBlueprintEquivalence": "NOT_ASSERTED"
+      },
+      "inheritedStatus": "NON_OPERATIONAL_PROSE",
+      "historicalIdentity": {
+        "status": "SOURCE-UNSPECIFIED",
+        "reason": "No distinct lesson-indexed H or M executable body authenticated in reviewed sources; shared fragment binding is not proof of identity or distinctness.",
+        "blueprintLabel": {
+          "id": "M15",
+          "group": "meta",
+          "sign": "",
+          "name": "Gemini dual-awareness",
+          "direction": "",
+          "base": "H15",
+          "sourceTier": "user-blueprint DERIVED",
+          "status": "DECLARED_SIGNATURE_ONLY"
+        },
+        "blueprintRelation": "SAME_LABEL_ONLY_NO_AUTHENTICATED_EQUIVALENCE"
+      }
+    },
+    {
+      "id": "M16",
+      "geometricBody": {
+        "namespace": "OCT2025-GEOMETRIC/1",
+        "family": "square",
+        "k": 3,
+        "operator": "ordered-orbit-3",
+        "output": [
+          3,
+          6,
+          9,
+          0
+        ],
+        "historicalBlueprintEquivalence": "NOT_ASSERTED"
+      },
+      "inheritedStatus": "NON_OPERATIONAL_PROSE",
+      "historicalIdentity": {
+        "status": "SOURCE-UNSPECIFIED",
+        "reason": "No distinct lesson-indexed H or M executable body authenticated in reviewed sources; shared fragment binding is not proof of identity or distinctness.",
+        "blueprintLabel": {
+          "id": "M16",
+          "group": "meta",
+          "sign": "",
+          "name": "Taurus value-transformation",
+          "direction": "",
+          "base": "H16",
+          "sourceTier": "user-blueprint DERIVED",
+          "status": "DECLARED_SIGNATURE_ONLY"
+        },
+        "blueprintRelation": "SAME_LABEL_ONLY_NO_AUTHENTICATED_EQUIVALENCE"
+      }
+    },
+    {
+      "id": "M17",
+      "geometricBody": {
+        "namespace": "OCT2025-GEOMETRIC/1",
+        "family": "square",
+        "k": 4,
+        "operator": "ordered-orbit-3",
+        "output": [
+          4,
+          7,
+          10,
+          1
+        ],
+        "historicalBlueprintEquivalence": "NOT_ASSERTED"
+      },
+      "inheritedStatus": "NON_OPERATIONAL_PROSE",
+      "historicalIdentity": {
+        "status": "SOURCE-UNSPECIFIED",
+        "reason": "No distinct lesson-indexed H or M executable body authenticated in reviewed sources; shared fragment binding is not proof of identity or distinctness.",
+        "blueprintLabel": {
+          "id": "M17",
+          "group": "meta",
+          "sign": "",
+          "name": "Aries will-sovereignty",
+          "direction": "",
+          "base": "H17",
+          "sourceTier": "user-blueprint DERIVED",
+          "status": "DECLARED_SIGNATURE_ONLY"
+        },
+        "blueprintRelation": "SAME_LABEL_ONLY_NO_AUTHENTICATED_EQUIVALENCE"
+      }
+    },
+    {
+      "id": "M18",
+      "geometricBody": {
+        "namespace": "OCT2025-GEOMETRIC/1",
+        "family": "square",
+        "k": 5,
+        "operator": "ordered-orbit-3",
+        "output": [
+          5,
+          8,
+          11,
+          2
+        ],
+        "historicalBlueprintEquivalence": "NOT_ASSERTED"
+      },
+      "inheritedStatus": "NATIVE_VERIFIED",
+      "historicalIdentity": {
+        "status": "SOURCE-UNSPECIFIED",
+        "reason": "No distinct lesson-indexed H or M executable body authenticated in reviewed sources; shared fragment binding is not proof of identity or distinctness.",
+        "blueprintLabel": {
+          "id": "M18",
+          "group": "meta",
+          "sign": "",
+          "name": "Pisces service-transcendence",
+          "direction": "",
+          "base": "H18",
+          "sourceTier": "user-blueprint DERIVED",
+          "status": "DECLARED_SIGNATURE_ONLY"
+        },
+        "blueprintRelation": "SAME_LABEL_ONLY_NO_AUTHENTICATED_EQUIVALENCE"
+      }
+    },
+    {
+      "id": "M19",
+      "geometricBody": {
+        "namespace": "OCT2025-GEOMETRIC/1",
+        "family": "square",
+        "k": 6,
+        "operator": "ordered-orbit-3",
+        "output": [
+          6,
+          9,
+          0,
+          3
+        ],
+        "historicalBlueprintEquivalence": "NOT_ASSERTED"
+      },
+      "inheritedStatus": "NATIVE_VERIFIED",
+      "historicalIdentity": {
+        "status": "SOURCE-UNSPECIFIED",
+        "reason": "No distinct lesson-indexed H or M executable body authenticated in reviewed sources; shared fragment binding is not proof of identity or distinctness.",
+        "blueprintLabel": {
+          "id": "M19",
+          "group": "meta",
+          "sign": "",
+          "name": "Aquarius relational-vision",
+          "direction": "",
+          "base": "H19",
+          "sourceTier": "user-blueprint DERIVED",
+          "status": "DECLARED_SIGNATURE_ONLY"
+        },
+        "blueprintRelation": "SAME_LABEL_ONLY_NO_AUTHENTICATED_EQUIVALENCE"
+      }
+    },
+    {
+      "id": "M20",
+      "geometricBody": {
+        "namespace": "OCT2025-GEOMETRIC/1",
+        "family": "square",
+        "k": 7,
+        "operator": "ordered-orbit-3",
+        "output": [
+          7,
+          10,
+          1,
+          4
+        ],
+        "historicalBlueprintEquivalence": "NOT_ASSERTED"
+      },
+      "inheritedStatus": "NATIVE_VERIFIED",
+      "historicalIdentity": {
+        "status": "SOURCE-UNSPECIFIED",
+        "reason": "No distinct lesson-indexed H or M executable body authenticated in reviewed sources; shared fragment binding is not proof of identity or distinctness.",
+        "blueprintLabel": {
+          "id": "M20",
+          "group": "meta",
+          "sign": "",
+          "name": "Capricorn discipline-mastery",
+          "direction": "",
+          "base": "H20",
+          "sourceTier": "user-blueprint DERIVED",
+          "status": "DECLARED_SIGNATURE_ONLY"
+        },
+        "blueprintRelation": "SAME_LABEL_ONLY_NO_AUTHENTICATED_EQUIVALENCE"
+      }
+    },
+    {
+      "id": "M21",
+      "geometricBody": {
+        "namespace": "OCT2025-GEOMETRIC/1",
+        "family": "square",
+        "k": 8,
+        "operator": "ordered-orbit-3",
+        "output": [
+          8,
+          11,
+          2,
+          5
+        ],
+        "historicalBlueprintEquivalence": "NOT_ASSERTED"
+      },
+      "inheritedStatus": "NATIVE_VERIFIED",
+      "historicalIdentity": {
+        "status": "SOURCE-UNSPECIFIED",
+        "reason": "No distinct lesson-indexed H or M executable body authenticated in reviewed sources; shared fragment binding is not proof of identity or distinctness.",
+        "blueprintLabel": {
+          "id": "M21",
+          "group": "meta",
+          "sign": "",
+          "name": "Sagittarius wisdom-teaching",
+          "direction": "",
+          "base": "H21",
+          "sourceTier": "user-blueprint DERIVED",
+          "status": "DECLARED_SIGNATURE_ONLY"
+        },
+        "blueprintRelation": "SAME_LABEL_ONLY_NO_AUTHENTICATED_EQUIVALENCE"
+      }
+    },
+    {
+      "id": "M22",
+      "geometricBody": {
+        "namespace": "OCT2025-GEOMETRIC/1",
+        "family": "square",
+        "k": 9,
+        "operator": "ordered-orbit-3",
+        "output": [
+          9,
+          0,
+          3,
+          6
+        ],
+        "historicalBlueprintEquivalence": "NOT_ASSERTED"
+      },
+      "inheritedStatus": "NATIVE_VERIFIED",
+      "historicalIdentity": {
+        "status": "SOURCE-UNSPECIFIED",
+        "reason": "No distinct lesson-indexed H or M executable body authenticated in reviewed sources; shared fragment binding is not proof of identity or distinctness.",
+        "blueprintLabel": {
+          "id": "M22",
+          "group": "meta",
+          "sign": "",
+          "name": "Scorpio transformation-wisdom",
+          "direction": "",
+          "base": "H22",
+          "sourceTier": "user-blueprint DERIVED",
+          "status": "DECLARED_SIGNATURE_ONLY"
+        },
+        "blueprintRelation": "SAME_LABEL_ONLY_NO_AUTHENTICATED_EQUIVALENCE"
+      }
+    },
+    {
+      "id": "M23",
+      "geometricBody": {
+        "namespace": "OCT2025-GEOMETRIC/1",
+        "family": "square",
+        "k": 10,
+        "operator": "ordered-orbit-3",
+        "output": [
+          10,
+          1,
+          4,
+          7
+        ],
+        "historicalBlueprintEquivalence": "NOT_ASSERTED"
+      },
+      "inheritedStatus": "NON_OPERATIONAL_PROSE",
+      "historicalIdentity": {
+        "status": "SOURCE-UNSPECIFIED",
+        "reason": "No distinct lesson-indexed H or M executable body authenticated in reviewed sources; shared fragment binding is not proof of identity or distinctness.",
+        "blueprintLabel": {
+          "id": "M23",
+          "group": "meta",
+          "sign": "",
+          "name": "Libra justice-harmony",
+          "direction": "",
+          "base": "H23",
+          "sourceTier": "user-blueprint DERIVED",
+          "status": "DECLARED_SIGNATURE_ONLY"
+        },
+        "blueprintRelation": "SAME_LABEL_ONLY_NO_AUTHENTICATED_EQUIVALENCE"
+      }
+    },
+    {
+      "id": "M24",
+      "geometricBody": {
+        "namespace": "OCT2025-GEOMETRIC/1",
+        "family": "square",
+        "k": 11,
+        "operator": "ordered-orbit-3",
+        "output": [
+          11,
+          2,
+          5,
+          8
+        ],
+        "historicalBlueprintEquivalence": "NOT_ASSERTED"
+      },
+      "inheritedStatus": "NATIVE_VERIFIED",
+      "historicalIdentity": {
+        "status": "SOURCE-UNSPECIFIED",
+        "reason": "No distinct lesson-indexed H or M executable body authenticated in reviewed sources; shared fragment binding is not proof of identity or distinctness.",
+        "blueprintLabel": {
+          "id": "M24",
+          "group": "meta",
+          "sign": "",
+          "name": "Virgo service-mastery",
+          "direction": "",
+          "base": "H24",
+          "sourceTier": "user-blueprint DERIVED",
+          "status": "DECLARED_SIGNATURE_ONLY"
+        },
+        "blueprintRelation": "SAME_LABEL_ONLY_NO_AUTHENTICATED_EQUIVALENCE"
+      }
+    }
+  ]
+}

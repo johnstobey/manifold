@@ -1,0 +1,11 @@
+# GI-RRJM-03 — Turn 2 execution receipt
+
+**[Source-stated]** Turn 2 was activated against Manifold Turn 1 commit `f063423270c0ffcc993988195af4dc63da5fc4ca`. Verified its manifest and reproduced the field and counts byte-for-byte. Bounded RMS execution used the clean tracked Suite revision `a992c82a42a96235a5b93957c4325be4d5c51942`. The private custody note pins the posted archetype index and method, source signatures, and image bytes.
+
+**[Source-stated]** Joined all 48 signature records to dispatch records by ID, preserving the two namespaces and their statuses. Exercised positions, angular functions, incidence completion and rejection, inverse and composition, intersection, affine transport, mixed lifts and restriction. The first attempt exposed a checker error using step size as orbit length; corrected the verifier to index by the number of vertices. The final command from this directory was `node operator-pass.mjs /workspace/recursiverse > operator-field.json 2> mathematical-checks.json`. It exited 0 after **348,402 assertions**. A repeat matched both outputs byte-for-byte and the SHA-256 manifest validated. The population includes 288 partial incidence observations, 204 incompatible-observation rejections, and all 9,216 ordered mixed-lift compositions. No Lean, Rust, or PV/1 execution was performed. [Counts](mathematical-checks.json)
+
+**[Inference]** D5–D8 retain origin-ordered incidence while quotienting seven supports, derive the orbit-specific orientation rule, enumerate the two-element restriction kernel and 96-map closure, and distinguish metric-compatible lifts. This is closure of the declared finite action family. The image alternatives are constrained constructions for future annotation. [Specification amendment](spec.md)
+
+**[Open]** Packet membership and full image fits, historical H/M identity bindings, landed RJM–J01 replay, runtime and authority qualification, and independent acceptance remain open. Both Manifold conservation checks on the predecessor exited 1 on the already flagged constitution blob. The branch supplies an additive candidate. Governance Language and Recursive Auditing Language remain frozen.
+
+**[Proposal]** Continue through the [Turn 3 extension](EXTENSION-03.md).
