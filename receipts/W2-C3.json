@@ -1,0 +1,136 @@
+{
+ "schema": "gi-sync-01-w2-c3-receipt/v1",
+ "lane": "W2-C3",
+ "amendment": "GI-SYNC-01-AMEND-003",
+ "revision": "cc914d57a9508c88e4a013b064ff624301090c89",
+ "repository": "johnstobey/manifold",
+ "worktree": "/Users/johntobey/COMMITTEE-WORKSPACE/TASKS/GI-SYNC-01/work/W2-C3/manifold",
+ "branch": "agent/gi-sync-01-w2-c3",
+ "base": "d21895b63ef25794404203af12444de56152fbcf (agent/GI-INTEG-82944-W2 verified descendant line: ac908a0 -> 4c7d032 -> f64bb10 C1 -> d21895b C2)",
+ "remote_verification": {
+  "implementation_pushed_sha": "b59720228a75f26d358773bb29a693077cdfbbde",
+  "method": "git push -u origin agent/gi-sync-01-w2-c3; tip verified via git ls-remote after each push; receipt file published on dispatch branch at receipts/W2-C3.json (branch tip self-referentially excluded from receipt content per C1 head_sha protocol)",
+  "match": true
+ },
+ "pull_request": "https://github.com/johnstobey/manifold/pull/4",
+ "recovered_and_reused": {
+  "C1": {
+   "commit": "f64bb10",
+   "receipt": "bindings/lab-c1-labyrinth/EVIDENCE_C1.md",
+   "preserved": true
+  },
+  "C2": {
+   "commit": "d21895b",
+   "receipts": [
+    "bindings/hm-bridge/EVIDENCE_C2.md",
+    "bindings/hm-bridge/INDEPENDENT_CHECKER.py",
+    "bindings/hm-bridge/fixture_INPUT_48.jsonl",
+    "bindings/hm-bridge/fixture_OUTPUT_48.jsonl"
+   ],
+   "preserved": true
+  },
+  "prototype": {
+   "files": [
+    "prototype/codec.mjs",
+    "prototype/test.mjs"
+   ],
+   "untouched": true
+  }
+ },
+ "deliverables": {
+  "path": "bindings/codec-parity/",
+  "files": [
+   "verify_byte_parity.py",
+   "codec_driver.mjs",
+   "build_fixtures.py",
+   "fixtures.jsonl",
+   "verify_results.json",
+   "RECEIPT.json"
+  ],
+  "sha256": {
+   "verify_byte_parity.py": "516eb52cf87ff3ca8e322313437735d0def5e8cdd84f1566cbd3f159fee0b9da",
+   "fixtures.jsonl": "1928ef3962b719c5e88041ad01ced465eab69bd639f9bf8f127fe8eb50c42b8c",
+   "codec_driver.mjs": "33a81ffb7189f02f30450c3200b87876a017cfd2630f820023a29fb98c423ca8",
+   "verify_results.json": "b9a7a6560a71c3ba0a7423c21aefd2cdb68c9b0f93dee97df784a589be1779d9"
+  },
+  "hm_bridge_artifact_sha256": {
+   "INDEPENDENT_CHECKER.py": "dd775786336199ab8a8e5a0261f15f82c7e76ca84eb307f31bafdbc4d0b9d8fc",
+   "fixture_INPUT_48.jsonl": "e8e5ba6df2d6330ca2d7247dbcbf94487f7813a734c514155d2bc05807fbbf26",
+   "fixture_OUTPUT_48.jsonl": "9fb2ffcaa17cef5b6dce0e231ef48826d0e26c3a65797fab43addf41e1003a70"
+  }
+ },
+ "raw_gate_exits_this_run": {
+  "node prototype/test.mjs": {
+   "exit": 0,
+   "log": "/tmp/w2c3_proto.log"
+  },
+  "python3 bindings/codec-parity/verify_byte_parity.py": {
+   "exit": 0,
+   "summary": "PASS 40/40, mismatches=0"
+  },
+  "python3 -I bindings/hm-bridge/INDEPENDENT_CHECKER.py fixture_INPUT_48.jsonl fixture_OUTPUT_48.jsonl": {
+   "exit": 0,
+   "summary": "rows=48 errors=0 PASS"
+  },
+  "cargo build --locked (lab-c1-labyrinth)": {
+   "exit": 0,
+   "source": "C3 RECEIPT.json (recorded at commit b597202)"
+  },
+  "cargo test --locked (lab-c1-labyrinth)": {
+   "exit": 101,
+   "disposition": "49/62; 13 failures = C1-recorded sealed source-internal defect (vendored dewey_parser.rs 89-vs-91 constant); vendored bytes unmodified; recorded, not remediated; zero regression vs C1"
+  }
+ },
+ "fixture_coverage": "4 originals (12x12 structured/defects, 25x29 raw, 192x192 raw), all-256 bytes (column+matrix), UTF-8 descriptor, NUL, empty/negative shapes and malformed inputs (encode exit 2, no wire), corruption flip/truncate/append/bad-tag/defect (decode exit 2 REJECT:); exact byte equality + SHA256 per valid fixture; re-encode idempotence verified; expectations derived from fixture bytes + raw driver exits only",
+ "independence": "verify_byte_parity.py + build_fixtures.py use only json/struct; codec_driver.mjs has no codec semantics; codec under test = prototype/codec.mjs (blob 4ee81013432f)",
+ "conservation": "C1/C2 receipts untouched; sealed vendored sources untouched; candidate deliverables employed, not reconstructed; no force-push; PR opened (not merged); no state changes to Linear",
+ "governance_pins": {
+  "ebd_geo_01": "e3f3b05747fd9e89f7dde3bf5e3692ac5314cd71",
+  "linear": "RAV-98",
+  "spec_id": "GI-INTEG-82944-W2-C3"
+ },
+ "status": "ENGINEERING_COMPLETE_SUBMITTED (self-written receipt; owner acceptance separate)",
+ "next_operation": "await owner/distinct-verifier acceptance of PR #4; cargo-test sealed defect routed as upstream registry-amendment finding, not remediated in-lane",
+ "implementation_commit": "b59720228a75f26d358773bb29a693077cdfbbde",
+ "amend003_fresh_verification_2026_12_13": {
+  "executed_by": "W2-C3 scoped worker, AMEND-003 checkpoint policy (no restart of completed work)",
+  "verified_remote_tip_before_this_checkpoint": "3a5140a852785e33ddb733516501ea30456b32f6",
+  "worktree_state": "clean, branch agent/gi-sync-01-w2-c3, HEAD == remote tip (ls-remote match)",
+  "pr_4_state": {
+   "state": "open",
+   "merged": false,
+   "head": "3a5140a852785e33ddb733516501ea30456b32f6",
+   "base": "4c7d032fb720e5a23c0fd2014eacf9b842aea84e (main)",
+   "changed_files": 24
+  },
+  "fresh_gate_runs": {
+   "node prototype/test.mjs": {
+    "exit": 0,
+    "log": "/tmp/w2c3_fresh_proto.log"
+   },
+   "python3 bindings/codec-parity/verify_byte_parity.py": {
+    "exit": 0,
+    "summary": "PASS 40/40, mismatches=0",
+    "log": "/tmp/w2c3_fresh_parity.log"
+   },
+   "python3 -I bindings/hm-bridge/INDEPENDENT_CHECKER.py fixture_INPUT_48.jsonl fixture_OUTPUT_48.jsonl": {
+    "exit": 0,
+    "summary": "rows=48 errors=0 PASS",
+    "log": "/tmp/w2c3_fresh_checker.log"
+   },
+   "cargo test --locked (lab-c1-labyrinth)": {
+    "exit": 101,
+    "summary": "49 passed; 13 failed; 0 ignored \u2014 identical defect signature to receipt record: InvalidLength { expected: 89, got: 91 } in vendored src/dewey_parser.rs (sealed, unmodified since C1 f64bb10)",
+    "log": "/tmp/w2c3_fresh_cargo.log",
+    "disposition": "zero regression vs C1; sealed-source defect remains recorded-not-remediated per immutable sealed sources rule"
+   }
+  },
+  "deliverable_hash_match": "7/7 recorded sha256 values reproduced exactly (verify_byte_parity.py, fixtures.jsonl, codec_driver.mjs, verify_results.json, INDEPENDENT_CHECKER.py, fixture_INPUT_48.jsonl, fixture_OUTPUT_48.jsonl)",
+  "codec_under_test_blob": "4ee81013432f890291bb65f897d040474a2752a2 (git ls-tree HEAD prototype/codec.mjs, matches receipt)",
+  "vendored_source_lineage": "git log --follow dewey_parser.rs -> only f64bb10 (C1 introduction); never modified on branch line",
+  "independence_recheck": "verify_byte_parity.py imports hashlib/json/os/subprocess/sys/tempfile only; build_fixtures.py imports json,struct only with codec-not-consulted declaration; expectations recomputed from original bytes + raw driver exits",
+  "ebd_geo_01_pin_resolution": "e3f3b05747fd9e89f7dde3bf5e3692ac5314cd71 = recovered package B07_SOURCE_VERIFICATION dispatch_head (source_and_submission_gates_verified_dependency_pending, not_completion_receipt: true)",
+  "status_after_fresh_verification": "ENGINEERING_COMPLETE_SUBMITTED (unchanged; self-written receipt; owner/distinct-verifier acceptance remains separate and is NOT claimed)",
+  "next_operation": "await distinct verifier + owner acceptance of PR #4; no in-lane executable work remains; sealed dewey_parser 89-vs-91 defect routed upstream, not remediated in-lane"
+ }
+}

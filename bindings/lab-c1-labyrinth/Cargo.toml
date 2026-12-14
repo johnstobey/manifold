@@ -1,0 +1,10 @@
+[package]
+name = "lab-c1-labyrinth"
+version = "0.1.0"
+edition = "2021"
+description = "GI-INTEG-82944 W2 C1 binding: Labyrinth composition modules (registry indices 35/36) compiled and bound as a library + CLI surface for the existing engine."
+
+[dependencies]
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+rayon = "1.12.0"
