@@ -7,3 +7,9 @@ RAV-89 actual target baseline and RAV-90 remaining exact transport; RAV-91 large
 Existing assignments remain controlling; no new acceptance gate.
 
 Frozen inspection: `1cdee3a4da1254a1552bcdcd56385b102aa57269` (main). Historical evidence is not a fresh execution or acceptance receipt.
+
+
+<!-- GI-SYNC-01:PORTFOLIO:v1 -->
+## GI-SYNC-01 reconciliation
+Retain actual substantive dependencies and avoid duplicate work.
+<!-- GI-SYNC-01:PORTFOLIO:END -->
