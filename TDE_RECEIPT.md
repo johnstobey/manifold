@@ -104,3 +104,42 @@ back; this resume block closes the evidence gap. W3 frontier handoff: consume
 TDE_METHOD_MAP.md + TDE_COVERAGE_MAP.md at commit 8df2ff2a on agent/GI-INTEG-82944-TDE;
 UT4 sweep = EVIDENCE_ABSENT (filename-scope, six patterns × eight roots); content-level
 grep of TDE-ARCH concepts explicitly deferred to W3 by prior session, unchanged.
+
+## RESUME VERIFICATION — ATTEMPT 3 (2026-12-13 ~18:47 CST)
+
+Spawn context: lane relaunched after attempt-2 ENGINEERING_COMPLETE exit. This attempt is a
+verify-only close-out: UT1–UT5 NOT re-executed (conservation — work conserved at 8df2ff2/be0614ff).
+
+Fresh evidence, this session:
+- Worktree /Users/johntobey/integ-tde-wt: branch agent/GI-INTEG-82944-TDE,
+  HEAD be0614ff034fc56e0859540dc7506a8045928b0c (before this block's commit),
+  chain ac908a0e → 8df2ff2 → be0614f, `git status --short` CLEAN.
+- `git show --stat`: 8df2ff2 = exactly 3 files / 310 insertions (METHOD_MAP 168+,
+  COVERAGE_MAP 70+, RECEIPT 72+); be0614f = exactly 1 file / 34 insertions (RECEIPT only).
+  Additive-only confirmed; no `git add -A` damage.
+- FRESH PUSH READBACK (this session): `git ls-remote origin refs/heads/agent/GI-INTEG-82944-TDE`
+  → be0614ff034fc56e0859540dc7506a8045928b0c == local HEAD. PUSHED_AND_READBACK re-confirmed.
+- Substance re-check: all 16 method names present in TDE_METHOD_MAP.md (JM×28 … LEJ×3, none 0);
+  all 12 capability names present; 170 explicit line anchors (quote-first discipline holds).
+  TDE_COVERAGE_MAP.md: 16/16 method→function+line table; test-evidence header matches spec
+  A.6 "32 passing tests" (UJMF-16.txt L515).
+- FRESH TEST RUN (this session, cwd /tmp/tde-scratch — extraction still on disk):
+  `python3 -m pytest ujmf_v1/test_ujmf.py -q` → "32 passed in 0.02s", PYTEST_EXIT=0.
+- R3 forbidden-substitution list read from dispatch_gate.py (FORBIDDEN L22–31, READ-ONLY —
+  no gate edits): this lane's deliverables contain none of the forbidden patterns
+  (no vector-DB-for-Labyrinth, no semantic classifier, no force-push, no Linear state
+  transitions). COMPLIANT.
+- GAP CLOSED (found this session): artifacts/TDE_COVERAGE_MAP.md was MISSING — attempt 2
+  synced receipt+method-map to artifacts but never copied the coverage map. Copied this
+  session; sha256 cdba6ebf… now identical to committed bytes. All three artifact pairs
+  byte-identical post-sync.
+- df: 16 GiB free ≥ 5 GiB fail-closed gate. PASS.
+
+--- ATTEMPT 3 TERMINAL STATUS ---
+ENGINEERING_COMPLETE — lane terminal, no open work items. Deliverable set: TDE_METHOD_MAP.md
+(sha256 9f951d4e…), TDE_COVERAGE_MAP.md (sha256 cdba6ebf…), TDE_RECEIPT.md (this file);
+branch agent/GI-INTEG-82944-TDE, commits 8df2ff2 → be0614f → (this attempt-3 commit), pushed
+and read back this session.
+ANY FUTURE ATTEMPT ON THIS LANE: verify-only (ls-remote readback + sha256 pairs + df).
+Do NOT re-execute UT1–UT5. Append to this receipt ONLY to record a verification failure.
+
