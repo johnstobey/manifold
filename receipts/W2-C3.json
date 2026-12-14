@@ -7,11 +7,11 @@
  "worktree": "/Users/johntobey/COMMITTEE-WORKSPACE/TASKS/GI-SYNC-01/work/W2-C3/manifold",
  "branch": "agent/gi-sync-01-w2-c3",
  "base": "d21895b63ef25794404203af12444de56152fbcf (agent/GI-INTEG-82944-W2 verified descendant line: ac908a0 -> 4c7d032 -> f64bb10 C1 -> d21895b C2)",
- "head_commit": "b59720228a75f26d358773bb29a693077cdfbbde",
  "remote_verification": {
-  "remote_sha": "b59720228a75f26d358773bb29a693077cdfbbde",
+  "remote_sha": "43bd98f61e596f6b5fe1ebd864098fd0d799817b",
   "method": "git ls-remote origin refs/heads/agent/gi-sync-01-w2-c3",
-  "match": true
+  "match": true,
+  "note": "ls-remote verified after receipt push; branch receipt at receipts/W2-C3.json"
  },
  "pull_request": "https://github.com/johnstobey/manifold/pull/4",
  "recovered_and_reused": {
@@ -91,5 +91,7 @@
   "spec_id": "GI-INTEG-82944-W2-C3"
  },
  "status": "ENGINEERING_COMPLETE_SUBMITTED (self-written receipt; owner acceptance separate)",
- "next_operation": "await owner/distinct-verifier acceptance of PR #4; cargo-test sealed defect routed as upstream registry-amendment finding, not remediated in-lane"
+ "next_operation": "await owner/distinct-verifier acceptance of PR #4; cargo-test sealed defect routed as upstream registry-amendment finding, not remediated in-lane",
+ "implementation_commit": "b59720228a75f26d358773bb29a693077cdfbbde",
+ "receipt_commit": "43bd98f61e596f6b5fe1ebd864098fd0d799817b"
 }
