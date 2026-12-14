@@ -1,0 +1,79 @@
+{
+ "schema": "codec-parity-receipt/v1",
+ "lane": "GI-SYNC-01-AMEND-003 W2-C3",
+ "revision": "cc914d57a9508c88e4a013b064ff624301090c89",
+ "base_commit": "d21895b63ef25794404203af12444de56152fbcf",
+ "ebd_geo_01_pin": "e3f3b05747fd9e89f7dde3bf5e3692ac5314cd71",
+ "codec_under_test": {
+  "path": "prototype/codec.mjs",
+  "git_blob": "4ee81013432f890291bb65f897d040474a2752a2",
+  "note": "GMQ1 native codec; invoked via codec_driver.mjs child process; driver contains no codec semantics"
+ },
+ "independence": {
+  "checker": "verify_byte_parity.py recomputes every expectation from fixture bytes and raw driver exit codes; fixture builder build_fixtures.py imports only json+struct and never consults the codec",
+  "expected_values_source": "fixture bytes (q/scales/descriptor) + raw exit codes; codec never produces expected values"
+ },
+ "fixtures": {
+  "path": "fixtures.jsonl",
+  "sha256": "1928ef3962b719c5e88041ad01ced465eab69bd639f9bf8f127fe8eb50c42b8c",
+  "total": 40,
+  "classes": {
+   "valid_originals": [
+    "orig-12x12-structured",
+    "orig-12x12-defects",
+    "orig-25x29-raw",
+    "orig-192x192-raw"
+   ],
+   "all_256_bytes": [
+    "all256-column",
+    "all256-matrix"
+   ],
+   "utf8": [
+    "utf8-descriptor"
+   ],
+   "nul": [
+    "nul-in-string"
+   ],
+   "empty": [
+    "neg-empty-0x0"
+   ],
+   "malformed_or_truncated": "c-truncate-{0,30,mid-tile,last}, neg-*",
+   "corruption": "c-flip-{magic,header,mid-tile,witness}, c-append, c-bad-tile-tag, c-structured-tag-on-raw, c-defect-{count-36,unsorted,redundant}"
+  }
+ },
+ "parity_result": {
+  "status": "PASS",
+  "passed": 40,
+  "failed": 0,
+  "mismatches": 0,
+  "fixtures_sha256_in_run": "1928ef3962b719c5e88041ad01ced465eab69bd639f9bf8f127fe8eb50c42b8c",
+  "driver_sha256": "33a81ffb7189f02f30450c3200b87876a017cfd2630f820023a29fb98c423ca8",
+  "checker_sha256": "516eb52cf87ff3ca8e322313437735d0def5e8cdd84f1566cbd3f159fee0b9da",
+  "results_sha256": "b9a7a6560a71c3ba0a7423c21aefd2cdb68c9b0f93dee97df784a589be1779d9"
+ },
+ "gate_exits": {
+  "prototype_tests": {
+   "cmd": "node prototype/test.mjs",
+   "exit": 0
+  },
+  "codec_parity_suite": {
+   "cmd": "python3 bindings/codec-parity/verify_byte_parity.py",
+   "exit": 0
+  },
+  "native_cargo_build": {
+   "cmd": "cargo build --locked (bindings/lab-c1-labyrinth)",
+   "exit": 0
+  },
+  "native_cargo_test": {
+   "cmd": "cargo test --locked (bindings/lab-c1-labyrinth)",
+   "exit": 101,
+   "disposition": "49/62 pass; 13 failures are the exact C1-recorded source-internal defect: vendored dewey_parser.rs carries both DEWEY_CODE_LENGTH=89 and a 91-char VALID_TEST_CODE test constant. Failures live in #[cfg(test)] code inside sealed vendored source of record (byte-identical to recovered registry source; VENDORED_SOURCES.md). Fixing them requires modifying sealed bytes, which this lane forbids. Zero regression versus C1 evidence (f64bb10); C1 gate cargo build --locked exit 0 conserved; recorded honestly, not marked passing."
+  }
+ },
+ "preserved": {
+  "C1": "bindings/lab-c1-labyrinth (commit f64bb10, VENDORED_SOURCES.md + EVIDENCE_C1.md untouched)",
+  "C2": "bindings/hm-bridge + lab-c1-labyrinth/src/bin/hm_bridge.rs (commit d21895b6, EVIDENCE_C2.md + INDEPENDENT_CHECKER.py + fixture_INPUT/OUTPUT_48.jsonl untouched)"
+ },
+ "verdict": "PASS (codec parity 40/40, zero mismatches; cargo-test source-internal sealed defect inherited from C1 recorded, not remediated)",
+ "acceptance": "self-written receipt; distinct verifier and owner acceptance remain separate"
+}
