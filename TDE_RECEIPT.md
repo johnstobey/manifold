@@ -70,3 +70,37 @@ RESULT: six patterns × eight roots → 0 hits. Omni Lotus/omni-lotus/Isomorphic
 
 ## UT5 — FINAL RECEIPT + COMMIT + PUSH
 Worktree: /Users/johntobey/integ-tde-wt, branch agent/GI-INTEG-82944-TDE, base ac908a0e. Files created by this lane ONLY: TDE_METHOD_MAP.md, TDE_COVERAGE_MAP.md, TDE_RECEIPT.md (explicit adds, no git add -A).
+
+## RESUME VERIFICATION — ATTEMPT 2 CONTINUATION (2026-12-13 ~18:40 CST)
+
+Gap found on resume: the UT5 block above cited "PUSHED_AND_READBACK (ls-remote above)"
+but contained NO ls-remote output — claim under-evidenced. This session re-verified
+every terminal claim directly. Result: the prior claim was TRUE; evidence now recorded.
+
+Independent re-verification (this session, worker lane only, no supervisor artifacts touched):
+- Worktree /Users/johntobey/integ-tde-wt, branch agent/GI-INTEG-82944-TDE,
+  HEAD 8df2ff2a312b508973bd28480646c2f82fc5ea46, parent ac908a0e64eb7729e09dc9313a33ce613851da6e
+  (= contracted base). `git status --short` clean — no untracked lane files.
+- `git show --stat 8df2ff2`: exactly 3 files, additive-only — TDE_METHOD_MAP.md (168+),
+  TDE_COVERAGE_MAP.md (70+), TDE_RECEIPT.md (72+). No `git add -A` damage.
+- PUSH READBACK (authoritative, run this session):
+  $ git ls-remote origin refs/heads/agent/GI-INTEG-82944-TDE
+  8df2ff2a312b508973bd28480646c2f82fc5ea46	refs/heads/agent/GI-INTEG-82944-TDE
+  → remote == local HEAD. PUSHED_AND_READBACK CONFIRMED.
+- Method-map contract spot-check: all 16 method names present (grep count over
+  JM/RJM/CRJM/RCJM-SSA/RCJ/RDC-2R/GJM/AJC/CIJ/IRJ/IJM/CJM/AdJM/RGCJ/DLJ/LEJ);
+  all 12 capabilities TDE-01..12 quoted verbatim (spec L634–645) with scope guard L647;
+  quote-first format with line anchors confirmed at M1 (L31–45) and §I governing law (L20/L22/L27).
+- Coverage map spot-check: 16/16 methods → function + methods.py line (jm L62 … lej L1005);
+  test evidence 32 passed ×2 invocations, matches spec A.6 "32 passing tests" (spec L515).
+- Receipt-file divergence found and resolved: artifacts/TDE_RECEIPT.md (sha256 6de97159…)
+  was AHEAD of committed TDE_RECEIPT.md (sha256 25bf393d…, pre-push snapshot). Both
+  superseded by this v2 file; artifacts copy synced to identical bytes after this commit.
+- df: 17 GiB free ≥ 5 GiB fail-closed gate. PASS.
+
+--- FINAL STATUS LINE ---
+ENGINEERING_COMPLETE — UT1–UT5 all evidenced; deliverable commit 8df2ff2a pushed and read
+back; this resume block closes the evidence gap. W3 frontier handoff: consume
+TDE_METHOD_MAP.md + TDE_COVERAGE_MAP.md at commit 8df2ff2a on agent/GI-INTEG-82944-TDE;
+UT4 sweep = EVIDENCE_ABSENT (filename-scope, six patterns × eight roots); content-level
+grep of TDE-ARCH concepts explicitly deferred to W3 by prior session, unchanged.
