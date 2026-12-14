@@ -91,5 +91,46 @@
  },
  "status": "ENGINEERING_COMPLETE_SUBMITTED (self-written receipt; owner acceptance separate)",
  "next_operation": "await owner/distinct-verifier acceptance of PR #4; cargo-test sealed defect routed as upstream registry-amendment finding, not remediated in-lane",
- "implementation_commit": "b59720228a75f26d358773bb29a693077cdfbbde"
+ "implementation_commit": "b59720228a75f26d358773bb29a693077cdfbbde",
+ "amend003_fresh_verification_2026_12_13": {
+  "executed_by": "W2-C3 scoped worker, AMEND-003 checkpoint policy (no restart of completed work)",
+  "verified_remote_tip_before_this_checkpoint": "3a5140a852785e33ddb733516501ea30456b32f6",
+  "worktree_state": "clean, branch agent/gi-sync-01-w2-c3, HEAD == remote tip (ls-remote match)",
+  "pr_4_state": {
+   "state": "open",
+   "merged": false,
+   "head": "3a5140a852785e33ddb733516501ea30456b32f6",
+   "base": "4c7d032fb720e5a23c0fd2014eacf9b842aea84e (main)",
+   "changed_files": 24
+  },
+  "fresh_gate_runs": {
+   "node prototype/test.mjs": {
+    "exit": 0,
+    "log": "/tmp/w2c3_fresh_proto.log"
+   },
+   "python3 bindings/codec-parity/verify_byte_parity.py": {
+    "exit": 0,
+    "summary": "PASS 40/40, mismatches=0",
+    "log": "/tmp/w2c3_fresh_parity.log"
+   },
+   "python3 -I bindings/hm-bridge/INDEPENDENT_CHECKER.py fixture_INPUT_48.jsonl fixture_OUTPUT_48.jsonl": {
+    "exit": 0,
+    "summary": "rows=48 errors=0 PASS",
+    "log": "/tmp/w2c3_fresh_checker.log"
+   },
+   "cargo test --locked (lab-c1-labyrinth)": {
+    "exit": 101,
+    "summary": "49 passed; 13 failed; 0 ignored \u2014 identical defect signature to receipt record: InvalidLength { expected: 89, got: 91 } in vendored src/dewey_parser.rs (sealed, unmodified since C1 f64bb10)",
+    "log": "/tmp/w2c3_fresh_cargo.log",
+    "disposition": "zero regression vs C1; sealed-source defect remains recorded-not-remediated per immutable sealed sources rule"
+   }
+  },
+  "deliverable_hash_match": "7/7 recorded sha256 values reproduced exactly (verify_byte_parity.py, fixtures.jsonl, codec_driver.mjs, verify_results.json, INDEPENDENT_CHECKER.py, fixture_INPUT_48.jsonl, fixture_OUTPUT_48.jsonl)",
+  "codec_under_test_blob": "4ee81013432f890291bb65f897d040474a2752a2 (git ls-tree HEAD prototype/codec.mjs, matches receipt)",
+  "vendored_source_lineage": "git log --follow dewey_parser.rs -> only f64bb10 (C1 introduction); never modified on branch line",
+  "independence_recheck": "verify_byte_parity.py imports hashlib/json/os/subprocess/sys/tempfile only; build_fixtures.py imports json,struct only with codec-not-consulted declaration; expectations recomputed from original bytes + raw driver exits",
+  "ebd_geo_01_pin_resolution": "e3f3b05747fd9e89f7dde3bf5e3692ac5314cd71 = recovered package B07_SOURCE_VERIFICATION dispatch_head (source_and_submission_gates_verified_dependency_pending, not_completion_receipt: true)",
+  "status_after_fresh_verification": "ENGINEERING_COMPLETE_SUBMITTED (unchanged; self-written receipt; owner/distinct-verifier acceptance remains separate and is NOT claimed)",
+  "next_operation": "await distinct verifier + owner acceptance of PR #4; no in-lane executable work remains; sealed dewey_parser 89-vs-91 defect routed upstream, not remediated in-lane"
+ }
 }
